@@ -43,7 +43,7 @@ const HUBN={benefits:'Benefits & Money',health:'Health & Medicare',caregiving:'C
   if(pairEs||esa){const en=urlOf('/article/'+(esa?esa.en:slug)),es=urlOf('/es/'+(esa?esa.slug:pairEs.slug));tags+=`<link rel="alternate" hreflang="en" href="${en}">\n<link rel="alternate" hreflang="es" href="${es}">\n<link rel="alternate" hreflang="x-default" href="${en}">\n`}
   ld.forEach(o=>tags+=`<script type="application/ld+json">${JSON.stringify(o)}</script>\n`);
   html=html.replace(/<link rel="alternate" hreflang[^>]*>\n?/g,'').replace(/<link rel="canonical"[^>]*>\n?/g,'').replace(/<meta name="robots"[^>]*>\n?/g,'').replace(/<meta (property="(og|article):|name="twitter:)[^>]*>\n?/g,'').replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>\n?/g,'').replace(/(<meta name="viewport"[^>]*>)/,m=>m+'\n'+tags);
-  const GAID=process.env.GA_ID||'';const GA=GAID?`<!-- ga --><script async src="https://www.googletagmanager.com/gtag/js?id=${GAID}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","${GAID}");</script><!-- /ga -->`:'';
+  const GAID=process.env.GA_ID||'G-G5S1BW8GKW';const GA=GAID?`<!-- ga --><script async src="https://www.googletagmanager.com/gtag/js?id=${GAID}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","${GAID}");</script><!-- /ga -->`:'';
   html=html.replace(/<!-- ga -->[\s\S]*?<!-- \/ga -->\n?/g,'').replace(/<script async="" src="https:\/\/www\.googletagmanager\.com[^>]*><\/script>/g,'').replace('<head>',GA?'<head>\n'+GA:'<head>');
   return html;
  };
