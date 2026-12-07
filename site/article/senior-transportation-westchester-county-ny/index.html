@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="en"><head>
+<!-- ga --><script async src="https://www.googletagmanager.com/gtag/js?id=G-G5S1BW8GKW"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-G5S1BW8GKW");</script><!-- /ga -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="canonical" href="https://seniorsofny.com/article/senior-transportation-westchester-county-ny/">
@@ -477,7 +478,7 @@ footer h4{font-family:var(--body);font-weight:700;font-size:14px;letter-spacing:
 footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
 footer a{color:#D6DEEC;text-decoration:none}
 footer a:hover{color:#fff;text-decoration:underline}
-footer .family{border-top:1px solid rgba(255,255,255,.18);margin-top:40px;padding-top:28px}footer .family ul{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}footer .family a{display:block;padding:14px 16px;border:1px solid rgba(255,255,255,.18);border-radius:10px;height:100%}footer .family a:hover{border-color:#E0A526;text-decoration:none}footer .family b{display:block;color:#fff;font-size:17px}footer .family span{display:block;font-size:14px;margin-top:4px}@media (max-width:700px){footer .family ul{grid-template-columns:minmax(0,1fr)}}
+footer .family{border-top:1px solid rgba(255,255,255,.18);margin-top:40px;padding-top:28px}footer .family ul{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}footer .family a{display:block;padding:14px 16px;border:1px solid rgba(255,255,255,.18);border-radius:10px;height:100%}footer .family a:hover{border-color:#E0A526;text-decoration:none}a.njbox{display:block;color:inherit;text-decoration:none;transition:border-color .15s,box-shadow .15s}a.njbox:hover{box-shadow:0 2px 12px rgba(0,0,0,.08)}a.njbox .njgo{display:block;margin-top:8px;font-style:normal;font-weight:700;text-decoration:underline;white-space:nowrap}footer .family b{display:block;color:#fff;font-size:17px}footer .family span{display:block;font-size:14px;margin-top:4px}@media (max-width:700px){footer .family ul{grid-template-columns:minmax(0,1fr)}}
 footer .fine{border-top:1px solid rgba(255,255,255,.18);margin-top:28px;padding-top:20px;font-size:14px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media (max-width:860px){footer .cols{grid-template-columns:1fr 1fr}}
 @media (max-width:520px){footer .cols{grid-template-columns:1fr}}
@@ -1139,7 +1140,7 @@ const TODAY=new Date("2026-10-15T12:00:00");
 function relDays(s){const d=Math.round((new Date(s+"T12:00:00")-new Date())/864e5);return d}
 function whenLabel(k){const s=relDays(k.date),e=k.end?relDays(k.end):s;if(e<0)return["Ended",true];if(s<=0&&e>=0)return[k.end?`Open now, ${e} days left`:"Today",false];if(s===1)return["Tomorrow",false];return[`In ${s} days`,false]}
 
-const NJNEAR=["rockland","orange","westchester","putnam","bronx","manhattan","brooklyn","queens","staten-island"];const njBox=w=>`<div class="callbox njbox" style="margin-top:28px"><b>Family on both sides of the Hudson?</b>${w} Our sister site <a href="https://seniorsofnj.com" target="_blank" rel="noopener">Seniors of NJ</a> covers the same ground for New Jersey: county offices on aging, PAAD and Senior Freeze, Medicaid and caregiving.</div>`;
+const NJNEAR=["rockland","orange","westchester","putnam","bronx","manhattan","brooklyn","queens","staten-island"];const njBox=w=>`<a class="callbox njbox" href="https://seniorsofnj.com" target="_blank" rel="noopener" style="margin-top:28px"><b>Family on both sides of the Hudson?</b>${w} Our sister site Seniors of NJ covers the same ground for New Jersey: county offices on aging, PAAD and Senior Freeze, Medicaid and caregiving. <em class="njgo">Visit Seniors of NJ &rarr;</em></a>`;
 function home(){
  const pick=s=>AS[s];
  const feat=pick("epic-ny")||A[0];
