@@ -313,7 +313,7 @@
    "utility bills"
   ],
   "photo": "kitchen",
-  "updated": "2026-11-25",
+  "updated": "2026-12-07",
   "keyFacts": [
    "Regular HEAP opened November 2, 2026; Emergency HEAP opens January 4, 2027",
    "Income limit: $3,563 a month for one person, $4,659 for two",
@@ -358,8 +358,8 @@
     "https://governor.ny.gov/news/governor-hochul-announces-15-million-new-yorkers-can-receive-hundreds-dollars-help-cover-home"
    ],
    [
-    "Apply for heating and cooling assistance (HEAP), NY.gov",
-    "https://www.ny.gov/services/apply-heating-and-cooling-assistance-heap"
+    "Apply for heating assistance (HEAP), NY.gov",
+    "https://www.ny.gov/services/apply-heating-assistance-heap"
    ],
    [
     "Home Energy Assistance Program, Westchester County DSS",
@@ -382,7 +382,7 @@
     "https://www.fcc.gov/lifeline-consumers"
    ]
   ],
-  "checked": "2026-11-25"
+  "checked": "2026-12-07"
  },
  {
   "slug": "medicaid-ny-seniors",

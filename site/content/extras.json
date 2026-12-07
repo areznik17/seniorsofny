@@ -525,6 +525,16 @@
    "cta": "Compare your options"
   },
   {
+   "until": "2027-01-01",
+   "mon": "Jan",
+   "day": "1",
+   "title": "New Social Security and Medicare amounts",
+   "text": "Social Security benefits rise 3.6% starting in January 2027. The standard Medicare Part B premium becomes $209.40 a month.",
+   "count": true,
+   "link": "#/article/social-security-2027-ny",
+   "cta": "See what changes"
+  },
+  {
    "until": "2027-01-04",
    "mon": "Jan",
    "day": "4",
