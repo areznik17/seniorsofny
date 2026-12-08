@@ -706,7 +706,7 @@
    "Portville",
    "Little Valley"
   ],
-  "intro": "Cattaraugus County sits along the Pennsylvania line in the hills of Western New York, with Olean and Salamanca as its cities. The Cattaraugus County Department of Aging in Olean runs NY Connects, Meals on Wheels, case management and a free online caregiver education portal. Some rides are available countywide for medical visits, shopping and adult day care, so call the department to set one up.",
+  "intro": "Cattaraugus County sits along the Pennsylvania line in the hills of Western New York, with Olean and Salamanca as its cities. The Cattaraugus County Department of Aging in Olean runs NY Connects, home delivered meals, case management and a free online caregiver education portal. Rides are available throughout the county for medical visits, shopping and adult day care, so call the department to set one up.",
   "agingOffice": {
    "name": "Cattaraugus County Department of Aging",
    "phone": "716-373-8032",
@@ -755,10 +755,123 @@
    [
     "Villages by county, 2027 tax base growth factors (NYS Department of Taxation and Finance)",
     "https://www.tax.ny.gov/research/property/2027-villages-tbgf.htm"
+   ],
+   [
+    "Cattaraugus County: Aging Services",
+    "https://www.cattco.gov/aging/services"
+   ],
+   [
+    "Cattaraugus County: Nutrition Sites",
+    "https://www.cattco.gov/aging/nutrition-sites"
+   ],
+   [
+    "Cattaraugus County: Non-Medicaid In-Home Services",
+    "https://www.cattco.gov/aging/services/non-medicaid-in-home-services"
+   ],
+   [
+    "Cattaraugus County: Health Insurance Counseling",
+    "https://www.cattco.gov/aging/services/health-insurance-counseling"
+   ],
+   [
+    "Cattaraugus County Department of Aging: Annual Report 2025",
+    "https://www.cattco.gov/sites/default/files/aging/catt-county-aging-annual-report-2025.pdf"
+   ],
+   [
+    "Cattaraugus County: Adult Protective Services",
+    "https://www.cattco.gov/social-services/adult-protective-services"
+   ],
+   [
+    "Cattaraugus County: Medicaid",
+    "https://www.cattco.gov/social-services/medicaid"
+   ],
+   [
+    "Cattaraugus County: Contact Social Services",
+    "https://www.cattco.gov/social-services/contact"
+   ],
+   [
+    "OTDA: HEAP contacts, Cattaraugus County",
+    "https://otda.ny.gov/programs/heap/contacts/default.asp?county=Cattaraugus"
+   ],
+   [
+    "NYSOFA: Health Insurance Information, Counseling and Assistance Programs (HIICAP)",
+    "https://aging.ny.gov/health-insurance-information-counseling-and-assistance-programs"
+   ],
+   [
+    "NYSOFA: Elder Abuse Prevention and Interventions",
+    "https://aging.ny.gov/programs/elder-abuse"
+   ],
+   [
+    "NYSOFA: Long Term Care Ombudsman Program facility information document",
+    "https://aging.ny.gov/system/files/documents/2023/03/ombudsman-program-facility-information-document_spanish-us_final.pdf"
    ]
   ],
   "verified": true,
-  "checked": "2026-11-25"
+  "checked": "2026-12-08",
+  "services": [
+   {
+    "name": "NY Connects",
+    "desc": "Information and help with long term care for residents, their caregivers and people planning ahead. It works out of the Department of Aging at 1 Leo Moss Drive, Suite 7610, in Olean, weekdays 8:30 a.m. to 4 p.m. Call 716-373-8032, or 1-800-462-2901 from outside the Olean and Salamanca calling areas."
+   },
+   {
+    "name": "In-home help (EISEP)",
+    "desc": "Non-medical help so older adults can stay safely at home, with tasks such as housekeeping, meal preparation, toileting, shopping, walking, laundry and managing finances. A separate case management service helps coordinate services and benefits. Call 716-373-8032."
+   },
+   {
+    "name": "Nutrition sites",
+    "desc": "Lunch sites include Olean (John J. Ash Community Center, 112 North Barry Street, weekdays, 716-372-3602), Allegany (3 East Main Street, 716-373-6376), Gowanda (Academy Place, 1 School Street, 716-532-5598), Randolph (Municipal Building, 72 Main Street, 716-358-5656) and Portville (Masonic Temple, 14 Temple Street, 716-904-7661). There are also sites in Delevan, Franklinville, South Dayton and West Valley, and grab and go meals in Little Valley (Fridays) and Ellicottville (Tuesdays and Thursdays). Call the site before you go."
+   },
+   {
+    "name": "Home delivered meals",
+    "desc": "The Department of Aging's nutrition program delivers meals to homes around the county. Call 716-373-8032 to ask about eligibility."
+   },
+   {
+    "name": "Caregiver support",
+    "desc": "Caregiver support staff help families make informed decisions and share information on support groups, training and respite. The state's online Caregiver Portal (newyork-caregivers.com) offers caregiver lessons at no cost. Call 716-373-8032."
+   },
+   {
+    "name": "Medicare counseling and legal help",
+    "desc": "HIICAP counselors give one-on-one help with Medicare A, B and D, EPIC, Medicare Savings Programs, Extra Help, Medigap and Medicare Advantage, by appointment. The department contracts with legal professionals who advise older adults on matters such as entitlements, Social Security, Medicare and Medicaid and financial abuse, and appointments are made through the department. Counseling is confidential. Call 716-373-8032."
+   },
+   {
+    "name": "HEAP",
+    "desc": "People 60 and older may apply for HEAP through the Department of Aging at 716-373-8032, and approved payments appear as credits on the heating bill. The Department of Social Services, the county's main HEAP office, is at 716-373-8065."
+   },
+   {
+    "name": "Medicaid",
+    "desc": "The Department of Social Services handles Medicaid at 716-373-8065. People over 65 apply with the Access NY application and Supplement A, with proof of income, residence and resources. A shorter application is used if you only need help paying the Medicare Part B premium."
+   },
+   {
+    "name": "Long Term Care Ombudsman",
+    "desc": "Ombudsmen advocate for residents of nursing homes, assisted living and other licensed adult care homes, and help resolve complaints. Call 1-855-582-6769."
+   }
+  ],
+  "howto": "<p>Start with the Cattaraugus County Department of Aging at 1 Leo Moss Drive, Suite 7610, in Olean, <span class=\"tel\">716-373-8032</span> (toll free <span class=\"tel\">1-800-462-2901</span> from outside the Olean and Salamanca calling areas), weekdays 8:30 a.m. to 4 p.m. The Department of Social Services is at 1 Leo Moss Drive, Suite 6010, in Olean, <span class=\"tel\">716-373-8065</span>.</p><ol><li><strong>Ask about help at home.</strong> EISEP and case management help older adults stay at home with tasks such as housekeeping, meals, shopping and laundry. Our <a href=\"#/article/eisep-ny\">EISEP guide</a> and <a href=\"#/article/ny-connects\">NY Connects guide</a> explain how this works.</li><li><strong>Line up meals and rides.</strong> Ask about home delivered meals, or call a nutrition site to plan lunch. The department also arranges some rides for medical visits, shopping and adult day care.</li><li><strong>Check Medicaid.</strong> Call Social Services at <span class=\"tel\">716-373-8065</span>. People over 65 use the Access NY application with Supplement A. Read <a href=\"#/article/medicaid-ny-seniors\">Medicaid for older New Yorkers</a> and our <a href=\"#/article/cdpap-ny\">CDPAP guide</a>.</li><li><strong>Get the legal papers signed.</strong> Ask the department for an appointment with its contracted attorneys. Make sure a health care proxy and power of attorney are signed while your parent can still decide. See <a href=\"#/article/power-of-attorney-ny\">power of attorney in New York</a> and <a href=\"#/article/health-care-proxy-molst-ny\">health care proxy and MOLST</a>.</li></ol><p>If you think an adult is being abused, neglected or exploited, call Cattaraugus County Social Services about Adult Protective Services at <span class=\"tel\">716-701-3666</span>. Call 911 if someone is in danger now. The statewide NYS Adult Protective Services Helpline is <span class=\"tel\">1-844-697-3505</span>, weekdays 8:30 a.m. to 8 p.m. Our <a href=\"#/article/adult-protective-services-ny\">APS guide</a> covers what to expect.</p>",
+  "faq": [
+   {
+    "q": "How do I get home care for my mom in Olean?",
+    "a": "Call the Cattaraugus County Department of Aging at 716-373-8032 and ask about EISEP, which offers non-medical help at home with tasks such as housekeeping, meal preparation, shopping and laundry. If she has Medicaid or may qualify, call Social Services at 716-373-8065."
+   },
+   {
+    "q": "Where can my dad get lunch with other people in Salamanca or nearby?",
+    "a": "The county's listed nutrition sites near Salamanca include Randolph (Municipal Building, 72 Main Street, weekdays, 716-358-5656) and the grab and go pickup in Little Valley on Fridays (716-200-4385). Call the site before you go, or call the Department of Aging at 716-373-8032 for other options."
+   },
+   {
+    "q": "Does Cattaraugus County deliver meals to seniors?",
+    "a": "Yes. The Department of Aging's nutrition program delivers meals to homes around the county. Call 716-373-8032 to ask about eligibility."
+   },
+   {
+    "q": "Can my mother get a ride to the doctor in Gowanda?",
+    "a": "The Department of Aging says some transportation is available throughout the county for medical appointments, shopping and adult day care. Call 716-373-8032 to ask whether she qualifies and how to book."
+   },
+   {
+    "q": "Where do seniors get Medicare help in Cattaraugus County?",
+    "a": "HIICAP counselors at the Department of Aging give confidential one-on-one help with Medicare, EPIC, Medigap and Medicare Advantage, by appointment only. Call 716-373-8032."
+   },
+   {
+    "q": "Who do I call if I think my father is being neglected in Allegany?",
+    "a": "Call Cattaraugus County Social Services about Adult Protective Services at 716-701-3666. If he is in danger right now, call 911. The statewide NYS Adult Protective Services Helpline is 1-844-697-3505, weekdays 8:30 a.m. to 8 p.m."
+   }
+  ]
  },
  {
   "slug": "cayuga",
@@ -1445,11 +1558,7 @@
    },
    {
     "name": "Rogers Environmental Education Center, Sherburne",
-    "note": "Entry is free, trails are open daily from sunrise to sunset, and the visitor center exhibits, restrooms and picnic pavilion are wheelchair accessible."
-   },
-   {
-    "name": "Chenango County Historical Society Museum, Norwich",
-    "note": "A small museum on Rexford Street open Wednesday through Friday, 10 a.m. to 4 p.m."
+    "note": "Entry is free, trails are open daily from sunrise to sunset, and the visitor center exhibits, restrooms and picnic pavilion are wheelchair accessible. Some trails were still being cleared after storm damage this fall, so check before you go."
    }
   ],
   "sources": [
@@ -1466,10 +1575,6 @@
     "https://dec.ny.gov/places/rogers-environmental-education-center"
    ],
    [
-    "Chenango County Historical Society",
-    "https://www.chenangohistorical.org/"
-   ],
-   [
     "NYS County Seats (data.ny.gov)",
     "https://data.ny.gov/d/4xc7-bukh"
    ],
@@ -1484,10 +1589,103 @@
    [
     "Local Departments of Social Services (NYS OTDA)",
     "https://otda.ny.gov/workingfamilies/dss.asp"
+   ],
+   [
+    "NY Courts Elder Justice: 6th Judicial District resources",
+    "https://elderjustice.nycourts.gov/Resources/Directory/6th.html"
+   ],
+   [
+    "NY Courts: Chenango County Family Court related agencies",
+    "https://ww2.nycourts.gov/courts/6jd/chenango/family/agencies.shtml"
+   ],
+   [
+    "NYS DOH: Congregate and Home-Delivered Meals Providers",
+    "https://healthweb-back.health.ny.gov/health_care/medicaid/redesign/directories/chdm_providers.htm"
+   ],
+   [
+    "NYSOFA: Elder Abuse Prevention and Interventions",
+    "https://aging.ny.gov/programs/elder-abuse"
+   ],
+   [
+    "NYSOFA: HIICAP",
+    "https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap"
+   ],
+   [
+    "NYSOFA: Medicare and Health Insurance",
+    "https://aging.ny.gov/programs/medicare-and-health-insurance"
+   ],
+   [
+    "NYSOFA: Expanded In-home Services for the Elderly (EISEP)",
+    "https://aging.ny.gov/expanded-home-services-elderly-eisep"
+   ],
+   [
+    "NYS DOH: Long Term Care Ombudsman and resident advocacy services",
+    "https://healthweb-back.health.ny.gov/facilities/adult_care/advocacy_services/"
+   ],
+   [
+    "NYS DOH: Local Departments of Social Services (Medicaid)",
+    "https://healthweb-back.health.ny.gov/health_care/medicaid/ldss.htm"
    ]
   ],
   "verified": true,
-  "checked": "2026-11-25"
+  "checked": "2026-12-08",
+  "services": [
+   {
+    "name": "Area Agency on Aging and NY Connects",
+    "desc": "The Chenango County Area Agency on Aging is in the County Office Building at 5 Court Street in Norwich. Call 607-337-1770. The statewide NY Connects line, 1-800-342-9871, also helps families find long term care programs."
+   },
+   {
+    "name": "In-home help (EISEP)",
+    "desc": "Area Agencies on Aging run EISEP, which offers case management, help with personal care and household tasks, and respite for caregivers. It is for people 60 and older who need help with daily activities, can stay safely at home and are not eligible for the same help under Medicaid. Call 607-337-1770."
+   },
+   {
+    "name": "Senior meals",
+    "desc": "Ask the Area Agency on Aging about home delivered meals and lunch sites near you. Call 607-337-1770."
+   },
+   {
+    "name": "Medicare counseling (HIICAP)",
+    "desc": "HIICAP counselors give free, unbiased help with Medicare, Medigap, Medicare Advantage and drug plans. Call the statewide line at 1-800-701-0501 and say you live in Chenango County to be routed to local help."
+   },
+   {
+    "name": "Medicaid and Medicaid home care",
+    "desc": "The Chenango County Department of Social Services handles Medicaid at 5 Court Street in Norwich. Call 607-337-1500. To request Medicaid personal care, call the New York Independent Assessor at 1-855-222-8350."
+   },
+   {
+    "name": "HEAP and SNAP",
+    "desc": "Apply for HEAP and SNAP through the Department of Social Services at 607-337-1500. SNAP can also be applied for online at myBenefits.ny.gov."
+   },
+   {
+    "name": "Long Term Care Ombudsman",
+    "desc": "Ombudsmen advocate for residents of nursing homes and adult care homes and help resolve complaints. Call 1-855-582-6769."
+   }
+  ],
+  "howto": "<p>Start with the Chenango County Area Agency on Aging in the County Office Building, 5 Court Street, Norwich, <span class=\"tel\">607-337-1770</span>. The Department of Social Services is in the same building, <span class=\"tel\">607-337-1500</span>.</p><ol><li><strong>Ask for help at home.</strong> Ask the Area Agency on Aging about EISEP and other in-home help. Our <a href=\"#/article/eisep-ny\">EISEP guide</a> and <a href=\"#/article/ny-connects\">NY Connects guide</a> explain how this works.</li><li><strong>Line up meals.</strong> Call <span class=\"tel\">607-337-1770</span> about home delivered meals or a lunch site near you.</li><li><strong>Check Medicaid home care.</strong> Call the Department of Social Services at <span class=\"tel\">607-337-1500</span>. To request Medicaid personal care, call the New York Independent Assessor at <span class=\"tel\">1-855-222-8350</span>. Read <a href=\"#/article/medicaid-ny-seniors\">Medicaid for older New Yorkers</a> and our <a href=\"#/article/cdpap-ny\">CDPAP guide</a>.</li><li><strong>Get the legal papers signed.</strong> Make sure a health care proxy and power of attorney are signed while your parent can still decide. See <a href=\"#/article/power-of-attorney-ny\">power of attorney in New York</a> and <a href=\"#/article/health-care-proxy-molst-ny\">health care proxy and MOLST</a>.</li></ol><p>If you think an adult is being abused, neglected or exploited, call the Chenango County Department of Social Services Adult Protective Services referral line at <span class=\"tel\">607-337-1590</span>. Call 911 if someone is in danger now. The statewide NYS Adult Protective Services Helpline is <span class=\"tel\">1-844-697-3505</span>, weekdays 8:30 a.m. to 8 p.m. Our <a href=\"#/article/adult-protective-services-ny\">APS guide</a> covers what to expect.</p>",
+  "faq": [
+   {
+    "q": "How do I get home care for my mom in Norwich?",
+    "a": "Call the Chenango County Area Agency on Aging at 607-337-1770 and ask about EISEP and other in-home help. If she has Medicaid or may qualify, call the Department of Social Services at 607-337-1500. To request Medicaid personal care, call the New York Independent Assessor at 1-855-222-8350."
+   },
+   {
+    "q": "Can my dad get meals delivered at home in Sherburne?",
+    "a": "Call the Chenango County Area Agency on Aging at 607-337-1770 to ask about home delivered meals, eligibility and delivery where he lives."
+   },
+   {
+    "q": "Who helps with Medicare questions in Chenango County?",
+    "a": "Call the statewide HIICAP line at 1-800-701-0501 and say you live in Chenango County. You'll be routed to free, unbiased Medicare counseling."
+   },
+   {
+    "q": "Where do seniors apply for HEAP in Chenango County?",
+    "a": "Call the Department of Social Services at 607-337-1500. The office is in the County Office Building at 5 Court Street in Norwich. SNAP can also be applied for online at myBenefits.ny.gov."
+   },
+   {
+    "q": "Who can help with a problem at my mother's nursing home near Oxford?",
+    "a": "The Long Term Care Ombudsman Program advocates for residents of nursing homes and adult care homes and helps resolve complaints. Call 1-855-582-6769."
+   },
+   {
+    "q": "Who do I call if I think my father is being neglected in Greene?",
+    "a": "Call the Chenango County Department of Social Services Adult Protective Services referral line at 607-337-1590. If he is in danger right now, call 911. The statewide NYS Adult Protective Services Helpline is 1-844-697-3505, weekdays 8:30 a.m. to 8 p.m."
+   }
+  ]
  },
  {
   "slug": "clinton",
@@ -1545,10 +1743,147 @@
    [
     "New York State Library: Outline Map of NYS Counties (county seats)",
     "https://nysl.nysed.gov/node/3062"
+   ],
+   [
+    "Clinton County OFA: Nutrition Sites",
+    "https://www.clintoncountyny.gov/aging/snapshots/nutrition-sites"
+   ],
+   [
+    "Clinton County OFA: Snapshots",
+    "https://www.clintoncountyny.gov/aging/snapshots"
+   ],
+   [
+    "Clinton County OFA: EISEP",
+    "https://clintoncountyny.gov/node/1340"
+   ],
+   [
+    "Clinton County OFA: Caregiver Resource Center",
+    "https://clintoncountyny.gov/node/1335"
+   ],
+   [
+    "Clinton County OFA: Legal Services",
+    "https://clintoncountyny.gov/node/1350"
+   ],
+   [
+    "Clinton County OFA: Health Insurance and Benefits Counseling",
+    "https://clintoncountyny.gov/node/1308"
+   ],
+   [
+    "Clinton County OFA: FOCUS resource guide 2026",
+    "https://www.clintoncountyny.gov/sites/default/files/aging/pdf/FOCUS.pdf"
+   ],
+   [
+    "Clinton County DSS: Contact Us",
+    "https://clintoncountyny.gov/dss/contact"
+   ],
+   [
+    "Clinton County DSS: HEAP",
+    "https://clintoncountyny.gov/dss/financial/heap"
+   ],
+   [
+    "NYSOFA: Elder Abuse Prevention and Interventions",
+    "https://aging.ny.gov/programs/elder-abuse"
+   ],
+   [
+    "NYSOFA: HIICAP",
+    "https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap"
+   ],
+   [
+    "NYSOFA: Medicare and Health Insurance",
+    "https://aging.ny.gov/programs/medicare-and-health-insurance"
+   ],
+   [
+    "NYSOFA: Expanded In-home Services for the Elderly (EISEP)",
+    "https://aging.ny.gov/expanded-home-services-elderly-eisep"
+   ],
+   [
+    "NYS DOH: Long Term Care Ombudsman and resident advocacy services",
+    "https://healthweb-back.health.ny.gov/facilities/adult_care/advocacy_services/"
+   ],
+   [
+    "NYS DOH: Local Departments of Social Services (Medicaid)",
+    "https://healthweb-back.health.ny.gov/health_care/medicaid/ldss.htm"
+   ],
+   [
+    "Local Departments of Social Services (NYS OTDA)",
+    "https://otda.ny.gov/workingfamilies/dss.asp"
+   ],
+   [
+    "Clinton County OFA: Transportation",
+    "https://www.clintoncountyny.gov/aging/snapshots/transportation"
+   ],
+   [
+    "Clinton County: Public Transit",
+    "https://www.clintoncountyny.gov/node/1323"
    ]
   ],
   "verified": true,
-  "checked": "2026-11-25"
+  "checked": "2026-12-08",
+  "services": [
+   {
+    "name": "NY Connects",
+    "desc": "Free information on long term services and help finding programs, run by the Clinton County Office for the Aging at 135 Margaret Street, Suite 105, in Plattsburgh. Call 518-565-4620 or 1-800-342-9871."
+   },
+   {
+    "name": "In-home help (EISEP)",
+    "desc": "For residents 60 and older who need help with things like bathing, dressing, housekeeping, shopping or meals and can stay safely at home. It includes case management, in-home aide services and adult social day care. The assessment and case management are free, in-home services may have a sliding scale cost share, and resources are limited. Call 518-565-4620."
+   },
+   {
+    "name": "Senior lunch sites",
+    "desc": "Lunch for people 60 and older is served at St. Edmunds Church Hall in Ellenburg, St. Augustine Parish Center in Peru, St. Patrick's Parish Center in Rouses Point, the Dannemora Community Center (Wednesdays and Thursdays), and Beekman Towers, Lakeview Towers and the Senior Center on North Catherine Street in Plattsburgh. Reservations are appreciated 24 hours ahead, and the suggested contribution is $3. The Plattsburgh Senior Center number is 518-561-7393."
+   },
+   {
+    "name": "Home delivered meals",
+    "desc": "Home delivered meals come through the Senior Citizens Council of Clinton County in Plattsburgh. Call 518-561-8320. The suggested donation is $3, and no one is denied a meal for being unable or unwilling to contribute."
+   },
+   {
+    "name": "Caregiver Resource Center",
+    "desc": "Free support groups, caregiver training, a lending library and respite, available for 2 to 4 hours a week. It serves families caring for someone 60 or older who needs help with daily activities. There is no charge. Call 518-565-4542."
+   },
+   {
+    "name": "Legal help and Medicare counseling",
+    "desc": "Legal Aid Society of Northeastern NY (100 Court Street, Plattsburgh, 518-563-4022) and the Rural Law Center of New York (518-561-5460, income restricted) give free civil legal help. HIICAP counselors at the Office for the Aging (518-565-4620) explain Medicare, Medigap, Medicaid and the low income subsidy programs. If you can't get to the office, a counselor may be able to come to your home; call JCEO's Senior Outreach Program at 518-561-6310."
+   },
+   {
+    "name": "Transportation",
+    "desc": "Clinton County Public Transit runs city and rural bus routes and Rural Zone dial a ride service. Call 518-561-1452, and book Rural Zone rides ahead. The JCEO Rural Transportation Program is at 518-561-6310, and AmeriCorps Seniors RSVP volunteer rides are at 518-566-0944."
+   },
+   {
+    "name": "Medicaid and Medicaid home care",
+    "desc": "The Department of Social Services SNAP and Medicaid unit is at 518-565-3330. Assessments for Medicaid personal care and other community based long term care go through the New York Independent Assessor at 1-855-222-8350."
+   },
+   {
+    "name": "HEAP and SNAP",
+    "desc": "The Department of Social Services HEAP unit is at 518-565-3258 and SNAP at 518-565-3330. Heads of household 60 or older may apply for HEAP by mail. The office is at 13 Durkee Street in Plattsburgh."
+   }
+  ],
+  "howto": "<p>Start with the Clinton County Office for the Aging at 135 Margaret Street, Suite 105, in Plattsburgh, <span class=\"tel\">518-565-4620</span>, open Monday to Friday, 8 a.m. to 4 p.m. NY Connects is at <span class=\"tel\">1-800-342-9871</span>.</p><ol><li><strong>Ask for an EISEP assessment.</strong> The assessment and case management are free. Our <a href=\"#/article/eisep-ny\">EISEP guide</a> and <a href=\"#/article/ny-connects\">NY Connects guide</a> explain how this works.</li><li><strong>Line up meals.</strong> Call the Senior Citizens Council at <span class=\"tel\">518-561-8320</span> for home delivered meals, or reserve lunch at a site in Plattsburgh, Peru, Ellenburg, Rouses Point or Dannemora a day ahead.</li><li><strong>Check Medicaid home care.</strong> Call the Department of Social Services at <span class=\"tel\">518-565-3330</span>. For a personal care assessment, call the New York Independent Assessor at <span class=\"tel\">1-855-222-8350</span>. Read <a href=\"#/article/medicaid-ny-seniors\">Medicaid for older New Yorkers</a> and our <a href=\"#/article/cdpap-ny\">CDPAP guide</a>.</li><li><strong>Get the legal papers signed.</strong> Legal Aid Society of Northeastern NY is at <span class=\"tel\">518-563-4022</span>. Make sure a health care proxy and power of attorney are signed while your parent can still decide. See <a href=\"#/article/power-of-attorney-ny\">power of attorney in New York</a> and <a href=\"#/article/health-care-proxy-molst-ny\">health care proxy and MOLST</a>.</li></ol><p>If you think an adult is being abused, neglected or exploited, call Clinton County Department of Social Services Adult Services at <span class=\"tel\">518-565-3363</span> (13 Durkee Street, Plattsburgh). Call 911 if someone is in danger now. The statewide NYS Adult Protective Services Helpline is <span class=\"tel\">1-844-697-3505</span>, weekdays 8:30 a.m. to 8 p.m. Our <a href=\"#/article/adult-protective-services-ny\">APS guide</a> covers what to expect. For a problem in a nursing home or adult care home, the Long Term Care Ombudsman Program is at <span class=\"tel\">1-855-582-6769</span>.</p>",
+  "faq": [
+   {
+    "q": "How do I get home care for my mom in Plattsburgh?",
+    "a": "Call the Clinton County Office for the Aging at 518-565-4620 and ask for an EISEP assessment. The assessment and case management are free, and in-home aide services may have a sliding scale cost share. If she has Medicaid, the New York Independent Assessor (1-855-222-8350) handles personal care assessments."
+   },
+   {
+    "q": "Where can my dad get a hot lunch with other people in Peru?",
+    "a": "St. Augustine Parish Center at 3030 Main Street in Peru serves lunch at 11:45 a.m. for people 60 and older. Call 518-420-4184, ideally 24 hours ahead. The suggested contribution is $3."
+   },
+   {
+    "q": "Does Clinton County deliver meals to homebound seniors?",
+    "a": "Yes. Home delivered meals come through the Senior Citizens Council of Clinton County at 518-561-8320. The suggested donation is $3, and no one is denied a meal for being unable to pay."
+   },
+   {
+    "q": "Is there respite for someone caring for a spouse in Clinton County?",
+    "a": "Yes. The Caregiver Resource Center (518-565-4542) offers free respite for 2 to 4 hours a week, plus support groups, training and a lending library, for families caring for someone 60 or older who needs help with daily activities."
+   },
+   {
+    "q": "Where do seniors apply for HEAP in Clinton County?",
+    "a": "Call the Department of Social Services HEAP unit at 518-565-3258. The department is at 13 Durkee Street in Plattsburgh, and heads of household 60 or older may apply by mail."
+   },
+   {
+    "q": "Who do I call if I think my father is being neglected in Rouses Point?",
+    "a": "Call Clinton County Adult Services at 518-565-3363. If he is in danger right now, call 911. The statewide NYS Adult Protective Services Helpline is 1-844-697-3505, weekdays 8:30 a.m. to 8 p.m."
+   }
+  ]
  },
  {
   "slug": "columbia",
@@ -2665,8 +3000,8 @@
   },
   "dss": {
    "name": "Franklin County Department of Social Services",
-   "phone": "518-481-1888",
-   "url": "https://www.franklincountyny.gov/departments/human_services/social_services/index.php"
+   "phone": "518-481-1808",
+   "url": "https://franklincountyny.gov/departments/human_services/social_services/services.php"
   },
   "places": [],
   "sources": [
@@ -2693,10 +3028,123 @@
    [
     "New York State Library: Outline Map of NYS Counties (county seats)",
     "https://nysl.nysed.gov/node/3062"
+   ],
+   [
+    "Franklin County: N.Y. Connects / Office for the Aging",
+    "https://franklincountyny.gov/departments/human_services/office_for_the_aging"
+   ],
+   [
+    "Franklin County OFA: HIICAP",
+    "https://www.franklincountyny.gov/departments/human_services/office_for_the_aging/hiicap_-_health_insurance_information,_counseling___assistance_program.php"
+   ],
+   [
+    "Franklin County DSS: Services",
+    "https://franklincountyny.gov/departments/human_services/social_services/services.php"
+   ],
+   [
+    "Franklin County DSS: Description",
+    "https://www.franklincountyny.gov/departments/human_services/social_services/description.php"
+   ],
+   [
+    "Franklin County 2024 Directory",
+    "https://cms8.revize.com/revize/franklincountyny/2024%20Franklin%20County%20Directory.pdf"
+   ],
+   [
+    "NY Courts Elder Justice: 4th Judicial District resources",
+    "https://elderjustice.nycourts.gov/resources/Directory/4th.html"
+   ],
+   [
+    "NYSOFA: Elder Abuse Prevention and Interventions",
+    "https://aging.ny.gov/programs/elder-abuse"
+   ],
+   [
+    "NYSOFA: HIICAP",
+    "https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap"
+   ],
+   [
+    "NYSOFA: Medicare and Health Insurance",
+    "https://aging.ny.gov/programs/medicare-and-health-insurance"
+   ],
+   [
+    "NYSOFA: Expanded In-home Services for the Elderly (EISEP)",
+    "https://aging.ny.gov/expanded-home-services-elderly-eisep"
+   ],
+   [
+    "NYS DOH: Long Term Care Ombudsman and resident advocacy services",
+    "https://healthweb-back.health.ny.gov/facilities/adult_care/advocacy_services/"
+   ],
+   [
+    "NYS DOH: Local Departments of Social Services (Medicaid)",
+    "https://healthweb-back.health.ny.gov/health_care/medicaid/ldss.htm"
+   ],
+   [
+    "Local Departments of Social Services (NYS OTDA)",
+    "https://otda.ny.gov/workingfamilies/dss.asp"
    ]
   ],
   "verified": true,
-  "checked": "2026-11-25"
+  "checked": "2026-12-08",
+  "services": [
+   {
+    "name": "NY Connects",
+    "desc": "The Franklin County Office for the Aging runs NY Connects information and assistance from 355 West Main Street, 3rd floor, in Malone, open Monday to Friday, 8 a.m. to 4 p.m. Call 518-481-1526, or the statewide NY Connects line at 1-800-342-9871."
+   },
+   {
+    "name": "In-home help (EISEP)",
+    "desc": "EISEP offers case management, help with personal care and household tasks, and respite for caregivers of people 60 and older who need help with daily activities and are not eligible for the same help under Medicaid. Call the Office for the Aging at 518-481-1526."
+   },
+   {
+    "name": "Home delivered and congregate meals",
+    "desc": "The Office for the Aging offers home delivered meals and congregate meals. Call 518-481-1526 for the nearest site, the menu and how to sign up."
+   },
+   {
+    "name": "Emergency response and Project Lifesaver",
+    "desc": "The office lists a Personal Emergency Response System program and Project Lifesaver among its services. Call 518-481-1526 to ask how each works and who qualifies."
+   },
+   {
+    "name": "Medicare counseling (HIICAP)",
+    "desc": "Free one-on-one counseling on Medicare Parts A and B, Medigap, Medicare Advantage, Part D drug plans, EPIC and Medicaid. Counselors compare options, help with applications and answer billing questions. Call 518-481-1527, or the statewide HIICAP line at 1-800-701-0501."
+   },
+   {
+    "name": "Transportation",
+    "desc": "Franklin County Public Transportation runs fixed routes that can deviate up to 3/4 of a mile, plus curb to curb demand response service to outlying areas. Book demand response rides by the end of business the day before. The senior fare is $2 one way, but it is not valid on the Adirondack or Plattsburgh runs. Call dispatch at 518-483-9000, weekdays."
+   },
+   {
+    "name": "Medicaid and Medicaid home care",
+    "desc": "Call the Department of Social Services at 518-481-1808 about Medicaid, including personal care through licensed home health agencies. To request Medicaid personal care, call the New York Independent Assessor at 1-855-222-8350. Medicaid members can book rides to medical appointments at 1-888-262-3975."
+   },
+   {
+    "name": "HEAP and SNAP",
+    "desc": "The Department of Social Services HEAP line is 518-481-1807 and SNAP is 518-481-1808. The county lists its main DSS office at 184 Finney Boulevard in Malone and an outreach office at 3 Main Street in Saranac Lake."
+   }
+  ],
+  "howto": "<p>Start with the Franklin County Office for the Aging at 355 West Main Street, 3rd floor, in Malone, <span class=\"tel\">518-481-1526</span>, open Monday to Friday, 8 a.m. to 4 p.m.</p><ol><li><strong>Ask about help at home.</strong> NY Connects can lay out every option and check for EISEP. Our <a href=\"#/article/eisep-ny\">EISEP guide</a> and <a href=\"#/article/ny-connects\">NY Connects guide</a> explain how this works.</li><li><strong>Line up meals.</strong> Call <span class=\"tel\">518-481-1526</span> about home delivered meals or the nearest lunch site.</li><li><strong>Check Medicaid home care.</strong> Call the Department of Social Services at <span class=\"tel\">518-481-1808</span>. To request Medicaid personal care, call the New York Independent Assessor at <span class=\"tel\">1-855-222-8350</span>. Read <a href=\"#/article/medicaid-ny-seniors\">Medicaid for older New Yorkers</a> and our <a href=\"#/article/cdpap-ny\">CDPAP guide</a>.</li><li><strong>Get the legal papers signed.</strong> Make sure a health care proxy and power of attorney are signed while your parent can still decide. See <a href=\"#/article/power-of-attorney-ny\">power of attorney in New York</a> and <a href=\"#/article/health-care-proxy-molst-ny\">health care proxy and MOLST</a>.</li></ol><p>If you think an adult is being abused, neglected or exploited, call Franklin County Adult Protective Services at <span class=\"tel\">518-481-1815</span>. Call 911 if someone is in danger now. The statewide NYS Adult Protective Services Helpline is <span class=\"tel\">1-844-697-3505</span>, weekdays 8:30 a.m. to 8 p.m. Our <a href=\"#/article/adult-protective-services-ny\">APS guide</a> covers what to expect. For a problem in a nursing home or adult care home, the Long Term Care Ombudsman Program is at <span class=\"tel\">1-855-582-6769</span>.</p>",
+  "faq": [
+   {
+    "q": "How do I get home care for my mom in Saranac Lake?",
+    "a": "Call the Franklin County Office for the Aging at 518-481-1526 and ask about EISEP, which helps people 60 and older who need help with daily activities and are not eligible for the same help under Medicaid. If she has Medicaid, call the New York Independent Assessor at 1-855-222-8350 to request personal care."
+   },
+   {
+    "q": "Who can help my dad pick a Medicare plan in Tupper Lake?",
+    "a": "The Office for the Aging's HIICAP counselors give free one-on-one help comparing Medicare Advantage, Medigap and Part D plans, and with EPIC. Call 518-481-1527, or the statewide HIICAP line at 1-800-701-0501."
+   },
+   {
+    "q": "Does Franklin County deliver meals to homebound seniors?",
+    "a": "Yes. The Office for the Aging offers home delivered meals as well as congregate meals. Call 518-481-1526."
+   },
+   {
+    "q": "Where do seniors apply for HEAP in Franklin County?",
+    "a": "Call the Department of Social Services HEAP line at 518-481-1807. The county lists its main DSS office at 184 Finney Boulevard in Malone and an outreach office at 3 Main Street in Saranac Lake."
+   },
+   {
+    "q": "How do Medicaid members in Franklin County get a ride to the doctor?",
+    "a": "Medicaid members book rides to medical appointments at 1-888-262-3975."
+   },
+   {
+    "q": "Who do I call if I think my father is being neglected in Malone?",
+    "a": "Call Franklin County Adult Protective Services at 518-481-1815. If he is in danger right now, call 911. The statewide NYS Adult Protective Services Helpline is 1-844-697-3505, weekdays 8:30 a.m. to 8 p.m."
+   }
+  ]
  },
  {
   "slug": "fulton",
@@ -2936,15 +3384,7 @@
    ],
    [
     "USFWS: Iroquois NWR",
-    "https://www.fws.gov/refuge/iroquois/visit-us"
-   ],
-   [
-    "Genesee County Parks",
-    "https://www.geneseeny.gov/Department-Content/Parks-Recreation-and-Forestry"
-   ],
-   [
-    "NYS Parks: Darien Lakes",
-    "https://parks.ny.gov/parks/darienlakes/details.aspx"
+    "https://fws.gov/refuge/iroquois/visit-us"
    ],
    [
     "NYS County Seats (data.ny.gov)",
@@ -2961,10 +3401,131 @@
    [
     "RTS contact numbers by county",
     "https://www.myrts.com/Contact-Us"
+   ],
+   [
+    "Genesee County: In Home Services",
+    "https://www.geneseeny.gov/Department-Content/Office-For-The-Aging/In-Home-Services"
+   ],
+   [
+    "Genesee County: Nutrition Programs",
+    "https://www.geneseeny.gov/Department-Content/Office-For-The-Aging/Nutrition-Programs"
+   ],
+   [
+    "Genesee County: Caregivers",
+    "https://www.geneseeny.gov/Department-Content/Office-For-The-Aging/Caregivers"
+   ],
+   [
+    "Genesee County: Medicare Insurance Assistance",
+    "https://www.geneseeny.gov/Department-Content/Office-For-The-Aging/Medicare-Insurance-Assistance"
+   ],
+   [
+    "Genesee County: Financial Assistance",
+    "https://www.geneseeny.gov/Department-Content/Office-For-The-Aging/Financial-Assistance"
+   ],
+   [
+    "Genesee County: OFA FAQs",
+    "https://www.geneseeny.gov/Department-Content/Office-For-The-Aging/OFA-FAQs"
+   ],
+   [
+    "Genesee County Office for the Aging: Reaching Out Directory 2025",
+    "https://www.geneseeny.gov/files/sharedassets/county/v/1/ofa/reaching-out-directory/2025-reaching-out-directory.pdf"
+   ],
+   [
+    "Genesee County Social Services: Services",
+    "https://www.geneseeny.gov/Department-Content/Social-Services/Services"
+   ],
+   [
+    "NYSOFA: Health Insurance Information, Counseling and Assistance Programs (HIICAP)",
+    "https://aging.ny.gov/health-insurance-information-counseling-and-assistance-programs"
+   ],
+   [
+    "NYSOFA: Elder Abuse Prevention and Interventions",
+    "https://aging.ny.gov/programs/elder-abuse"
+   ],
+   [
+    "NYSOFA: Long Term Care Ombudsman Program facility information document",
+    "https://aging.ny.gov/system/files/documents/2023/03/ombudsman-program-facility-information-document_spanish-us_final.pdf"
+   ],
+   [
+    "NYS Parks: Darien Lakes amenities",
+    "https://parks.ny.gov/parks/144/amenities-activities.aspx"
+   ],
+   [
+    "Genesee County Parks: Park Information",
+    "https://www.geneseeny.gov/Community/Parks/Pavilion-Reservation"
+   ],
+   [
+    "Genesee County Parks: Programs",
+    "https://www.geneseeny.gov/Department-Content/Parks-Recreation-and-Forestry/Park-Programs-and-Education-Resources"
    ]
   ],
   "verified": true,
-  "checked": "2026-11-25"
+  "checked": "2026-12-08",
+  "services": [
+   {
+    "name": "NY Connects",
+    "desc": "The Office for the Aging at 2 Bank Street in Batavia runs NY Connects, which helps families find services and plan for long term care. Call 585-343-1611."
+   },
+   {
+    "name": "In-home help (EISEP)",
+    "desc": "Case management and non-medical help at home, such as housekeeping and personal care, for people 60 and older with functional limitations whose needs aren't covered by Medicaid, Medicare or other insurance. A fee based on household income may apply. Call 585-343-1611."
+   },
+   {
+    "name": "Meals on Wheels",
+    "desc": "Delivered Monday to Friday between 11 a.m. and 1:30 p.m. to residents 60 and older who are incapacitated by accident, illness or frailty, lack help from family, friends or neighbors, and can't prepare meals. There is no income requirement. The suggested contribution is $4 for the noon meal. Call 585-343-1611 to refer someone."
+   },
+   {
+    "name": "Dining sites",
+    "desc": "Lunch at noon at the Batavia Senior Center, 2 Bank Street (Monday, Thursday and Friday), Havenwood Congregate Apartments, 240 Richmond Avenue in Batavia (weekdays, 585-344-1330), Corfu United Presbyterian Church, 63 Alleghany Street (Thursday) and Leisuretimers, 364 Bloomingdale Road in Akron (Tuesday). Reserve ahead with the site manager. The suggested contribution is $4 for people 60 and older."
+   },
+   {
+    "name": "Caregiver support",
+    "desc": "An Alzheimer's and dementia support group meets the third Thursday of each month at 1 p.m., and Caring Connections meets the first Tuesday at 4:30 p.m. The office also offers in-home respite. Call 585-343-1611."
+   },
+   {
+    "name": "Medicare counseling (HIICAP)",
+    "desc": "Free, confidential help from state-certified counselors who are not sales agents, plus Medicare 101 classes. Call 585-343-1611 for questions or an appointment."
+   },
+   {
+    "name": "Legal help and rides",
+    "desc": "The Office for the Aging lists legal services for older adults and transportation coordination, including medical rides, at 585-343-1611. RTS Genesee runs public buses at 585-343-3079."
+   },
+   {
+    "name": "Medicaid home care, HEAP and SNAP",
+    "desc": "The Department of Social Services is at 5130 East Main Street in Batavia. Call 585-344-2580, extension 6484, for personal care aide referrals, extension 6524 for HEAP, and 585-344-2587 for Medicaid and SNAP. The Office for the Aging also helps with HEAP at 585-343-1611."
+   },
+   {
+    "name": "Long Term Care Ombudsman",
+    "desc": "Ombudsmen advocate for residents of nursing homes, assisted living and other licensed adult care homes, and help resolve complaints. Call 1-855-582-6769."
+   }
+  ],
+  "howto": "<p>Start with the Genesee County Office for the Aging at 2 Bank Street in Batavia, <span class=\"tel\">585-343-1611</span>. In-person services returned to 2 Bank Street on November 4, 2026. The Department of Social Services is at 5130 East Main Street in Batavia, <span class=\"tel\">585-344-2580</span>.</p><ol><li><strong>Ask about help at home.</strong> An EISEP case manager can check whether your parent qualifies for housekeeping or personal care and whether a fee applies. Our <a href=\"#/article/eisep-ny\">EISEP guide</a> and <a href=\"#/article/ny-connects\">NY Connects guide</a> explain how this works.</li><li><strong>Line up meals.</strong> Call <span class=\"tel\">585-343-1611</span> about Meals on Wheels, or call a dining site ahead to reserve lunch.</li><li><strong>Check Medicaid home care.</strong> Call Social Services at <span class=\"tel\">585-344-2580</span>, extension 6484, about personal care aide services. Read <a href=\"#/article/medicaid-ny-seniors\">Medicaid for older New Yorkers</a> and our <a href=\"#/article/cdpap-ny\">CDPAP guide</a>.</li><li><strong>Get the legal papers signed.</strong> Ask the Office for the Aging about its legal services. Make sure a health care proxy and power of attorney are signed while your parent can still decide. See <a href=\"#/article/power-of-attorney-ny\">power of attorney in New York</a> and <a href=\"#/article/health-care-proxy-molst-ny\">health care proxy and MOLST</a>.</li></ol><p>If you think an adult is being abused, neglected or exploited, call Genesee County Adult Protective Services at <span class=\"tel\">585-344-2580</span>, extension 6484. Call 911 if someone is in danger now. The statewide NYS Adult Protective Services Helpline is <span class=\"tel\">1-844-697-3505</span>, weekdays 8:30 a.m. to 8 p.m. Our <a href=\"#/article/adult-protective-services-ny\">APS guide</a> covers what to expect.</p>",
+  "faq": [
+   {
+    "q": "How do I get home care for my mom in Batavia?",
+    "a": "Call the Genesee County Office for the Aging at 585-343-1611 and ask about EISEP, which offers housekeeping and personal care for people 60 and older whose needs aren't covered by insurance, sometimes with a fee based on income. If she has Medicaid, call Social Services at 585-344-2580, extension 6484, about personal care aide services."
+   },
+   {
+    "q": "Does Genesee County deliver Meals on Wheels?",
+    "a": "Yes. Meals come Monday to Friday between 11 a.m. and 1:30 p.m. for residents 60 and older who can't prepare meals because of accident, illness or frailty and lack help from family, friends or neighbors. The suggested contribution is $4. Call 585-343-1611."
+   },
+   {
+    "q": "Where can my dad eat lunch with other people near Le Roy?",
+    "a": "The nearest county dining sites are in Batavia: the Batavia Senior Center at 2 Bank Street (Monday, Thursday and Friday) and Havenwood Congregate Apartments at 240 Richmond Avenue (weekdays). There is also a Thursday lunch at Corfu United Presbyterian Church. Call the site ahead to reserve. The suggested contribution is $4 for people 60 and older."
+   },
+   {
+    "q": "Where do seniors apply for HEAP in Genesee County?",
+    "a": "Call the Department of Social Services HEAP unit at 585-344-2580, extension 6524, or apply online at myBenefits.ny.gov. The Office for the Aging (585-343-1611) can also help."
+   },
+   {
+    "q": "Is there a dementia caregiver support group in Batavia?",
+    "a": "Yes. The Office for the Aging lists an Alzheimer's and dementia support group on the third Thursday of each month at 1 p.m. Call 585-343-1611 for the location and to ask about in-home respite."
+   },
+   {
+    "q": "Who do I call if I think my father is being neglected in Oakfield?",
+    "a": "Call Genesee County Adult Protective Services at 585-344-2580, extension 6484. If he is in danger right now, call 911. The statewide NYS Adult Protective Services Helpline is 1-844-697-3505, weekdays 8:30 a.m. to 8 p.m."
+   }
+  ]
  },
  {
   "slug": "greene",
@@ -3617,7 +4178,7 @@
    "Livonia",
    "Nunda"
   ],
-  "intro": "Livingston County sits in the Genesee River valley south of Rochester, from Avon and Geneseo down to Dansville. The Livingston County Office for the Aging in Mount Morris offers home delivered meals, senior sites, dementia care help, legal services and HEAP for people 60 and older. It also puts on Seniorama, and RTS Livingston runs public bus and on demand rides.",
+  "intro": "Livingston County sits in the Genesee River valley south of Rochester, from Avon and Geneseo down to Dansville. The Livingston County Office for the Aging in Mount Morris offers home delivered meals, senior sites, dementia care help, legal services and HEAP for people 60 and older. RTS Livingston runs public bus and on demand rides.",
   "agingOffice": {
    "name": "Livingston County Office for the Aging",
    "phone": "585-243-7520",
@@ -3653,10 +4214,6 @@
     "https://www.myrts.com/Livingston"
    ],
    [
-    "NYS Parks: Letchworth",
-    "https://parks.ny.gov/parks/letchworth/details.aspx"
-   ],
-   [
     "NYS County Seats (data.ny.gov)",
     "https://data.ny.gov/d/4xc7-bukh"
    ],
@@ -3675,10 +4232,135 @@
    [
     "RTS contact numbers by county",
     "https://www.myrts.com/Contact-Us"
+   ],
+   [
+    "Livingston County: Office for the Aging facility",
+    "https://livingstoncountyny.gov/facilities/facility/details/Office-for-the-Aging-23"
+   ],
+   [
+    "Livingston County: NY Connects/Information and Assistance",
+    "https://www.livingstoncountyny.gov/1652/NY-ConnectsInformation-and-Assistance"
+   ],
+   [
+    "Livingston County: Expanded In-Home Services",
+    "https://www.livingstoncountyny.gov/593/Expanded-In-Home-Services-for-the-Elderl"
+   ],
+   [
+    "Livingston County: Home Delivered Meals",
+    "https://www.livingstoncountyny.gov/589/Home-Delivered-Meals"
+   ],
+   [
+    "Livingston County: Senior Sites",
+    "https://www.livingstoncountyny.gov/590/Senior-Sites"
+   ],
+   [
+    "Livingston County: Caregiver Support Services",
+    "https://www.livingstoncountyny.gov/598/Caregiver-Support-Services"
+   ],
+   [
+    "Livingston County: Legal Services",
+    "https://www.livingstoncountyny.gov/594/Legal-Services-for-the-Elderly"
+   ],
+   [
+    "Livingston County: Health Insurance Information Counseling",
+    "https://www.livingstoncountyny.gov/595/Health-Insurance-Information-Counseling"
+   ],
+   [
+    "Livingston County: Home Energy Assistance Program",
+    "https://www.livingstoncountyny.gov/596/Home-Energy-Assistance-Program"
+   ],
+   [
+    "Livingston County: Services for Children, Families and Adults",
+    "https://www.livingstoncountyny.gov/568/Services-for-Children-Families-and-Adult"
+   ],
+   [
+    "Livingston County: Social Services directory",
+    "https://www.livingstoncountyny.gov/m/directory/department?did=15"
+   ],
+   [
+    "NYSOFA: Health Insurance Information, Counseling and Assistance Programs (HIICAP)",
+    "https://aging.ny.gov/health-insurance-information-counseling-and-assistance-programs"
+   ],
+   [
+    "NYSOFA: Elder Abuse Prevention and Interventions",
+    "https://aging.ny.gov/programs/elder-abuse"
+   ],
+   [
+    "NYSOFA: Long Term Care Ombudsman Program facility information document",
+    "https://aging.ny.gov/system/files/documents/2023/03/ombudsman-program-facility-information-document_spanish-us_final.pdf"
+   ],
+   [
+    "NYS Parks: Letchworth activities and amenities",
+    "https://parks.ny.gov/parks/letchworth/activities.aspx"
    ]
   ],
   "verified": true,
-  "checked": "2026-11-25"
+  "checked": "2026-12-08",
+  "services": [
+   {
+    "name": "NY Connects",
+    "desc": "Office for the Aging staff give information on services and supports for older adults, people with disabilities and caregivers, screen for benefits and help with applications. Call 585-243-7520 or toll free 1-888-443-7520."
+   },
+   {
+    "name": "In-home help (EISEP)",
+    "desc": "The Expanded In-Home Services for the Elderly Program helps people 60 and older stay at home with non-medical personal care, housekeeper and chore aides, and case management, after an assessment by staff. Aide services have a sliding-scale cost share, and the other services are free. Call 585-243-7520."
+   },
+   {
+    "name": "Home delivered meals",
+    "desc": "A noon meal Monday to Friday for residents 60 and older, regardless of income, who can't prepare meals or get to a senior site because of illness or disability. Service starts after an in-home assessment. SNAP (EBT) benefits are accepted and no one is denied a meal for being unable to pay. Call 585-243-7520."
+   },
+   {
+    "name": "Senior sites",
+    "desc": "Lunch sites for residents 60 and older: Avon (Village Building, 74 Genesee Street, Tuesday to Friday, 585-226-6353), Dansville (United Methodist Church, 5 Chestnut Avenue, Monday to Thursday, 585-335-8130), Mt. Morris (VFW Post 547, 3 Elm Street, Monday to Thursday, 585-658-4513) and Wildbriar Estates in Livonia (17 Wildbriar Drive, Monday to Thursday, 585-346-0010). Reservations are requested, so call the site, and ask about rides."
+   },
+   {
+    "name": "Caregiver support",
+    "desc": "Caregiver Support Services, run with UR Medicine Noyes Health, helps spouses, adult children and other family caregivers with support groups (with the Alzheimer's Association), respite, training and newsletters. Call the caregiver coordinator at 585-335-4358."
+   },
+   {
+    "name": "Legal help",
+    "desc": "Legal Assistance of Western New York gives advice on powers of attorney and other civil matters to older adults through the Office for the Aging. There is often a waiting list. Call 585-243-7520."
+   },
+   {
+    "name": "Medicare counseling",
+    "desc": "Lifespan now handles Medicare questions for Livingston County residents, with information on Medicare A, B and D, EPIC and Medigap. Call 585-498-4034 or 1-866-454-5110."
+   },
+   {
+    "name": "HEAP, SNAP and Medicaid",
+    "desc": "The Office for the Aging helps residents 60 and older who meet income guidelines apply for HEAP each year at 585-243-7520. SNAP, Medicaid and Medicaid home care (Personal Care Services and CDPAP) go through the Department of Social Services at 1 Murray Hill Drive in Mt. Morris, 585-243-7300, weekdays 8 a.m. to 4 p.m."
+   },
+   {
+    "name": "Long Term Care Ombudsman",
+    "desc": "Ombudsmen advocate for residents of nursing homes, assisted living and other licensed adult care homes, and help resolve complaints. Call 1-855-582-6769."
+   }
+  ],
+  "howto": "<p>Start with the Livingston County Office for the Aging at 3 Murray Hill Drive in Mt. Morris, <span class=\"tel\">585-243-7520</span> or toll free <span class=\"tel\">1-888-443-7520</span>, weekdays 8 a.m. to 4 p.m. The Department of Social Services is at 1 Murray Hill Drive, <span class=\"tel\">585-243-7300</span>.</p><ol><li><strong>Ask for an in-home assessment.</strong> EISEP covers non-medical personal care and housekeeper and chore aides for people 60 and older, with a sliding-scale fee for aide services. Our <a href=\"#/article/eisep-ny\">EISEP guide</a> and <a href=\"#/article/ny-connects\">NY Connects guide</a> explain how this works.</li><li><strong>Line up meals.</strong> Ask the Office for the Aging about home delivered meals, or call a senior site in Avon, Dansville, Mt. Morris or Livonia to reserve lunch.</li><li><strong>Check Medicaid home care.</strong> Ask Social Services at <span class=\"tel\">585-243-7300</span> about Medicaid, Personal Care Services and consumer directed care. Read <a href=\"#/article/medicaid-ny-seniors\">Medicaid for older New Yorkers</a> and our <a href=\"#/article/cdpap-ny\">CDPAP guide</a>.</li><li><strong>Get the legal papers signed.</strong> Ask the Office for the Aging about advice on a power of attorney through Legal Assistance of Western New York. Make sure a health care proxy is signed too. See <a href=\"#/article/power-of-attorney-ny\">power of attorney in New York</a> and <a href=\"#/article/health-care-proxy-molst-ny\">health care proxy and MOLST</a>.</li></ol><p>If you think an adult is being abused, neglected or exploited, call Livingston County Social Services at <span class=\"tel\">585-243-7300</span> and ask for the Adult Services Unit. Call 911 if someone is in danger now. The statewide NYS Adult Protective Services Helpline is <span class=\"tel\">1-844-697-3505</span>, weekdays 8:30 a.m. to 8 p.m. Our <a href=\"#/article/adult-protective-services-ny\">APS guide</a> covers what to expect.</p>",
+  "faq": [
+   {
+    "q": "How do I get home care for my mom in Geneseo?",
+    "a": "Call the Livingston County Office for the Aging at 585-243-7520 (toll free 1-888-443-7520) and ask about EISEP. After an assessment, it can provide non-medical personal care and housekeeper or chore aides for people 60 and older, with a sliding-scale fee for aide services. If she has Medicaid, ask Social Services at 585-243-7300 about Personal Care Services or CDPAP."
+   },
+   {
+    "q": "Does Livingston County deliver meals to seniors?",
+    "a": "Yes. Home delivered meals come Monday to Friday for residents 60 and older who can't cook or get to a senior site because of illness or disability, regardless of income. Call 585-243-7520 to set up the in-home assessment."
+   },
+   {
+    "q": "Where can my dad get lunch with other people in Dansville?",
+    "a": "The Dansville Senior Site at the Dansville United Methodist Church, 5 Chestnut Avenue, is open Monday to Thursday. Call 585-335-8130 to reserve. There are also sites in Avon, Mt. Morris and Livonia for residents 60 and older."
+   },
+   {
+    "q": "Who helps with Medicare questions in Livingston County?",
+    "a": "Lifespan now handles Medicare counseling for Livingston County residents. Call 585-498-4034 or 1-866-454-5110 for information on Medicare A, B and D, EPIC and Medigap."
+   },
+   {
+    "q": "Is there help for caregivers of a parent with dementia in Livingston County?",
+    "a": "Yes. Caregiver Support Services, run with UR Medicine Noyes Health, offers support groups with the Alzheimer's Association, respite, training and newsletters. Call 585-335-4358."
+   },
+   {
+    "q": "Who do I call if I think my father is being neglected in Avon?",
+    "a": "Call Livingston County Social Services at 585-243-7300 and ask for the Adult Services Unit. If he is in danger right now, call 911. The statewide NYS Adult Protective Services Helpline is 1-844-697-3505, weekdays 8:30 a.m. to 8 p.m."
+   }
+  ]
  },
  {
   "slug": "madison",
@@ -7600,16 +8282,16 @@
    "Waddington",
    "Morristown"
   ],
-  "intro": "St. Lawrence County is the largest county in New York State, stretching from the St. Lawrence River into the northwestern Adirondacks. The St. Lawrence County Office for the Aging offers meals at nutrition centers and home delivered meals, home care, caregiver support, legal services, health insurance counseling and NY Connects. It also offers medical transportation, and the county's public bus service is run by St. Lawrence NYSARC.",
+  "intro": "St. Lawrence County is the largest county in New York State, stretching from the St. Lawrence River into the northwestern Adirondacks. The St. Lawrence County Office for the Aging offers meals at nutrition centers and home delivered meals, home care, caregiver support, legal services, health insurance counseling and NY Connects. It also arranges rides through the Volunteer Transportation Center for older adults without Medicaid or another ride, and the county's public bus service is run by St. Lawrence NYSARC.",
   "agingOffice": {
    "name": "St. Lawrence County Office for the Aging",
    "phone": "315-386-4730",
    "url": "https://stlawco.gov/Departments/OfficefortheAging/"
   },
   "transport": {
-   "name": "Office for the Aging medical transportation",
-   "phone": "315-386-4730",
-   "url": "https://stlawco.gov/Departments/OfficefortheAging/"
+   "name": "Volunteer Transportation Center (Office for the Aging transportation)",
+   "phone": "315-714-2034",
+   "url": "https://stlawco.gov/Departments/OfficefortheAging/Services"
   },
   "dss": {
    "name": "St. Lawrence County Department of Social Services",
@@ -7637,10 +8319,131 @@
    [
     "New York State Library: Outline Map of NYS Counties (county seats)",
     "https://nysl.nysed.gov/node/3062"
+   ],
+   [
+    "St. Lawrence County: Office for the Aging Services",
+    "https://stlawco.gov/Departments/OfficefortheAging/Services"
+   ],
+   [
+    "St. Lawrence County: Office for the Aging (nutrition sites)",
+    "https://stlawco.gov/node/285"
+   ],
+   [
+    "St. Lawrence County DSS: Assistance Programs",
+    "https://stlawco.gov/Departments/SocialServices/AssistancePrograms"
+   ],
+   [
+    "St. Lawrence County DSS: Protective Services for Adults",
+    "https://stlawco.gov/Departments/SocialServices/AdultProtectiveServices"
+   ],
+   [
+    "NY Courts Elder Justice: 4th Judicial District resources",
+    "https://elderjustice.nycourts.gov/resources/Directory/4th.html"
+   ],
+   [
+    "NYSOFA: Elder Abuse Prevention and Interventions",
+    "https://aging.ny.gov/programs/elder-abuse"
+   ],
+   [
+    "NYSOFA: HIICAP",
+    "https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap"
+   ],
+   [
+    "NYSOFA: Medicare and Health Insurance",
+    "https://aging.ny.gov/programs/medicare-and-health-insurance"
+   ],
+   [
+    "NYSOFA: Expanded In-home Services for the Elderly (EISEP)",
+    "https://aging.ny.gov/expanded-home-services-elderly-eisep"
+   ],
+   [
+    "NYS DOH: Long Term Care Ombudsman and resident advocacy services",
+    "https://healthweb-back.health.ny.gov/facilities/adult_care/advocacy_services/"
+   ],
+   [
+    "NYS DOH: Local Departments of Social Services (Medicaid)",
+    "https://healthweb-back.health.ny.gov/health_care/medicaid/ldss.htm"
+   ],
+   [
+    "Local Departments of Social Services (NYS OTDA)",
+    "https://otda.ny.gov/workingfamilies/dss.asp"
+   ],
+   [
+    "St. Lawrence County: About the county",
+    "https://stlawco.gov/About"
+   ],
+   [
+    "St. Lawrence County Public Transit schedule (operated by St. Lawrence NYSARC)",
+    "https://www.stlawco.gov/sites/default/files/PublicTransportation/SLNYSARC%20Trans%20Schedule.pdf"
    ]
   ],
   "verified": true,
-  "checked": "2026-11-25"
+  "checked": "2026-12-08",
+  "services": [
+   {
+    "name": "NY Connects",
+    "desc": "Free information, assistance and referrals for people of any age, run by the Office for the Aging at the Human Service Center, 80 State Highway 310, Suite 7, in Canton. Call 315-386-4730, or the statewide NY Connects line at 1-800-342-9871."
+   },
+   {
+    "name": "In-home help (EISEP)",
+    "desc": "EISEP offers personal care, housekeeping and chore help, and case management for frail older adults who are not eligible for the same help under Medicaid. Services are on a cost share basis. Call 315-386-4730."
+   },
+   {
+    "name": "Senior meals",
+    "desc": "Lunch for people 60 and older and their spouses is served at sites in Brasher Falls (32 Church Street), Canton (37 Riverside Drive), the Gouverneur Community Center, the Morristown Fire Station and Midtown Apartments in Potsdam, most at 11:30 a.m. Reserve 24 hours ahead at 315-386-4730. The suggested contribution is $3 a meal for people 60 and older, and no eligible person is turned away for being unable or unwilling to pay. Home delivered meals and a Grab and Go program are also offered."
+   },
+   {
+    "name": "Home delivered meals",
+    "desc": "Delivery routes cover many towns, including Canton, Potsdam, Gouverneur, Norwood, Norfolk, Madrid, Waddington, Morristown, Hammond, Colton and Star Lake. Call the Office for the Aging at 315-386-4730 to ask about meals."
+   },
+   {
+    "name": "Caregiver support",
+    "desc": "The Office for the Aging helps people caring for someone 60 or older who has serious trouble with daily living. Materials and videos can be reviewed or borrowed from its Caregiver's Resource Center. Call 315-386-4730."
+   },
+   {
+    "name": "Legal help and Medicare counseling",
+    "desc": "The Office for the Aging offers legal counsel and advice in civil matters and legal representation in court. Its HIICAP counselors help with Medicare, managed care and medical bills that are hard to understand. Call 315-386-4730, or the statewide HIICAP line at 1-800-701-0501."
+   },
+   {
+    "name": "Transportation",
+    "desc": "For older adults who don't have Medicaid or another way to get a ride, the Office for the Aging arranges transportation through the Volunteer Transportation Center. Call 315-714-2034."
+   },
+   {
+    "name": "Medicaid and Medicaid home care",
+    "desc": "The Department of Social Services Medicaid office is at 315-379-2119, and personal care questions go to 315-379-2124. To request Medicaid personal care, call the New York Independent Assessor at 1-855-222-8350."
+   },
+   {
+    "name": "HEAP and SNAP",
+    "desc": "The Department of Social Services HEAP office is at 315-379-2303. For SNAP, call 315-379-2155 or 1-800-649-7565. The main desk at 6 Judson Street in Canton is 315-379-2111."
+   }
+  ],
+  "howto": "<p>Start with the St. Lawrence County Office for the Aging at the Human Service Center, 80 State Highway 310, Suite 7, in Canton, <span class=\"tel\">315-386-4730</span>. The office is open Monday to Friday, 8 a.m. to 4 p.m. The same number reaches NY Connects and the meal program.</p><ol><li><strong>Ask about help at home.</strong> Ask about EISEP, which offers personal care, housekeeping and case management with a cost share. Our <a href=\"#/article/eisep-ny\">EISEP guide</a> and <a href=\"#/article/ny-connects\">NY Connects guide</a> explain how this works.</li><li><strong>Line up meals.</strong> Call <span class=\"tel\">315-386-4730</span> to ask about home delivered meals, or reserve lunch at a site in Brasher Falls, Canton, Gouverneur, Morristown or Potsdam at least 24 hours ahead.</li><li><strong>Check Medicaid home care.</strong> Call the Medicaid office at <span class=\"tel\">315-379-2119</span>. To request Medicaid personal care, call the New York Independent Assessor at <span class=\"tel\">1-855-222-8350</span>. Read <a href=\"#/article/medicaid-ny-seniors\">Medicaid for older New Yorkers</a> and our <a href=\"#/article/cdpap-ny\">CDPAP guide</a>.</li><li><strong>Get the legal papers signed.</strong> Ask the Office for the Aging about its legal services. Make sure a health care proxy and power of attorney are signed while your parent can still decide. See <a href=\"#/article/power-of-attorney-ny\">power of attorney in New York</a> and <a href=\"#/article/health-care-proxy-molst-ny\">health care proxy and MOLST</a>.</li></ol><p>If you think an adult is being abused, neglected or exploited, call St. Lawrence County Adult Protective Services at <span class=\"tel\">315-379-2148</span> (Department of Social Services, 6 Judson Street, Canton). Call 911 if someone is in danger now. The statewide NYS Adult Protective Services Helpline is <span class=\"tel\">1-844-697-3505</span>, weekdays 8:30 a.m. to 8 p.m. Our <a href=\"#/article/adult-protective-services-ny\">APS guide</a> covers what to expect. For a problem in a nursing home or adult care home, the Long Term Care Ombudsman Program is at <span class=\"tel\">1-855-582-6769</span>.</p>",
+  "faq": [
+   {
+    "q": "How do I get home care for my mom in Potsdam?",
+    "a": "Call the St. Lawrence County Office for the Aging at 315-386-4730 and ask about EISEP, which offers personal care, housekeeping and case management for frail older adults who are not eligible for the same help under Medicaid, with a cost share. If she has Medicaid, call the New York Independent Assessor at 1-855-222-8350 to request personal care. Personal care questions at the Department of Social Services go to 315-379-2124."
+   },
+   {
+    "q": "Where can my dad get a hot lunch with other people in Gouverneur?",
+    "a": "The Office for the Aging serves lunch at the Gouverneur Community Center, 4673 State Highway 58, for people 60 and older and their spouses. Call 315-386-4730 at least 24 hours ahead to reserve. The suggested contribution is $3, and no eligible person is turned away for being unable to pay."
+   },
+   {
+    "q": "Does St. Lawrence County deliver meals to homebound seniors?",
+    "a": "Yes. The Office for the Aging runs home delivered meal routes in many towns, including Canton, Potsdam, Gouverneur, Norwood, Madrid, Waddington and Morristown. Call 315-386-4730."
+   },
+   {
+    "q": "How can an older adult get a ride to the doctor in St. Lawrence County?",
+    "a": "For older adults who don't have Medicaid or another ride, the Office for the Aging arranges transportation through the Volunteer Transportation Center at 315-714-2034."
+   },
+   {
+    "q": "Where do seniors apply for HEAP in St. Lawrence County?",
+    "a": "Call the Department of Social Services HEAP office at 315-379-2303. The department is at 6 Judson Street in Canton, and its main number is 315-379-2111."
+   },
+   {
+    "q": "Who do I call if I think my father is being neglected in Ogdensburg?",
+    "a": "Call St. Lawrence County Adult Protective Services at 315-379-2148. If he is in danger right now, call 911. The statewide NYS Adult Protective Services Helpline is 1-844-697-3505, weekdays 8:30 a.m. to 8 p.m."
+   }
+  ]
  },
  {
   "slug": "staten-island",
@@ -9488,7 +10291,7 @@
    },
    {
     "name": "Central Park Area, Lyons",
-    "note": "The village green has benches, a bandstand and fountains."
+    "note": "The village's Central Park area has benches, a bandstand and fountains."
    },
    {
     "name": "Empire State Trail, Palmyra to Newark",
@@ -9521,10 +10324,6 @@
     "https://empiretrail.ny.gov/rochester-syracuse/palmyra-newark"
    ],
    [
-    "NYS Parks: Chimney Bluffs",
-    "https://parks.ny.gov/parks/chimneybluffs/details.aspx"
-   ],
-   [
     "NYS County Seats (data.ny.gov)",
     "https://data.ny.gov/d/4xc7-bukh"
    ],
@@ -9543,10 +10342,131 @@
    [
     "RTS contact numbers by county",
     "https://www.myrts.com/Contact-Us"
+   ],
+   [
+    "Wayne County: Health, Nutrition, & Wellness",
+    "https://www.waynecountyny.gov/162/Health-Nutrition-Wellness"
+   ],
+   [
+    "Wayne County: NY Connects",
+    "https://www.waynecountyny.gov/169/NY-Connects"
+   ],
+   [
+    "Wayne County: Caregiver Services",
+    "https://www.waynecountyny.gov/661/Caregiver-Services"
+   ],
+   [
+    "Wayne County: Medicare Insurance",
+    "https://www.waynecountyny.gov/161/Medicare-Insurance"
+   ],
+   [
+    "Wayne County: Adult Services",
+    "https://www.waynecountyny.gov/673/Adult-Services"
+   ],
+   [
+    "Wayne County: HEAP",
+    "https://www.waynecountyny.gov/677/Home-Energy-Assistance-Program-HEAP"
+   ],
+   [
+    "Wayne County: SNAP",
+    "https://www.waynecountyny.gov/539/Supplemental-Nutrition-Assistance-Progra"
+   ],
+   [
+    "Wayne County: Medicaid",
+    "https://www.waynecountyny.gov/678/Medicaid"
+   ],
+   [
+    "RTS Wayne: Fares and Passes",
+    "https://www.myrts.com/Wayne/Enjoy-The-Ride-Guide/Fares-and-Passes"
+   ],
+   [
+    "NYSOFA: Health Insurance Information, Counseling and Assistance Programs (HIICAP)",
+    "https://aging.ny.gov/health-insurance-information-counseling-and-assistance-programs"
+   ],
+   [
+    "NYSOFA: Elder Abuse Prevention and Interventions",
+    "https://aging.ny.gov/programs/elder-abuse"
+   ],
+   [
+    "NYSOFA: Long Term Care Ombudsman Program facility information document",
+    "https://aging.ny.gov/system/files/documents/2023/03/ombudsman-program-facility-information-document_spanish-us_final.pdf"
+   ],
+   [
+    "NYS Parks: Chimney Bluffs amenities",
+    "https://parks.ny.gov/parks/chimneybluffs/amenities.aspx"
+   ],
+   [
+    "NY Department of Health: New York Independent Assessor Program FAQs",
+    "https://healthweb-back.health.ny.gov/health_care/medicaid/redesign/nyiap/faqs/october2025.htm"
    ]
   ],
   "verified": true,
-  "checked": "2026-11-25"
+  "checked": "2026-12-08",
+  "services": [
+   {
+    "name": "NY Connects",
+    "desc": "Free, unbiased information on long term care options, paid privately, through insurance or through a government program. Staff assess needs, match them with community resources and help arrange services. Call 315-946-5624, weekdays 8 a.m. to 4 p.m."
+   },
+   {
+    "name": "Home delivered meals",
+    "desc": "Meals for older adults who can't prepare meals on their own or are nutritionally at risk. An in-home assessment is required. There is no cost, contributions are voluntary, and no one is denied a meal for being unable or unwilling to contribute. Call 315-946-5624 to refer someone or schedule the assessment."
+   },
+   {
+    "name": "Lunch Club 60",
+    "desc": "Hot noontime meals Monday to Friday at sites around the county, planned by a registered dietitian. Call the site at least 24 hours ahead to reserve. The suggested contribution is $3 for people 60 and older, and transportation is available to the Clyde and Palmyra sites."
+   },
+   {
+    "name": "Medicare help",
+    "desc": "The Department of Aging and Youth gives free, unbiased help comparing Medicare health and prescription plans, and holds free Medicare 101 classes (register ahead). Call 315-946-5624. You can also reach Medicare counseling (HIICAP) through the statewide line, 1-800-701-0501, which routes you to your county."
+   },
+   {
+    "name": "Caregiver support",
+    "desc": "Caregivers can call with questions, and NY Connects or case management staff connect them to resources. The department lists an Alzheimer's Association support group in Newark for people living with dementia and their care partners, plus online caregiver training at newyork-caregivers.com. Call 315-946-5624."
+   },
+   {
+    "name": "Friendly Callers and nutrition counseling",
+    "desc": "The department can link an older adult with a Friendly Caller who phones weekly, or as often as wanted, to check in. A registered dietitian also meets with older adults and caregivers about nutrition questions. Call 315-946-5624."
+   },
+   {
+    "name": "Medicaid home care",
+    "desc": "For Medicaid personal care (aide) services, the county directs people to the New York Independent Assessor at 1-855-222-8350. Medicaid questions go to the Department of Social Services at 315-946-4881."
+   },
+   {
+    "name": "HEAP and SNAP",
+    "desc": "Both go through the Department of Social Services at 77 Water Street in Lyons, weekdays 8:30 a.m. to 4:30 p.m. Call 315-946-4881, or apply for regular HEAP online at myBenefits.ny.gov (Emergency HEAP can't be done online). Households with someone 60 or older may qualify for SNAP under different rules."
+   },
+   {
+    "name": "Long Term Care Ombudsman",
+    "desc": "Ombudsmen advocate for residents of nursing homes, assisted living and other licensed adult care homes, and help resolve complaints. Call 1-855-582-6769."
+   }
+  ],
+  "howto": "<p>Start with the Wayne County Department of Aging and Youth at 1519 Nye Road, Suite 300, in Lyons, <span class=\"tel\">315-946-5624</span>, weekdays 8 a.m. to 4 p.m. (the building locks at 4). The Department of Social Services is at 77 Water Street in Lyons, <span class=\"tel\">315-946-4881</span>.</p><ol><li><strong>Call NY Connects about help at home.</strong> Staff assess what your parent needs and help arrange services, whoever is paying. Our <a href=\"#/article/ny-connects\">NY Connects guide</a> and <a href=\"#/article/caregiver-support-ny\">caregiver support guide</a> explain the options.</li><li><strong>Line up meals.</strong> Call <span class=\"tel\">315-946-5624</span> to set up the in-home assessment for home delivered meals. For Lunch Club 60, call the site at least 24 hours ahead.</li><li><strong>Check Medicaid home care.</strong> For Medicaid aide services, call the New York Independent Assessor at <span class=\"tel\">1-855-222-8350</span>. Medicaid questions go to Social Services at <span class=\"tel\">315-946-4881</span>. Read <a href=\"#/article/medicaid-ny-seniors\">Medicaid for older New Yorkers</a> and our <a href=\"#/article/cdpap-ny\">CDPAP guide</a>.</li><li><strong>Get the legal papers signed.</strong> Make sure a health care proxy and power of attorney are signed while your parent can still decide. See <a href=\"#/article/power-of-attorney-ny\">power of attorney in New York</a> and <a href=\"#/article/health-care-proxy-molst-ny\">health care proxy and MOLST</a>.</li></ol><p>If you think an adult is being abused, neglected or exploited, call Wayne County Adult Protective Services at <span class=\"tel\">315-946-4881</span>, extension 1466. APS aims to respond to referrals within 72 business hours. Call 911 if someone is in danger now. The statewide NYS Adult Protective Services Helpline is <span class=\"tel\">1-844-697-3505</span>, weekdays 8:30 a.m. to 8 p.m. Our <a href=\"#/article/adult-protective-services-ny\">APS guide</a> covers what to expect.</p>",
+  "faq": [
+   {
+    "q": "How do I get help at home for my mom in Newark?",
+    "a": "Call NY Connects at the Wayne County Department of Aging and Youth, 315-946-5624. Staff assess her needs and help arrange services. If she has Medicaid and needs aide services, the county directs people to the New York Independent Assessor at 1-855-222-8350."
+   },
+   {
+    "q": "Does Wayne County deliver meals to homebound seniors?",
+    "a": "Yes. Home delivered meals are for older adults who can't prepare meals on their own or are nutritionally at risk, after an in-home assessment. There is no cost, though contributions are welcome. Call 315-946-5624."
+   },
+   {
+    "q": "Where can my dad get a hot lunch with other people near Palmyra?",
+    "a": "Lunch Club 60 serves hot noontime meals Monday to Friday at sites around the county. Transportation is available to the Clyde and Palmyra sites. Call the site at least 24 hours ahead. The suggested contribution is $3 for people 60 and older."
+   },
+   {
+    "q": "Can my mother get a ride to appointments in Sodus without driving?",
+    "a": "RTS Wayne runs Dial-A-Ride for people 60 and older or with a disability for $1.50 a trip. Call 315-946-5617 between 8 a.m. and 4 p.m. on weekdays, at least two weeks ahead. On standard bus routes, people 60 and older pay 50 cents with proof of age."
+   },
+   {
+    "q": "Where do seniors apply for HEAP in Wayne County?",
+    "a": "Call the Department of Social Services at 315-946-4881, or apply online at myBenefits.ny.gov for regular HEAP. The office is at 77 Water Street in Lyons, weekdays 8:30 a.m. to 4:30 p.m. HEAP is first come, first served and closes once funds run out, so apply early."
+   },
+   {
+    "q": "Who do I call if I think my father is being neglected in Lyons?",
+    "a": "Call Wayne County Adult Protective Services at 315-946-4881, extension 1466. If he is in danger right now, call 911. The statewide NYS Adult Protective Services Helpline is 1-844-697-3505, weekdays 8:30 a.m. to 8 p.m."
+   }
+  ]
  },
  {
   "slug": "westchester",
