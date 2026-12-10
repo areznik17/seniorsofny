@@ -908,5 +908,121 @@
   "desc": "NY Connects gives free, confidential information and help with long-term services and supports in Westchester County. Older adults, people with disabilities and family caregivers can call to understand their options, such as in-home care, adult day care, transportation and Medicare and Medicaid.",
   "source": "https://seniorcitizens.westchestercountyny.gov/caregiving/ny-connects-long-term-care",
   "checked": "2026-11-26"
+ },
+ {
+  "name": "Montefiore Nyack Hospital Home Care",
+  "cat": "home-care",
+  "counties": [
+   "Rockland"
+  ],
+  "phone": "845-638-8700",
+  "url": "https://www.montefiorenyack.org/homecare",
+  "desc": "Certified home health agency (CHHA) run by Montefiore Nyack Hospital for adults 18 and older in Rockland County. Nurses, physical, occupational and speech therapy, wound and ostomy care, medical social services and home health aides come to the home, with on-call nurses around the clock. It works with each patient's doctor on a care plan.",
+  "source": "https://profiles.health.ny.gov/home_care/tab_overview/14023",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Accucare Nursing and Home Care",
+  "cat": "home-care",
+  "counties": [
+   "Rockland",
+   "Orange",
+   "Westchester",
+   "Putnam",
+   "Sullivan",
+   "Ulster",
+   "Dutchess",
+   "Bronx"
+  ],
+  "phone": "845-624-0260",
+  "url": "https://www.accucarenursing.com/",
+  "desc": "Licensed home care services agency (LHCSA) based in Nanuet. It offers adult and geriatric care at home, including wound care and infusion, and also provides hospice care.",
+  "source": "https://profiles.health.ny.gov/home_care/tab_overview/13633",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Edison Home Health Care (Help at Home), Spring Valley",
+  "cat": "home-care",
+  "counties": [
+   "Rockland"
+  ],
+  "phone": "718-972-2929",
+  "url": "https://www.helpathome.com/?p=2768",
+  "desc": "Licensed home care services agency (LHCSA) with an office on North Main Street in Spring Valley, part of Help at Home. It provides homemakers, home health aides and personal care aides, 24 hours a day, 7 days a week, and works with many Medicaid plans.",
+  "source": "https://profiles.health.ny.gov/home_care/tab_overview/1254373",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "VNS Health Personal Care",
+  "cat": "home-care",
+  "counties": [
+   "Rockland",
+   "Westchester"
+  ],
+  "phone": "888-735-8913",
+  "url": "https://vnshealth.org/homecare/personal-care",
+  "desc": "Licensed home care services agency (LHCSA) from the nonprofit VNS Health. Home health aides help with bathing, dressing, meals and medication reminders, with private duty nursing, dementia care at home, escorts to medical appointments and respite care for family caregivers. It offers private pay services as well as Medicare and Medicaid covered services.",
+  "source": "https://profiles.health.ny.gov/home_care/tab_overview/13939",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "ArchCare at Home",
+  "cat": "home-care",
+  "counties": [
+   "Rockland",
+   "Orange",
+   "Westchester",
+   "Putnam",
+   "Ulster",
+   "Bronx",
+   "Manhattan",
+   "Brooklyn",
+   "Queens",
+   "Staten Island"
+  ],
+  "phone": "855-951-2273",
+  "url": "https://archcare.org/home-care",
+  "desc": "Certified home health agency (CHHA) of ArchCare, the continuing care community of the Archdiocese of New York, formerly Dominican Sisters Family Health Service. Nurses, physical, occupational and speech therapists, social workers, home health aides and personal care aides help people age at home. Its programs include skin, wound and ostomy care, falls prevention, palliative care and care transitions.",
+  "source": "https://profiles.health.ny.gov/home_care/tab_overview/14090",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Calvary Hospital Home Care",
+  "cat": "home-care",
+  "counties": [
+   "Rockland",
+   "Westchester",
+   "Bronx",
+   "Manhattan",
+   "Brooklyn",
+   "Queens",
+   "Staten Island",
+   "Nassau"
+  ],
+  "phone": "718-430-9540",
+  "url": "https://www.calvaryhospital.org/calvary-care/home-care/",
+  "desc": "Certified home health agency (CHHA) run by Calvary Hospital, open to patients with all diagnoses, not only cancer. Nurses visit at home with a registered nurse on call by phone around the clock, alongside home health aides, physical therapy, pain management and social workers who help with Medicaid applications and long-term planning.",
+  "source": "https://profiles.health.ny.gov/home_care/tab_overview/14027",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Elara Caring (Hempstead office)",
+  "cat": "home-care",
+  "counties": [
+   "Rockland",
+   "Orange",
+   "Westchester",
+   "Putnam",
+   "Sullivan",
+   "Ulster",
+   "Queens",
+   "Nassau",
+   "Suffolk"
+  ],
+  "phone": "516-538-1400",
+  "url": "https://elara.com/locations/state/new-york/",
+  "desc": "Licensed home care services agency (LHCSA) whose Hempstead office covers Rockland and much of the Hudson Valley. Its personal care team helps with daily tasks such as grooming, dressing and meal preparation. Elara Caring is also a Nursing Home Transition and Diversion Waiver provider in New York.",
+  "source": "https://profiles.health.ny.gov/home_care/tab_overview/13543",
+  "checked": "2026-12-10"
  }
 ]
