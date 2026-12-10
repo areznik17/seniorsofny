@@ -1024,5 +1024,157 @@
   "desc": "Licensed home care services agency (LHCSA) whose Hempstead office covers Rockland and much of the Hudson Valley. Its personal care team helps with daily tasks such as grooming, dressing and meal preparation. Elara Caring is also a Nursing Home Transition and Diversion Waiver provider in New York.",
   "source": "https://profiles.health.ny.gov/home_care/tab_overview/13543",
   "checked": "2026-12-10"
+ },
+ {
+  "name": "Visiting Angels White Plains",
+  "cat": "home-care",
+  "counties": [
+   "Westchester"
+  ],
+  "phone": "914-696-4200",
+  "url": "https://www.visitingangels.com/whiteplains/homecare-providers",
+  "desc": "Licensed home care services agency (LHCSA) based in White Plains and serving Westchester County. Caregivers help older adults at home with personal care, dementia and Alzheimer's care, respite, live-in and 24-hour care, and the move home from a hospital stay.",
+  "source": "https://profiles.health.ny.gov/home_care/tab_overview/1253995",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Home Instead (White Plains)",
+  "cat": "home-care",
+  "counties": [
+   "Westchester",
+   "Putnam"
+  ],
+  "phone": "914-997-0400",
+  "url": "https://www.homeinstead.com/home-care/usa/ny/white-plains/557/home-instead-about-us/licensed-home-care-service-agency-lhcsa/",
+  "desc": "Licensed home care services agency (LHCSA) with an office on Tarrytown Road in White Plains, serving Westchester and Putnam Counties. Caregivers help older adults at home with bathing, dressing, toileting, meals, medication reminders and light housekeeping, by the hour or around the clock.",
+  "source": "https://profiles.health.ny.gov/home_care/tab_overview/1253988",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "BrightStar Care Central / North Westchester",
+  "cat": "home-care",
+  "counties": [
+   "Westchester"
+  ],
+  "phone": "914-358-4713",
+  "url": "https://brightstarcare.com/central-n-westchester-co",
+  "desc": "Licensed home care services agency (LHCSA) with an office on Mamaroneck Avenue in White Plains, serving central Westchester towns such as White Plains, Scarsdale, Tarrytown, Rye and Port Chester. It offers in-home care with live-in, overnight and 24-hour coverage, and the office takes calls 24/7.",
+  "source": "https://profiles.health.ny.gov/home_care/tab_overview/254410",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "FirstLight Home Care of Westchester",
+  "cat": "home-care",
+  "counties": [
+   "Westchester"
+  ],
+  "phone": "914-215-1915",
+  "url": "https://www.firstlighthomecare.com/home-healthcare-westchester/",
+  "desc": "Licensed home care services agency (LHCSA) based in Mount Kisco and serving all of Westchester County. Caregivers help older adults with bathing, walking, eating and transfers, and offer dementia care and live-in care.",
+  "source": "https://profiles.health.ny.gov/home_care/tab_overview/1167024",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "FirstLight Home Care of Hudson Valley",
+  "cat": "home-care",
+  "counties": [
+   "Orange"
+  ],
+  "phone": "845-769-7750",
+  "url": "https://www.firstlighthomecare.com/home-healthcare-hudson-valley",
+  "desc": "Licensed home care services agency (LHCSA) with an office on Route 208 in Montgomery, serving Orange County towns such as Middletown, Monroe, Wallkill, Cornwall, New Windsor and Walden. Caregivers help with bathing, transfers and toileting, and offer dementia care and respite for family caregivers.",
+  "source": "https://profiles.health.ny.gov/home_care/tab_overview/1254581",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "ComForCare Home Care (Monroe)",
+  "cat": "home-care",
+  "counties": [
+   "Orange"
+  ],
+  "phone": "845-595-1750",
+  "url": "https://comforcare.com/new-york/orange-ny",
+  "desc": "Licensed home care services agency (LHCSA) with an office on Lake Street in Monroe, serving Monroe and nearby Orange County communities. It offers personal care, 24-hour care, respite, Alzheimer's and dementia care, and help after a hospital stay.",
+  "source": "https://profiles.health.ny.gov/home_care/tab_overview/1253983",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "SYNERGY HomeCare of Westchester",
+  "cat": "home-care",
+  "counties": [
+   "Westchester"
+  ],
+  "phone": "914-479-5200",
+  "url": "https://synergyhomecare.com/ny-scarsdale-10583/",
+  "desc": "Licensed home care services agency (LHCSA) with an office on Central Park Avenue in Scarsdale, serving Westchester towns such as Yonkers, White Plains, Mamaroneck, Rye and Port Chester. Caregivers help with bathing and dressing, and the agency offers memory care for people with dementia and care after a hospital stay.",
+  "source": "https://profiles.health.ny.gov/home_care/tab_overview/1167158",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Always Compassionate Home Care (Westchester)",
+  "cat": "home-care",
+  "counties": [
+   "Westchester"
+  ],
+  "phone": "914-949-3112",
+  "url": "https://alwayscompassionate.com/westchester-county/",
+  "desc": "Licensed home care services agency (LHCSA) with a Westchester office on Water Street in White Plains, serving Yonkers, New Rochelle, White Plains and the rest of the county. It provides nursing at home, home health aides for bathing, dressing and meals, Alzheimer's and dementia care, live-in caregivers and respite for family caregivers.",
+  "source": "https://profiles.health.ny.gov/home_care/tab_overview/12572262",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Angels On Call Homecare",
+  "cat": "home-care",
+  "counties": [
+   "Westchester"
+  ],
+  "phone": "845-628-2255",
+  "url": "https://angelsoncallinc.com/westchester-county/",
+  "desc": "Licensed home care services agency (LHCSA) based on Union Avenue in Peekskill, serving towns across Westchester County. Aides and nurses help older adults with toileting, mobility, medication reminders, wound care and meals, with dementia care, live-in care and respite also offered.",
+  "source": "https://profiles.health.ny.gov/home_care/tab_overview/18762",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Caring Professionals (Westchester)",
+  "cat": "home-care",
+  "counties": [
+   "Westchester"
+  ],
+  "phone": "914-603-8895",
+  "url": "https://www.caringprofessionals.com/home-care-westchester/",
+  "desc": "Licensed home care services agency (LHCSA) with a Westchester office on Riverdale Avenue in Yonkers. Home health aides help older adults with bathing, dressing, meals, medication reminders and mobility, and the agency also offers live-in and 24-hour care, dementia care and help after a hospital stay.",
+  "source": "https://profiles.health.ny.gov/home_care/tab_overview/1256554",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Axzons Homecare",
+  "cat": "home-care",
+  "counties": [
+   "Westchester",
+   "Nassau",
+   "Suffolk",
+   "Queens"
+  ],
+  "phone": "866-429-9667",
+  "url": "https://www.axzonshomecare.com/locations/new-york/westchester-home-care",
+  "desc": "Licensed home care services agency (LHCSA) based in Valley Stream that also serves Westchester County. Services include home health aides, private duty nursing, nutritional counseling and medical social work, and families are asked to call to confirm availability at their address.",
+  "source": "https://profiles.health.ny.gov/home_care/tab_overview/1255838",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Prime Care, Inc.",
+  "cat": "home-care",
+  "counties": [
+   "Westchester",
+   "Manhattan",
+   "Bronx",
+   "Brooklyn",
+   "Queens"
+  ],
+  "phone": "212-944-0244",
+  "url": "https://primecareny.com/home-health-care-service-white-plains-ny/",
+  "desc": "Licensed home care services agency (LHCSA) based on West 45th Street in Manhattan that serves Westchester County and four New York City boroughs. It sends home health aides, personal care aides and private duty nurses, and offers live-in care, Alzheimer's and dementia care and help after a hospital stay.",
+  "source": "https://profiles.health.ny.gov/home_care/tab_overview/12952",
+  "checked": "2026-12-10"
  }
 ]
