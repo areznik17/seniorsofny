@@ -1176,5 +1176,197 @@
   "desc": "Licensed home care services agency (LHCSA) based on West 45th Street in Manhattan that serves Westchester County and four New York City boroughs. It sends home health aides, personal care aides and private duty nurses, and offers live-in care, Alzheimer's and dementia care and help after a hospital stay.",
   "source": "https://profiles.health.ny.gov/home_care/tab_overview/12952",
   "checked": "2026-12-10"
+ },
+ {
+  "name": "Centro de Amigos Adult Day Center",
+  "cat": "adult-day",
+  "counties": [
+   "Rockland"
+  ],
+  "phone": "845-553-9777",
+  "url": "https://centrodeamigos.com/",
+  "desc": "Spanish-language social adult day center at 91 Broadway in Haverstraw, serving the community since 2016. Weekday morning sessions run 9am to 1pm with coffee and breakfast and bilingual staff, and the first visit is free.",
+  "source": "https://rocklandcountyny.gov/home/showpublisheddocument/4082/638403116891930000",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Friedwald Center Adult Day Health Care",
+  "cat": "adult-day",
+  "counties": [
+   "Rockland"
+  ],
+  "phone": "845-678-2000",
+  "url": "https://friedwaldcenter.com/programs-services/",
+  "desc": "Adult day health care program at Friedwald Center for Rehabilitation & Nursing in New City, offering daily social activity and medical care for people who still live at home. Staff give medications and help with personal care, and the program includes rehabilitation therapy, social work, breakfast and lunch, and activities like art, yoga, Tai Chi and bingo.",
+  "source": "https://profiles.health.ny.gov/nursing_home/service/Adult+Day+Health+Care",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Northern Metropolitan Adult Day Care",
+  "cat": "adult-day",
+  "counties": [
+   "Rockland"
+  ],
+  "phone": "845-352-9000",
+  "url": "https://centershealthcare.com/locations/northern-metropolitan-adult-day-care/",
+  "desc": "Adult day health care program run by Northern Metropolitan at 4 South Airmont Road in Airmont. Rockland County's Office for the Aging lists it as a medical model program. Call the main number and ask for extension 414.",
+  "source": "https://profiles.health.ny.gov/nursing_home/service/Adult+Day+Health+Care",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Club Wartburg Adult Day Program",
+  "cat": "adult-day",
+  "counties": [
+   "Westchester"
+  ],
+  "phone": "914-928-2468",
+  "url": "https://wartburg.org/?p=414",
+  "desc": "Adult day program at The Wartburg in Mount Vernon with both a social model and a nurse-supervised medical model. Weekdays 8:30am to 4:30pm with round-trip transportation, meals cooked on site, on-site therapy, dementia-specific care and a bilingual English and Spanish team. The program says it serves Westchester and the Bronx.",
+  "source": "https://profiles.health.ny.gov/nursing_home/service/Adult+Day+Health+Care",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Riverdale Senior Services Adult Day Program for Memory Loss",
+  "cat": "adult-day",
+  "counties": [
+   "Bronx"
+  ],
+  "phone": "718-884-5900",
+  "url": "https://www.rssny.org/programs/adult-day-program-for-memory-loss.html",
+  "desc": "Social adult day program in Riverdale for people 60 and older living with memory loss, including Alzheimer's disease. Weekdays 10am to 3pm with exercise, arts and crafts, music and movement therapy and discussion groups, plus free caregiver support and help with Medicare and Medicaid, in English and Spanish. Sliding fee scale.",
+  "source": "https://www.nyc.gov/assets/dfta/downloads/pdf/services/2026/SADS-Discretionary-funded-Listings-3-25-26.pdf",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Lenox Hill Neighborhood House CARE Program",
+  "cat": "adult-day",
+  "counties": [
+   "Manhattan"
+  ],
+  "phone": "212-744-5022",
+  "url": "https://www.lenoxhill.org/careprogram",
+  "desc": "Arts-based day program at 331 East 70th Street for adults 60 and older living with dementia. Weekdays 9:30am to 2:30pm with music, art therapy, chair yoga and exercise, and storytelling, plus breakfast and lunch, and respite for family caregivers. A dementia diagnosis is required.",
+  "source": "https://www.nyc.gov/assets/dfta/downloads/pdf/services/2026/SADS-Discretionary-funded-Listings-3-25-26.pdf",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "JCC of Staten Island, Rosemary's Place",
+  "cat": "adult-day",
+  "counties": [
+   "Staten Island"
+  ],
+  "phone": "718-475-5270",
+  "url": "https://www.sijcc.org/memory-loss-programs.html",
+  "desc": "Social adult day program at Rosemary's Place, the JCC of Staten Island's memory center, for people with Alzheimer's disease or a related dementia, from recently diagnosed to mid-stage. Days include a kosher lunch and snacks, memory activities, exercise, art and music classes, gardening and a discussion group.",
+  "source": "https://www.nyc.gov/assets/dfta/downloads/pdf/services/2026/SADS-Discretionary-funded-Listings-3-25-26.pdf",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Putnam County Office for Senior Resources, Social Model Adult Day Services",
+  "cat": "adult-day",
+  "counties": [
+   "Putnam"
+  ],
+  "phone": "845-808-1700",
+  "url": "https://www.putnamcountyny.gov/osr",
+  "desc": "County-run social model adult day program, called The Club, for adults with cognitive or mobility issues, with services delivered through individual plans of care. Putnam's 2025 senior guide lists sites at the William Koehler Senior Center in Mahopac and the Putnam Valley Friendship Center.",
+  "source": "https://www.putnamcountyny.gov/images/Departments/Senior_Resources/OSR%20Webupdates2025/Putnam%20Cty%20OSR%202025%20Senior%20Guide-%20Final.pdf",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Rockland Jewish Family Service, Older Adult and Alzheimer's Support",
+  "cat": "social-services",
+  "counties": [
+   "Rockland"
+  ],
+  "phone": "845-354-2121",
+  "url": "https://rjfs.org/older-adult-and-alzheimer-support-services/",
+  "desc": "Nonprofit family service agency helping Rockland County older adults and their caregivers. Services include help with Medicaid applications, information and referral, individual and family counseling (including at home for people who are homebound), bereavement groups and caregiver support.",
+  "source": "https://rocklandcountyny.gov/home/showpublisheddocument/4082/638403116891930000",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Volunteer Counseling Service, Services for Older Adults and Their Families",
+  "cat": "social-services",
+  "counties": [
+   "Rockland"
+  ],
+  "phone": "845-634-5729",
+  "url": "https://vcs-inc.org/services-for-older-adults-their-families/",
+  "desc": "New City nonprofit offering weekly one-on-one counseling for adults 60 and older in the office, by video or at public venues, in several languages. It also runs home-based outreach to older adults in Rockland County and weekly support groups for people dealing with the challenges of aging parents or relatives.",
+  "source": "https://rocklandcountyny.gov/home/showpublisheddocument/4082/638403116891930000",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "The New Jewish Home Adult Day Care, Manhattan",
+  "cat": "adult-day",
+  "counties": [
+   "Manhattan"
+  ],
+  "phone": "646-276-5910",
+  "url": "https://jewishhome.org/?p=24650",
+  "desc": "Adult day health care at 140 West 106th Street with skilled nursing including wound care, medication management, physical, occupational and speech therapy, two meals a day and social work, including help with Medicaid applications. Specialty programs cover dementia, diabetes and behavioral health, and transportation is arranged when the client's insurance covers it.",
+  "source": "https://profiles.health.ny.gov/nursing_home/service/Adult+Day+Health+Care",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "The New Jewish Home Adult Day Care, Bronx",
+  "cat": "adult-day",
+  "counties": [
+   "Bronx"
+  ],
+  "phone": "646-276-5910",
+  "url": "https://jewishhome.org/services/adult-day-care/",
+  "desc": "Adult day health care at the Hutchinson Metro Center on Waters Place, weekdays 9:30am to 2:30pm. Services include skilled nursing and wound care, medication management, physical, occupational and speech therapy, nutrition counseling, social work and help with daily personal care, plus behavioral health and diabetes programs.",
+  "source": "https://healthweb-back.health.ny.gov/health_care/medicaid/redesign/hcbs/enhanced_funding/2024/arpa_adhc_funded_sites.htm",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Centers Adult Day Care at Richmond Center",
+  "cat": "adult-day",
+  "counties": [
+   "Staten Island"
+  ],
+  "phone": "718-876-4331",
+  "url": "https://portal.centershealthcare.com/centers_adult_day_care_at_richmond_center/contactus",
+  "desc": "Adult day health care program on the campus of Richmond Center for Rehabilitation and Healthcare at 91 Tompkins Avenue. A courtesy shuttle picks people up at home in the morning and brings them back to their door at the end of the day.",
+  "source": "https://healthweb-back.health.ny.gov/health_care/medicaid/redesign/hcbs/enhanced_funding/2024/arpa_adhc_funded_sites.htm",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Lighthouse Guild GuildCare Manhattan",
+  "cat": "adult-day",
+  "counties": [
+   "Manhattan"
+  ],
+  "phone": "800-284-4422",
+  "url": "https://lighthouseguild.org/healthcare-services/adult-day-health-care/",
+  "desc": "Adult day health care at 250 West 64th Street for adults with a chronic condition who need help with everyday activities, with a specialty in vision loss (you do not have to be blind to qualify). Nursing and medication help, a morning snack and lunch, physical, occupational and speech therapy, vision rehabilitation, social work and nutrition counseling. Medicaid or a managed care plan may cover rides.",
+  "source": "https://healthweb-back.health.ny.gov/health_care/medicaid/redesign/hcbs/enhanced_funding/2024/arpa_adhc_funded_sites.htm",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Alzheimer's Association Hudson Valley Chapter, Caregiver Support Groups",
+  "cat": "social-services",
+  "counties": [
+   "Rockland"
+  ],
+  "phone": "800-272-3900",
+  "url": "https://www.alz.org/hudsonvalley/support/hudson-valley-caregiver-support-groups",
+  "desc": "Free caregiver support groups across the Hudson Valley, in person and online, including groups for spouses and one for adult children caring for a parent. Call the 24/7 Helpline to register.",
+  "source": "https://rocklandcountyny.gov/home/showpublisheddocument/4082/638403116891930000",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Sullivan County Office for the Aging, Case Management and Caregiver Services",
+  "cat": "social-services",
+  "counties": [
+   "Sullivan"
+  ],
+  "phone": "845-807-0241",
+  "url": "https://www.sullivanny.gov/node/11",
+  "desc": "County Office for the Aging offering case management, information and referral, a caregiver resource center, in-home services through EISEP, Sullivan NY Connects for long-term care questions and HIICAP health insurance counseling. Open weekdays 8am to 5pm.",
+  "source": "https://www.sullivanny.gov/node/11",
+  "checked": "2026-12-10"
  }
 ]
