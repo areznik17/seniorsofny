@@ -75,7 +75,7 @@ for a in new:
         if not a.get(k): errs.append(f'{s}: missing {k}')
     if a.get('hub') not in HUBFILE: errs.append(f'{s}: bad hub {a.get("hub")}')
     if DASH.search(t): errs.append(f'{s}: em/en dash')
-    low=t.lower().replace('elderly pharmaceutical insurance coverage','epic-name').replace('in-home services for the elderly','eisep-name').replace('all-inclusive care for the elderly','pace-name').replace('tax counseling for the elderly','tce-name')
+    low=t.lower().replace('elderly pharmaceutical insurance coverage','epic-name').replace('in-home services for the elderly','eisep-name').replace('all-inclusive care for the elderly','pace-name').replace('tax counseling for the elderly','tce-name').replace('kinship navigator','kinship-name').replace('supportive housing for the elderly','hud202-name').replace('find affordable elderly and special needs housing','hudlocator-name')
     low=re.sub(r'https?://[^"\s<>]+','URL',low)
     if re.search(r'\bbest\b',low): warn.append(f'{s}: uses "best"')
     for b in BANNED:
