@@ -908,5 +908,639 @@
   "desc": "NY Connects gives free, confidential information and help with long-term services and supports in Westchester County. Older adults, people with disabilities and family caregivers can call to understand their options, such as in-home care, adult day care, transportation and Medicare and Medicaid.",
   "source": "https://seniorcitizens.westchestercountyny.gov/caregiving/ny-connects-long-term-care",
   "checked": "2026-11-26"
+ },
+ {
+  "name": "Montefiore Nyack Hospital Home Care",
+  "cat": "home-care",
+  "counties": [
+   "Rockland"
+  ],
+  "phone": "845-638-8700",
+  "url": "https://www.montefiorenyack.org/homecare",
+  "desc": "Certified home health agency (CHHA) run by Montefiore Nyack Hospital for adults 18 and older in Rockland County. Nurses, physical, occupational and speech therapy, wound and ostomy care, medical social services and home health aides come to the home, with on-call nurses around the clock. It works with each patient's doctor on a care plan.",
+  "source": "https://profiles.health.ny.gov/home_care/tab_overview/14023",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Accucare Nursing and Home Care",
+  "cat": "home-care",
+  "counties": [
+   "Rockland",
+   "Orange",
+   "Westchester",
+   "Putnam",
+   "Sullivan",
+   "Ulster",
+   "Dutchess",
+   "Bronx"
+  ],
+  "phone": "845-624-0260",
+  "url": "https://www.accucarenursing.com/",
+  "desc": "Licensed home care services agency (LHCSA) based in Nanuet. It offers adult and geriatric care at home, including wound care and infusion, and also provides hospice care.",
+  "source": "https://profiles.health.ny.gov/home_care/tab_overview/13633",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Edison Home Health Care (Help at Home), Spring Valley",
+  "cat": "home-care",
+  "counties": [
+   "Rockland"
+  ],
+  "phone": "718-972-2929",
+  "url": "https://www.helpathome.com/?p=2768",
+  "desc": "Licensed home care services agency (LHCSA) with an office on North Main Street in Spring Valley, part of Help at Home. It provides homemakers, home health aides and personal care aides, 24 hours a day, 7 days a week, and works with many Medicaid plans.",
+  "source": "https://profiles.health.ny.gov/home_care/tab_overview/1254373",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "VNS Health Personal Care",
+  "cat": "home-care",
+  "counties": [
+   "Rockland",
+   "Westchester"
+  ],
+  "phone": "888-735-8913",
+  "url": "https://vnshealth.org/homecare/personal-care",
+  "desc": "Licensed home care services agency (LHCSA) from the nonprofit VNS Health. Home health aides help with bathing, dressing, meals and medication reminders, with private duty nursing, dementia care at home, escorts to medical appointments and respite care for family caregivers. It offers private pay services as well as Medicare and Medicaid covered services.",
+  "source": "https://profiles.health.ny.gov/home_care/tab_overview/13939",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "ArchCare at Home",
+  "cat": "home-care",
+  "counties": [
+   "Rockland",
+   "Orange",
+   "Westchester",
+   "Putnam",
+   "Ulster",
+   "Bronx",
+   "Manhattan",
+   "Brooklyn",
+   "Queens",
+   "Staten Island"
+  ],
+  "phone": "855-951-2273",
+  "url": "https://archcare.org/home-care",
+  "desc": "Certified home health agency (CHHA) of ArchCare, the continuing care community of the Archdiocese of New York, formerly Dominican Sisters Family Health Service. Nurses, physical, occupational and speech therapists, social workers, home health aides and personal care aides help people age at home. Its programs include skin, wound and ostomy care, falls prevention, palliative care and care transitions.",
+  "source": "https://profiles.health.ny.gov/home_care/tab_overview/14090",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Calvary Hospital Home Care",
+  "cat": "home-care",
+  "counties": [
+   "Rockland",
+   "Westchester",
+   "Bronx",
+   "Manhattan",
+   "Brooklyn",
+   "Queens",
+   "Staten Island",
+   "Nassau"
+  ],
+  "phone": "718-430-9540",
+  "url": "https://www.calvaryhospital.org/calvary-care/home-care/",
+  "desc": "Certified home health agency (CHHA) run by Calvary Hospital, open to patients with all diagnoses, not only cancer. Nurses visit at home with a registered nurse on call by phone around the clock, alongside home health aides, physical therapy, pain management and social workers who help with Medicaid applications and long-term planning.",
+  "source": "https://profiles.health.ny.gov/home_care/tab_overview/14027",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Elara Caring (Hempstead office)",
+  "cat": "home-care",
+  "counties": [
+   "Rockland",
+   "Orange",
+   "Westchester",
+   "Putnam",
+   "Sullivan",
+   "Ulster",
+   "Queens",
+   "Nassau",
+   "Suffolk"
+  ],
+  "phone": "516-538-1400",
+  "url": "https://elara.com/locations/state/new-york/",
+  "desc": "Licensed home care services agency (LHCSA) whose Hempstead office covers Rockland and much of the Hudson Valley. Its personal care team helps with daily tasks such as grooming, dressing and meal preparation. Elara Caring is also a Nursing Home Transition and Diversion Waiver provider in New York.",
+  "source": "https://profiles.health.ny.gov/home_care/tab_overview/13543",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Visiting Angels White Plains",
+  "cat": "home-care",
+  "counties": [
+   "Westchester"
+  ],
+  "phone": "914-696-4200",
+  "url": "https://www.visitingangels.com/whiteplains/homecare-providers",
+  "desc": "Licensed home care services agency (LHCSA) based in White Plains and serving Westchester County. Caregivers help older adults at home with personal care, dementia and Alzheimer's care, respite, live-in and 24-hour care, and the move home from a hospital stay.",
+  "source": "https://profiles.health.ny.gov/home_care/tab_overview/1253995",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Home Instead (White Plains)",
+  "cat": "home-care",
+  "counties": [
+   "Westchester",
+   "Putnam"
+  ],
+  "phone": "914-997-0400",
+  "url": "https://www.homeinstead.com/home-care/usa/ny/white-plains/557/home-instead-about-us/licensed-home-care-service-agency-lhcsa/",
+  "desc": "Licensed home care services agency (LHCSA) with an office on Tarrytown Road in White Plains, serving Westchester and Putnam Counties. Caregivers help older adults at home with bathing, dressing, toileting, meals, medication reminders and light housekeeping, by the hour or around the clock.",
+  "source": "https://profiles.health.ny.gov/home_care/tab_overview/1253988",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "BrightStar Care Central / North Westchester",
+  "cat": "home-care",
+  "counties": [
+   "Westchester"
+  ],
+  "phone": "914-358-4713",
+  "url": "https://brightstarcare.com/central-n-westchester-co",
+  "desc": "Licensed home care services agency (LHCSA) with an office on Mamaroneck Avenue in White Plains, serving central Westchester towns such as White Plains, Scarsdale, Tarrytown, Rye and Port Chester. It offers in-home care with live-in, overnight and 24-hour coverage, and the office takes calls 24/7.",
+  "source": "https://profiles.health.ny.gov/home_care/tab_overview/254410",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "FirstLight Home Care of Westchester",
+  "cat": "home-care",
+  "counties": [
+   "Westchester"
+  ],
+  "phone": "914-215-1915",
+  "url": "https://www.firstlighthomecare.com/home-healthcare-westchester/",
+  "desc": "Licensed home care services agency (LHCSA) based in Mount Kisco and serving all of Westchester County. Caregivers help older adults with bathing, walking, eating and transfers, and offer dementia care and live-in care.",
+  "source": "https://profiles.health.ny.gov/home_care/tab_overview/1167024",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "FirstLight Home Care of Hudson Valley",
+  "cat": "home-care",
+  "counties": [
+   "Orange"
+  ],
+  "phone": "845-769-7750",
+  "url": "https://www.firstlighthomecare.com/home-healthcare-hudson-valley",
+  "desc": "Licensed home care services agency (LHCSA) with an office on Route 208 in Montgomery, serving Orange County towns such as Middletown, Monroe, Wallkill, Cornwall, New Windsor and Walden. Caregivers help with bathing, transfers and toileting, and offer dementia care and respite for family caregivers.",
+  "source": "https://profiles.health.ny.gov/home_care/tab_overview/1254581",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "ComForCare Home Care (Monroe)",
+  "cat": "home-care",
+  "counties": [
+   "Orange"
+  ],
+  "phone": "845-595-1750",
+  "url": "https://comforcare.com/new-york/orange-ny",
+  "desc": "Licensed home care services agency (LHCSA) with an office on Lake Street in Monroe, serving Monroe and nearby Orange County communities. It offers personal care, 24-hour care, respite, Alzheimer's and dementia care, and help after a hospital stay.",
+  "source": "https://profiles.health.ny.gov/home_care/tab_overview/1253983",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "SYNERGY HomeCare of Westchester",
+  "cat": "home-care",
+  "counties": [
+   "Westchester"
+  ],
+  "phone": "914-479-5200",
+  "url": "https://synergyhomecare.com/ny-scarsdale-10583/",
+  "desc": "Licensed home care services agency (LHCSA) with an office on Central Park Avenue in Scarsdale, serving Westchester towns such as Yonkers, White Plains, Mamaroneck, Rye and Port Chester. Caregivers help with bathing and dressing, and the agency offers memory care for people with dementia and care after a hospital stay.",
+  "source": "https://profiles.health.ny.gov/home_care/tab_overview/1167158",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Always Compassionate Home Care (Westchester)",
+  "cat": "home-care",
+  "counties": [
+   "Westchester"
+  ],
+  "phone": "914-949-3112",
+  "url": "https://alwayscompassionate.com/westchester-county/",
+  "desc": "Licensed home care services agency (LHCSA) with a Westchester office on Water Street in White Plains, serving Yonkers, New Rochelle, White Plains and the rest of the county. It provides nursing at home, home health aides for bathing, dressing and meals, Alzheimer's and dementia care, live-in caregivers and respite for family caregivers.",
+  "source": "https://profiles.health.ny.gov/home_care/tab_overview/12572262",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Angels On Call Homecare",
+  "cat": "home-care",
+  "counties": [
+   "Westchester"
+  ],
+  "phone": "845-628-2255",
+  "url": "https://angelsoncallinc.com/westchester-county/",
+  "desc": "Licensed home care services agency (LHCSA) based on Union Avenue in Peekskill, serving towns across Westchester County. Aides and nurses help older adults with toileting, mobility, medication reminders, wound care and meals, with dementia care, live-in care and respite also offered.",
+  "source": "https://profiles.health.ny.gov/home_care/tab_overview/18762",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Caring Professionals (Westchester)",
+  "cat": "home-care",
+  "counties": [
+   "Westchester"
+  ],
+  "phone": "914-603-8895",
+  "url": "https://www.caringprofessionals.com/home-care-westchester/",
+  "desc": "Licensed home care services agency (LHCSA) with a Westchester office on Riverdale Avenue in Yonkers. Home health aides help older adults with bathing, dressing, meals, medication reminders and mobility, and the agency also offers live-in and 24-hour care, dementia care and help after a hospital stay.",
+  "source": "https://profiles.health.ny.gov/home_care/tab_overview/1256554",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Axzons Homecare",
+  "cat": "home-care",
+  "counties": [
+   "Westchester",
+   "Nassau",
+   "Suffolk",
+   "Queens"
+  ],
+  "phone": "866-429-9667",
+  "url": "https://www.axzonshomecare.com/locations/new-york/westchester-home-care",
+  "desc": "Licensed home care services agency (LHCSA) based in Valley Stream that also serves Westchester County. Services include home health aides, private duty nursing, nutritional counseling and medical social work, and families are asked to call to confirm availability at their address.",
+  "source": "https://profiles.health.ny.gov/home_care/tab_overview/1255838",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Prime Care, Inc.",
+  "cat": "home-care",
+  "counties": [
+   "Westchester",
+   "Manhattan",
+   "Bronx",
+   "Brooklyn",
+   "Queens"
+  ],
+  "phone": "212-944-0244",
+  "url": "https://primecareny.com/home-health-care-service-white-plains-ny/",
+  "desc": "Licensed home care services agency (LHCSA) based on West 45th Street in Manhattan that serves Westchester County and four New York City boroughs. It sends home health aides, personal care aides and private duty nurses, and offers live-in care, Alzheimer's and dementia care and help after a hospital stay.",
+  "source": "https://profiles.health.ny.gov/home_care/tab_overview/12952",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Centro de Amigos Adult Day Center",
+  "cat": "adult-day",
+  "counties": [
+   "Rockland"
+  ],
+  "phone": "845-553-9777",
+  "url": "https://centrodeamigos.com/",
+  "desc": "Spanish-language social adult day center at 91 Broadway in Haverstraw, serving the community since 2016. Weekday morning sessions run 9am to 1pm with coffee and breakfast and bilingual staff, and the first visit is free.",
+  "source": "https://rocklandcountyny.gov/home/showpublisheddocument/4082/638403116891930000",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Friedwald Center Adult Day Health Care",
+  "cat": "adult-day",
+  "counties": [
+   "Rockland"
+  ],
+  "phone": "845-678-2000",
+  "url": "https://friedwaldcenter.com/programs-services/",
+  "desc": "Adult day health care program at Friedwald Center for Rehabilitation & Nursing in New City, offering daily social activity and medical care for people who still live at home. Staff give medications and help with personal care, and the program includes rehabilitation therapy, social work, breakfast and lunch, and activities like art, yoga, Tai Chi and bingo.",
+  "source": "https://profiles.health.ny.gov/nursing_home/service/Adult+Day+Health+Care",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Northern Metropolitan Adult Day Care",
+  "cat": "adult-day",
+  "counties": [
+   "Rockland"
+  ],
+  "phone": "845-352-9000",
+  "url": "https://centershealthcare.com/locations/northern-metropolitan-adult-day-care/",
+  "desc": "Adult day health care program run by Northern Metropolitan at 4 South Airmont Road in Airmont. Rockland County's Office for the Aging lists it as a medical model program. Call the main number and ask for extension 414.",
+  "source": "https://profiles.health.ny.gov/nursing_home/service/Adult+Day+Health+Care",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Club Wartburg Adult Day Program",
+  "cat": "adult-day",
+  "counties": [
+   "Westchester"
+  ],
+  "phone": "914-928-2468",
+  "url": "https://wartburg.org/?p=414",
+  "desc": "Adult day program at The Wartburg in Mount Vernon with both a social model and a nurse-supervised medical model. Weekdays 8:30am to 4:30pm with round-trip transportation, meals cooked on site, on-site therapy, dementia-specific care and a bilingual English and Spanish team. The program says it serves Westchester and the Bronx.",
+  "source": "https://profiles.health.ny.gov/nursing_home/service/Adult+Day+Health+Care",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Riverdale Senior Services Adult Day Program for Memory Loss",
+  "cat": "adult-day",
+  "counties": [
+   "Bronx"
+  ],
+  "phone": "718-884-5900",
+  "url": "https://www.rssny.org/programs/adult-day-program-for-memory-loss.html",
+  "desc": "Social adult day program in Riverdale for people 60 and older living with memory loss, including Alzheimer's disease. Weekdays 10am to 3pm with exercise, arts and crafts, music and movement therapy and discussion groups, plus free caregiver support and help with Medicare and Medicaid, in English and Spanish. Sliding fee scale.",
+  "source": "https://www.nyc.gov/assets/dfta/downloads/pdf/services/2026/SADS-Discretionary-funded-Listings-3-25-26.pdf",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Lenox Hill Neighborhood House CARE Program",
+  "cat": "adult-day",
+  "counties": [
+   "Manhattan"
+  ],
+  "phone": "212-744-5022",
+  "url": "https://www.lenoxhill.org/careprogram",
+  "desc": "Arts-based day program at 331 East 70th Street for adults 60 and older living with dementia. Weekdays 9:30am to 2:30pm with music, art therapy, chair yoga and exercise, and storytelling, plus breakfast and lunch, and respite for family caregivers. A dementia diagnosis is required.",
+  "source": "https://www.nyc.gov/assets/dfta/downloads/pdf/services/2026/SADS-Discretionary-funded-Listings-3-25-26.pdf",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "JCC of Staten Island, Rosemary's Place",
+  "cat": "adult-day",
+  "counties": [
+   "Staten Island"
+  ],
+  "phone": "718-475-5270",
+  "url": "https://www.sijcc.org/memory-loss-programs.html",
+  "desc": "Social adult day program at Rosemary's Place, the JCC of Staten Island's memory center, for people with Alzheimer's disease or a related dementia, from recently diagnosed to mid-stage. Days include a kosher lunch and snacks, memory activities, exercise, art and music classes, gardening and a discussion group.",
+  "source": "https://www.nyc.gov/assets/dfta/downloads/pdf/services/2026/SADS-Discretionary-funded-Listings-3-25-26.pdf",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Putnam County Office for Senior Resources, Social Model Adult Day Services",
+  "cat": "adult-day",
+  "counties": [
+   "Putnam"
+  ],
+  "phone": "845-808-1700",
+  "url": "https://www.putnamcountyny.gov/osr",
+  "desc": "County-run social model adult day program, called The Club, for adults with cognitive or mobility issues, with services delivered through individual plans of care. Putnam's 2025 senior guide lists sites at the William Koehler Senior Center in Mahopac and the Putnam Valley Friendship Center.",
+  "source": "https://www.putnamcountyny.gov/images/Departments/Senior_Resources/OSR%20Webupdates2025/Putnam%20Cty%20OSR%202025%20Senior%20Guide-%20Final.pdf",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Rockland Jewish Family Service, Older Adult and Alzheimer's Support",
+  "cat": "social-services",
+  "counties": [
+   "Rockland"
+  ],
+  "phone": "845-354-2121",
+  "url": "https://rjfs.org/older-adult-and-alzheimer-support-services/",
+  "desc": "Nonprofit family service agency helping Rockland County older adults and their caregivers. Services include help with Medicaid applications, information and referral, individual and family counseling (including at home for people who are homebound), bereavement groups and caregiver support.",
+  "source": "https://rocklandcountyny.gov/home/showpublisheddocument/4082/638403116891930000",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Volunteer Counseling Service, Services for Older Adults and Their Families",
+  "cat": "social-services",
+  "counties": [
+   "Rockland"
+  ],
+  "phone": "845-634-5729",
+  "url": "https://vcs-inc.org/services-for-older-adults-their-families/",
+  "desc": "New City nonprofit offering weekly one-on-one counseling for adults 60 and older in the office, by video or at public venues, in several languages. It also runs home-based outreach to older adults in Rockland County and weekly support groups for people dealing with the challenges of aging parents or relatives.",
+  "source": "https://rocklandcountyny.gov/home/showpublisheddocument/4082/638403116891930000",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "The New Jewish Home Adult Day Care, Manhattan",
+  "cat": "adult-day",
+  "counties": [
+   "Manhattan"
+  ],
+  "phone": "646-276-5910",
+  "url": "https://jewishhome.org/?p=24650",
+  "desc": "Adult day health care at 140 West 106th Street with skilled nursing including wound care, medication management, physical, occupational and speech therapy, two meals a day and social work, including help with Medicaid applications. Specialty programs cover dementia, diabetes and behavioral health, and transportation is arranged when the client's insurance covers it.",
+  "source": "https://profiles.health.ny.gov/nursing_home/service/Adult+Day+Health+Care",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "The New Jewish Home Adult Day Care, Bronx",
+  "cat": "adult-day",
+  "counties": [
+   "Bronx"
+  ],
+  "phone": "646-276-5910",
+  "url": "https://jewishhome.org/services/adult-day-care/",
+  "desc": "Adult day health care at the Hutchinson Metro Center on Waters Place, weekdays 9:30am to 2:30pm. Services include skilled nursing and wound care, medication management, physical, occupational and speech therapy, nutrition counseling, social work and help with daily personal care, plus behavioral health and diabetes programs.",
+  "source": "https://healthweb-back.health.ny.gov/health_care/medicaid/redesign/hcbs/enhanced_funding/2024/arpa_adhc_funded_sites.htm",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Centers Adult Day Care at Richmond Center",
+  "cat": "adult-day",
+  "counties": [
+   "Staten Island"
+  ],
+  "phone": "718-876-4331",
+  "url": "https://portal.centershealthcare.com/centers_adult_day_care_at_richmond_center/contactus",
+  "desc": "Adult day health care program on the campus of Richmond Center for Rehabilitation and Healthcare at 91 Tompkins Avenue. A courtesy shuttle picks people up at home in the morning and brings them back to their door at the end of the day.",
+  "source": "https://healthweb-back.health.ny.gov/health_care/medicaid/redesign/hcbs/enhanced_funding/2024/arpa_adhc_funded_sites.htm",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Lighthouse Guild GuildCare Manhattan",
+  "cat": "adult-day",
+  "counties": [
+   "Manhattan"
+  ],
+  "phone": "800-284-4422",
+  "url": "https://lighthouseguild.org/healthcare-services/adult-day-health-care/",
+  "desc": "Adult day health care at 250 West 64th Street for adults with a chronic condition who need help with everyday activities, with a specialty in vision loss (you do not have to be blind to qualify). Nursing and medication help, a morning snack and lunch, physical, occupational and speech therapy, vision rehabilitation, social work and nutrition counseling. Medicaid or a managed care plan may cover rides.",
+  "source": "https://healthweb-back.health.ny.gov/health_care/medicaid/redesign/hcbs/enhanced_funding/2024/arpa_adhc_funded_sites.htm",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Alzheimer's Association Hudson Valley Chapter, Caregiver Support Groups",
+  "cat": "social-services",
+  "counties": [
+   "Rockland"
+  ],
+  "phone": "800-272-3900",
+  "url": "https://www.alz.org/hudsonvalley/support/hudson-valley-caregiver-support-groups",
+  "desc": "Free caregiver support groups across the Hudson Valley, in person and online, including groups for spouses and one for adult children caring for a parent. Call the 24/7 Helpline to register.",
+  "source": "https://rocklandcountyny.gov/home/showpublisheddocument/4082/638403116891930000",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Sullivan County Office for the Aging, Case Management and Caregiver Services",
+  "cat": "social-services",
+  "counties": [
+   "Sullivan"
+  ],
+  "phone": "845-807-0241",
+  "url": "https://www.sullivanny.gov/node/11",
+  "desc": "County Office for the Aging offering case management, information and referral, a caregiver resource center, in-home services through EISEP, Sullivan NY Connects for long-term care questions and HIICAP health insurance counseling. Open weekdays 8am to 5pm.",
+  "source": "https://www.sullivanny.gov/node/11",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "ComForCare Home Care Staten Island",
+  "cat": "home-care",
+  "counties": [
+   "Staten Island"
+  ],
+  "phone": "(718) 477-1144",
+  "url": "https://www.comforcare.com/new-york/staten-island/",
+  "desc": "Licensed home care services agency (LHCSA) based on Hylan Boulevard in Staten Island. Aides help with bathing, grooming, meals, light housekeeping and medication reminders, and the office also offers dementia care, private duty nursing and help after a hospital stay.",
+  "source": "https://profiles.health.ny.gov/home_care/print_tab_overview/1256155",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Home Instead Staten Island",
+  "cat": "home-care",
+  "counties": [
+   "Staten Island"
+  ],
+  "phone": "(718) 477-1266",
+  "url": "https://www.homeinstead.com/location/219",
+  "desc": "Licensed home care services agency (LHCSA) with an office in New Dorp. Caregivers help at home with memory care, respite for family caregivers, care after a hospital stay, meals, light housekeeping, errands and appointments.",
+  "source": "https://profiles.health.ny.gov/home_care/print_tab_overview/12577468",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Griswold Care Pairing for Manhattan",
+  "cat": "home-care",
+  "counties": [
+   "Manhattan"
+  ],
+  "phone": "(212) 222-0500",
+  "url": "https://www.griswoldcare.com/manhattan/",
+  "desc": "Licensed home care services agency (LHCSA) with an office on West 95th Street. Caregivers give hands-on help with bathing, grooming and dressing, plus light housekeeping, laundry, grocery shopping and meal prep.",
+  "source": "https://profiles.health.ny.gov/home_care/print_tab_overview/1254380",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "SYNERGY HomeCare of Manhattan",
+  "cat": "home-care",
+  "counties": [
+   "Manhattan",
+   "Bronx",
+   "Brooklyn",
+   "Queens",
+   "Nassau"
+  ],
+  "phone": "(212) 928-9500",
+  "url": "https://synergyhomecare.com/ny-new-york-10105/",
+  "desc": "Licensed home care services agency (LHCSA) with an office on West 35th Street. It offers memory care, disability care, home care for veterans, fall and injury prevention, help after a hospital stay or surgery, and live-in 24-hour care.",
+  "source": "https://profiles.health.ny.gov/home_care/print_tab_overview/1253189",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Comfort Keepers of New York City",
+  "cat": "home-care",
+  "counties": [
+   "Manhattan",
+   "Bronx",
+   "Brooklyn",
+   "Queens",
+   "Staten Island"
+  ],
+  "phone": "(212) 221-3262",
+  "url": "https://www.comfortkeepers.com/offices/new-york/new-york-city/care-services/in-home-care/",
+  "desc": "Licensed home care services agency (LHCSA) with an office on Avenue of the Americas. Caregivers help with meals, hygiene, getting around safely, medication reminders and going along to appointments, and the office offers Alzheimer's and dementia care, respite, live-in care and help after a hospital stay.",
+  "source": "https://profiles.health.ny.gov/home_care/print_tab_overview/1256156",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Cooperative Home Care Associates",
+  "cat": "home-care",
+  "counties": [
+   "Bronx",
+   "Brooklyn",
+   "Manhattan",
+   "Westchester"
+  ],
+  "phone": "(718) 993-7104",
+  "url": "https://chcany.org/",
+  "desc": "Licensed home care services agency (LHCSA) based on East Fordham Road in the Bronx. Home health aides help with personal care, getting around, meals and light housekeeping, and the agency takes private pay, Medicaid, managed long term care plans, veterans benefits and long term care insurance.",
+  "source": "https://profiles.health.ny.gov/home_care/print_tab_overview/12979",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "MJHS Home Care",
+  "cat": "home-care",
+  "counties": [
+   "Manhattan",
+   "Bronx",
+   "Brooklyn",
+   "Queens"
+  ],
+  "phone": "(855) 370-8317",
+  "url": "https://mjhs.org/our-services/mjhs-home-care",
+  "desc": "Certified home health agency (CHHA) with an office on Water Street in Manhattan. Nurses, therapists and social workers help people move from hospital to home, manage medications and conditions like heart failure, COPD and diabetes, and plan for long term care, including help with Medicaid.",
+  "source": "https://profiles.health.ny.gov/home_care/print_tab_overview/14088",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Montefiore Home Care",
+  "cat": "home-care",
+  "counties": [
+   "Bronx",
+   "Westchester"
+  ],
+  "phone": "(718) 405-4800",
+  "url": "https://montefioreeinstein.org/patient-care/services/home-care/contact",
+  "desc": "Certified home health agency (CHHA) run by Montefiore Medical Center from One Fordham Plaza in the Bronx. It brings nursing, rehabilitation, social work and short term care into the home, and referrals start with the nursing liaisons in central intake.",
+  "source": "https://profiles.health.ny.gov/home_care/print_tab_overview/14014",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "The New Jewish Home, Solutions at Home",
+  "cat": "home-care",
+  "counties": [
+   "Bronx",
+   "Brooklyn",
+   "Manhattan",
+   "Queens",
+   "Westchester"
+  ],
+  "phone": "(646) 293-3340",
+  "url": "https://jewishhome.org/services/home-care/",
+  "desc": "Licensed home care services agency (LHCSA) with an office on Waters Place in the Bronx. Home health aides help with eating, dressing, bathing, meals and trips to appointments, and nurses and therapists help people recover at home after surgery or illness.",
+  "source": "https://profiles.health.ny.gov/home_care/print_tab_overview/13001",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Elara Caring, Bronx",
+  "cat": "home-care",
+  "counties": [
+   "Bronx",
+   "Brooklyn",
+   "Manhattan",
+   "Queens",
+   "Staten Island",
+   "Westchester"
+  ],
+  "phone": "(718) 657-2966",
+  "url": "https://elara.com/locations/bronx-ny",
+  "desc": "Licensed home care services agency (LHCSA) with an office on the Grand Concourse. Aides help at home with daily activities, personal care and home safety, and the office also serves people in the Nursing Home Transition and Diversion waiver.",
+  "source": "https://profiles.health.ny.gov/home_care/print_tab_overview/1253479",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "BAYADA Home Health Care",
+  "cat": "home-care",
+  "counties": [
+   "Manhattan",
+   "Bronx",
+   "Brooklyn",
+   "Staten Island"
+  ],
+  "phone": "(212) 354-9400",
+  "url": "https://bayada.com/offices/ny/new-york/115-west-30th-street/assistive-care",
+  "desc": "Licensed home care services agency (LHCSA) with an office on West 30th Street. Aides help with bathing, dressing, grooming, getting around, meals, errands and medication reminders, with Alzheimer's and dementia care, respite for family caregivers, and hourly, overnight or 24-hour care.",
+  "source": "https://profiles.health.ny.gov/home_care/print_tab_overview/13168",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "All Metro Health Care, New York City",
+  "cat": "home-care",
+  "counties": [
+   "Manhattan",
+   "Bronx",
+   "Brooklyn",
+   "Staten Island"
+  ],
+  "phone": "(212) 867-6530",
+  "url": "https://www.all-metro.com/?p=26248",
+  "desc": "Licensed home care services agency (LHCSA) with a branch on Broad Street in Lower Manhattan. It offers hourly, live-in and private duty care and nursing, with a focus on nutrition, fall prevention and dementia support, and works with almost every type of insurance plan, including the Nursing Home Transition and Diversion program.",
+  "source": "https://profiles.health.ny.gov/home_care/print_tab_overview/18666",
+  "checked": "2026-12-10"
  }
 ]
