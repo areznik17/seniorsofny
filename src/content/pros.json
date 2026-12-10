@@ -1368,5 +1368,179 @@
   "desc": "County Office for the Aging offering case management, information and referral, a caregiver resource center, in-home services through EISEP, Sullivan NY Connects for long-term care questions and HIICAP health insurance counseling. Open weekdays 8am to 5pm.",
   "source": "https://www.sullivanny.gov/node/11",
   "checked": "2026-12-10"
+ },
+ {
+  "name": "ComForCare Home Care Staten Island",
+  "cat": "home-care",
+  "counties": [
+   "Staten Island"
+  ],
+  "phone": "(718) 477-1144",
+  "url": "https://www.comforcare.com/new-york/staten-island/",
+  "desc": "Licensed home care services agency (LHCSA) based on Hylan Boulevard in Staten Island. Aides help with bathing, grooming, meals, light housekeeping and medication reminders, and the office also offers dementia care, private duty nursing and help after a hospital stay.",
+  "source": "https://profiles.health.ny.gov/home_care/print_tab_overview/1256155",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Home Instead Staten Island",
+  "cat": "home-care",
+  "counties": [
+   "Staten Island"
+  ],
+  "phone": "(718) 477-1266",
+  "url": "https://www.homeinstead.com/location/219",
+  "desc": "Licensed home care services agency (LHCSA) with an office in New Dorp. Caregivers help at home with memory care, respite for family caregivers, care after a hospital stay, meals, light housekeeping, errands and appointments.",
+  "source": "https://profiles.health.ny.gov/home_care/print_tab_overview/12577468",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Griswold Care Pairing for Manhattan",
+  "cat": "home-care",
+  "counties": [
+   "Manhattan"
+  ],
+  "phone": "(212) 222-0500",
+  "url": "https://www.griswoldcare.com/manhattan/",
+  "desc": "Licensed home care services agency (LHCSA) with an office on West 95th Street. Caregivers give hands-on help with bathing, grooming and dressing, plus light housekeeping, laundry, grocery shopping and meal prep.",
+  "source": "https://profiles.health.ny.gov/home_care/print_tab_overview/1254380",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "SYNERGY HomeCare of Manhattan",
+  "cat": "home-care",
+  "counties": [
+   "Manhattan",
+   "Bronx",
+   "Brooklyn",
+   "Queens",
+   "Nassau"
+  ],
+  "phone": "(212) 928-9500",
+  "url": "https://synergyhomecare.com/ny-new-york-10105/",
+  "desc": "Licensed home care services agency (LHCSA) with an office on West 35th Street. It offers memory care, disability care, home care for veterans, fall and injury prevention, help after a hospital stay or surgery, and live-in 24-hour care.",
+  "source": "https://profiles.health.ny.gov/home_care/print_tab_overview/1253189",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Comfort Keepers of New York City",
+  "cat": "home-care",
+  "counties": [
+   "Manhattan",
+   "Bronx",
+   "Brooklyn",
+   "Queens",
+   "Staten Island"
+  ],
+  "phone": "(212) 221-3262",
+  "url": "https://www.comfortkeepers.com/offices/new-york/new-york-city/care-services/in-home-care/",
+  "desc": "Licensed home care services agency (LHCSA) with an office on Avenue of the Americas. Caregivers help with meals, hygiene, getting around safely, medication reminders and going along to appointments, and the office offers Alzheimer's and dementia care, respite, live-in care and help after a hospital stay.",
+  "source": "https://profiles.health.ny.gov/home_care/print_tab_overview/1256156",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Cooperative Home Care Associates",
+  "cat": "home-care",
+  "counties": [
+   "Bronx",
+   "Brooklyn",
+   "Manhattan",
+   "Westchester"
+  ],
+  "phone": "(718) 993-7104",
+  "url": "https://chcany.org/",
+  "desc": "Licensed home care services agency (LHCSA) based on East Fordham Road in the Bronx. Home health aides help with personal care, getting around, meals and light housekeeping, and the agency takes private pay, Medicaid, managed long term care plans, veterans benefits and long term care insurance.",
+  "source": "https://profiles.health.ny.gov/home_care/print_tab_overview/12979",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "MJHS Home Care",
+  "cat": "home-care",
+  "counties": [
+   "Manhattan",
+   "Bronx",
+   "Brooklyn",
+   "Queens"
+  ],
+  "phone": "(855) 370-8317",
+  "url": "https://mjhs.org/our-services/mjhs-home-care",
+  "desc": "Certified home health agency (CHHA) with an office on Water Street in Manhattan. Nurses, therapists and social workers help people move from hospital to home, manage medications and conditions like heart failure, COPD and diabetes, and plan for long term care, including help with Medicaid.",
+  "source": "https://profiles.health.ny.gov/home_care/print_tab_overview/14088",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Montefiore Home Care",
+  "cat": "home-care",
+  "counties": [
+   "Bronx",
+   "Westchester"
+  ],
+  "phone": "(718) 405-4800",
+  "url": "https://montefioreeinstein.org/patient-care/services/home-care/contact",
+  "desc": "Certified home health agency (CHHA) run by Montefiore Medical Center from One Fordham Plaza in the Bronx. It brings nursing, rehabilitation, social work and short term care into the home, and referrals start with the nursing liaisons in central intake.",
+  "source": "https://profiles.health.ny.gov/home_care/print_tab_overview/14014",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "The New Jewish Home, Solutions at Home",
+  "cat": "home-care",
+  "counties": [
+   "Bronx",
+   "Brooklyn",
+   "Manhattan",
+   "Queens",
+   "Westchester"
+  ],
+  "phone": "(646) 293-3340",
+  "url": "https://jewishhome.org/services/home-care/",
+  "desc": "Licensed home care services agency (LHCSA) with an office on Waters Place in the Bronx. Home health aides help with eating, dressing, bathing, meals and trips to appointments, and nurses and therapists help people recover at home after surgery or illness.",
+  "source": "https://profiles.health.ny.gov/home_care/print_tab_overview/13001",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "Elara Caring, Bronx",
+  "cat": "home-care",
+  "counties": [
+   "Bronx",
+   "Brooklyn",
+   "Manhattan",
+   "Queens",
+   "Staten Island",
+   "Westchester"
+  ],
+  "phone": "(718) 657-2966",
+  "url": "https://elara.com/locations/bronx-ny",
+  "desc": "Licensed home care services agency (LHCSA) with an office on the Grand Concourse. Aides help at home with daily activities, personal care and home safety, and the office also serves people in the Nursing Home Transition and Diversion waiver.",
+  "source": "https://profiles.health.ny.gov/home_care/print_tab_overview/1253479",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "BAYADA Home Health Care",
+  "cat": "home-care",
+  "counties": [
+   "Manhattan",
+   "Bronx",
+   "Brooklyn",
+   "Staten Island"
+  ],
+  "phone": "(212) 354-9400",
+  "url": "https://bayada.com/offices/ny/new-york/115-west-30th-street/assistive-care",
+  "desc": "Licensed home care services agency (LHCSA) with an office on West 30th Street. Aides help with bathing, dressing, grooming, getting around, meals, errands and medication reminders, with Alzheimer's and dementia care, respite for family caregivers, and hourly, overnight or 24-hour care.",
+  "source": "https://profiles.health.ny.gov/home_care/print_tab_overview/13168",
+  "checked": "2026-12-10"
+ },
+ {
+  "name": "All Metro Health Care, New York City",
+  "cat": "home-care",
+  "counties": [
+   "Manhattan",
+   "Bronx",
+   "Brooklyn",
+   "Staten Island"
+  ],
+  "phone": "(212) 867-6530",
+  "url": "https://www.all-metro.com/?p=26248",
+  "desc": "Licensed home care services agency (LHCSA) with a branch on Broad Street in Lower Manhattan. It offers hourly, live-in and private duty care and nursing, with a focus on nutrition, fall prevention and dementia support, and works with almost every type of insurance plan, including the Nursing Home Transition and Diversion program.",
+  "source": "https://profiles.health.ny.gov/home_care/print_tab_overview/18666",
+  "checked": "2026-12-10"
  }
 ]
