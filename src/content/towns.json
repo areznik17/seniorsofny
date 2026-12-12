@@ -1,5 +1,104 @@
 [
  {
+  "slug": "ardsley-ny",
+  "name": "Ardsley",
+  "county": "westchester",
+  "countyName": "Westchester County",
+  "intro": "Ardsley is a village in the Town of Greenburgh. The town's senior center, the Gerard J. Byrne Center at Anthony F. Veteran Park, is in Ardsley, and Greenburgh's Office for the Aging programs, weekday lunch and home-delivered meals are open to village residents 60 and older.",
+  "seniorCenter": {
+   "name": "Gerard J. Byrne Center (Town of Greenburgh)",
+   "address": "Anthony F. Veteran Park, 11 Olympic Lane, Ardsley, NY 10502",
+   "phone": "914-989-1800",
+   "url": "https://www.greenburghny.com/287/Senior-Activities",
+   "notes": "The town's senior center at Anthony F. Veteran Park, open Monday to Friday, 9:30 am to 5 pm. Most classes cost $35, and day trips such as Broadway shows and museum tours are offered. Greenburgh Parks and Recreation (914-989-1800, weekdays 9 am to 5 pm) takes registration online or at its registration office, Monday to Friday, 10 am to 4 pm (914-989-1811). The Village of Ardsley does not list a separate senior program; its Recreation Department (914-693-8012) runs adult classes at the community center at 18 Center Street."
+  },
+  "transport": {
+   "name": "Greenburgh Nutrition Program rides and Bee-Line ParaTransit",
+   "phone": "914-989-1807",
+   "url": "https://www.greenburghny.com/287/Senior-Activities",
+   "notes": "Greenburgh provides rides to its weekday lunch sites when needed; call the lunch site to arrange one. For other trips, Bee-Line ParaTransit serves people who cannot ride regular Bee-Line buses, within 3/4 mile of a bus route and during that route's hours. Book Monday to Friday, 9 am to 5 pm, up to 7 days ahead at 914-995-7272. The fare is $5 a trip."
+  },
+  "library": {
+   "name": "Ardsley Public Library",
+   "address": "9 American Legion Drive, Ardsley, NY 10502",
+   "phone": "914-693-6636",
+   "url": "https://www.ardsleypubliclibrary.org/",
+   "notes": "Open Monday to Wednesday, Friday and Saturday 10 am to 5:30 pm, and Thursday 1 to 8 pm; closed Sunday. In July and August, Saturday hours are 10 am to 1 pm."
+  },
+  "more": [
+   {
+    "name": "Greenburgh Nutrition Program (weekday lunch)",
+    "phone": "914-989-1807",
+    "url": "https://www.greenburghny.com/287/Senior-Activities",
+    "note": "A hot lunch Monday to Friday for town residents 60 and older at the Embassy Community Center in Dobbs Ferry, The Neighborhood House (43 Wildey Street, Tarrytown) and the Theodore D. Young Community Center (32 Manhattan Avenue, White Plains). The suggested contribution is $4, and no one is turned away. Reserve one business day ahead."
+   },
+   {
+    "name": "Greenburgh Home Delivered Meals",
+    "phone": "914-989-1807",
+    "url": "https://www.greenburghny.com/287/Senior-Activities",
+    "note": "A hot lunch delivered daily to residents 60 and older who are homebound by illness, disability or isolation. The suggested contribution is $4 a day."
+   },
+   {
+    "name": "Village of Ardsley (Village Hall)",
+    "phone": "914-693-1550",
+    "url": "https://www.ardsleyvillage.gov/where",
+    "note": "507 Ashford Avenue. Open Monday to Friday, 9 am to 4 pm."
+   }
+  ],
+  "sources": [
+   [
+    "Town of Greenburgh: Senior Activities",
+    "https://www.greenburghny.com/287/Senior-Activities"
+   ],
+   [
+    "Westchester County Clerk: Greenburgh Day at Anthony F. Veteran Park, 11 Olympic Lane",
+    "https://www.westchesterclerkny.gov/about/events/print/30-greenburgh-day-mobile-office-visit"
+   ],
+   [
+    "Village of Ardsley: Parks and Recreation Programs and Events",
+    "https://www.ardsleyvillage.gov/parks-recreation/pages/programs-events"
+   ],
+   [
+    "Village of Ardsley: Where to find village offices",
+    "https://www.ardsleyvillage.gov/where"
+   ],
+   [
+    "Ardsley Public Library",
+    "https://www.ardsleypubliclibrary.org/"
+   ],
+   [
+    "Ardsley Public Library: About Us",
+    "https://www.ardsleypubliclibrary.org/about-us.html"
+   ],
+   [
+    "Westchester Library System: Member libraries",
+    "https://www.westchesterlibraries.org/about-wls/member-libraries/list-of-member-libraries/"
+   ],
+   [
+    "Westchester County DSPS: Nutrition Programs and Site Directory",
+    "https://seniorcitizens.westchestercountyny.gov/nutrition-health-and-wellness/nutrition-programs"
+   ],
+   [
+    "NY.gov: Westchester County municipalities",
+    "https://www.ny.gov/counties/westchester"
+   ],
+   [
+    "Westchester County DOT: Bee-Line ParaTransit",
+    "https://transportation.westchestercountyny.gov/bee-line-paratransit"
+   ],
+   [
+    "Westchester County DOT: Fares",
+    "https://transportation.westchestercountyny.gov/fares"
+   ],
+   [
+    "Westchester County DOT: ParaTransit Quick Reference",
+    "https://transportation.westchestercountyny.gov/images/stories/pdfs/ParaTransit/paratquickrefguide07312025.pdf"
+   ]
+  ],
+  "updated": "2026-12-12",
+  "checked": "2026-12-12"
+ },
+ {
   "slug": "arrochar-staten-island-ny",
   "name": "Arrochar",
   "county": "staten-island",
@@ -254,6 +353,99 @@
   ],
   "updated": "2026-11-26",
   "checked": "2026-11-26"
+ },
+ {
+  "slug": "blauvelt-ny",
+  "name": "Blauvelt",
+  "county": "rockland",
+  "countyName": "Rockland County",
+  "intro": "Blauvelt is a residential hamlet in the Town of Orangetown, with the Blauvelt Free Library on Western Highway. It shares the Blauvelt/Orangeburg senior club, which meets in Orangeburg, and Meals on Wheels Rockland's Orangetown lunch center is in Tappan.",
+  "seniorCenter": {
+   "name": "Orangetown Senior Activity Center (Meals on Wheels Rockland)",
+   "address": "Tappan Reformed Church, 35 Kings Highway, Tappan, NY 10983",
+   "phone": "845-580-2292",
+   "url": "https://mowrockland.org/services/senior-activity-centers/orangetown-senior-activity-center/",
+   "notes": "Open Monday to Friday, 10 am to 2 pm. Free to join for any Rockland resident 60 and older who is able to take part. Lunch is made daily, with kosher, therapeutic and mechanically altered choices. The suggested donation is $4 a day for lunch and $2 a day for a ride, and no one is turned away for not giving. Centers close on holidays and bad weather days. To join, call the center to set up a visit, then fill out a registration packet."
+  },
+  "transport": {
+   "name": "TRIPS Paratransit (Rockland County)",
+   "phone": "845-364-8747",
+   "url": "https://www.rocklandcountyny.gov/departments/public-transportation/trips-paratransit",
+   "notes": "A shared-ride bus, by appointment, for Rockland residents 60 and older and people with disabilities who find the regular buses hard or impossible to use. Regular TRIPS runs 7 am to 7 pm Monday to Friday, with limited Saturday service from 8 am to 5 pm. To apply, get a form from the Office for the Aging or the Department of Public Transportation in Pomona; the photo ID card costs $2. The county's Transit Information Center is 845-364-3333."
+  },
+  "library": {
+   "name": "Blauvelt Free Library",
+   "address": "541 Western Highway, Blauvelt, NY 10913",
+   "phone": "845-359-2811",
+   "url": "https://blauveltfreelibrary.org/",
+   "notes": "Open Monday 9 am to 6 pm, Tuesday to Thursday 9 am to 8 pm, Friday 9 am to 5 pm, and Saturday and Sunday 11 am to 3 pm (closed Sundays in summer)."
+  },
+  "more": [
+   {
+    "name": "Orangetown Blauvelt/Orangeburg senior club",
+    "phone": "845-359-5100",
+    "url": "https://www.orangetown.com/senior-citzen-clubs/",
+    "note": "Meets at the OMM Club House in Orangeburg every other Thursday at 1 pm. The Pearl River B club also meets there on the 2nd and 4th Friday at 1 pm. Current members fill out the club form on the town site. The phone is Orangetown Town Hall."
+   },
+   {
+    "name": "Town of Orangetown Assessor",
+    "phone": "845-359-5100",
+    "url": "https://orangetown.com/assessor-overview",
+    "note": "At Town Hall, 26 Orangeburg Road, open Monday to Friday, 8 am to 5 pm (ext. 5002). The town lists a low income senior exemption for a primary home. Its FAQ says exemption applications and renewals are due between January 1 and March 1."
+   }
+  ],
+  "sources": [
+   [
+    "Orangetown Senior Activity Center (Meals on Wheels Rockland)",
+    "https://mowrockland.org/services/senior-activity-centers/orangetown-senior-activity-center/"
+   ],
+   [
+    "Meals on Wheels Rockland: Senior Activity Centers",
+    "https://mowrockland.org/services/senior-activity-centers/"
+   ],
+   [
+    "Town of Orangetown: Senior Citizen Clubs",
+    "https://www.orangetown.com/senior-citzen-clubs/"
+   ],
+   [
+    "Town of Orangetown: Senior Citizen Information",
+    "https://www.orangetown.com/groups/senior/"
+   ],
+   [
+    "Town of Orangetown: Town Clerk (Town Hall contact)",
+    "https://orangetown.com/town-clerk-overview"
+   ],
+   [
+    "Town of Orangetown: Assessor",
+    "https://orangetown.com/assessor-overview"
+   ],
+   [
+    "Town of Orangetown: Assessor's Office FAQ",
+    "https://orangetown.com/assessors-office-faq"
+   ],
+   [
+    "Town of Orangetown: Comprehensive Plan, Community Character (draft)",
+    "https://www.orangetown.com/wp-content/uploads/2022/04/03-Community-Character-Historic-Resources.pdf"
+   ],
+   [
+    "Blauvelt Free Library",
+    "https://blauveltfreelibrary.org/"
+   ],
+   [
+    "Rockland County: TRIPS Paratransit",
+    "https://www.rocklandcountyny.gov/departments/public-transportation/trips-paratransit"
+   ],
+   [
+    "Rockland County Office for the Aging: Transportation",
+    "https://www.rocklandcountyny.gov/departments/office-for-the-aging/transportation"
+   ],
+   [
+    "Rockland County: How to Apply for Regular TRIPS Service",
+    "https://rocklandcountyny.gov/departments/public-transportation/trips-paratransit/how-to-apply-for-regular-trips-service"
+   ]
+  ],
+  "updated": "2026-12-12",
+  "checked": "2026-12-12"
  },
  {
   "slug": "blooming-grove-ny",
@@ -1226,6 +1418,115 @@
   "checked": "2026-11-25"
  },
  {
+  "slug": "congers-ny",
+  "name": "Congers",
+  "county": "rockland",
+  "countyName": "Rockland County",
+  "intro": "Congers is a hamlet in the Town of Clarkstown. Two town senior clubs meet each week at the Congers Lake Community Center on Gilchrest Road, the town Mini Trans bus gives door-to-door rides to the clubs, and the New City Library serves Congers.",
+  "seniorCenter": {
+   "name": "Congers Lake Community Center (Clarkstown senior clubs)",
+   "address": "8 Gilchrest Road, Congers, NY 10920",
+   "phone": "845-639-2000",
+   "url": "https://www.clarkstown.gov/recreation/seniors/",
+   "notes": "The Congers I club meets Wednesdays and Congers II Tuesdays, 1 to 4 pm, for Clarkstown residents 55 and older. A card playing group meets Mondays, 1 to 4 pm, at the Congers Community Center. You need a free town Senior ID card, good for five years; come in person and show proof that you live in town. The center sits in Congers Lake Memorial Park, and the town lists it as the Congers Community Center. The listed phone is the town's main line; the Congers Community Center is 845-268-9700."
+  },
+  "transport": {
+   "name": "Clarkstown Mini Trans",
+   "phone": "845-639-2000",
+   "url": "https://www.clarkstown.gov/minitrans",
+   "notes": "The town bus runs five routes, A to E, that all meet at the Nanuet Mall. It runs Monday to Friday 6:55 am to 8:05 pm and Saturday 9 am to 7:10 pm, with no Sunday service. The senior and disabled fare is $0.40, with a $0.15 transfer. Mini Trans also gives door-to-door rides to all the Clarkstown senior clubs on weekdays, and rides from senior complexes to local supermarkets with carry-in bag service. The phone is the town's main line; ask for Mini Trans. Check the route pages on the town site for stops near you."
+  },
+  "library": {
+   "name": "New City Library",
+   "address": "220 N. Main Street, New City, NY 10956",
+   "phone": "845-634-4997",
+   "url": "https://newcitylibrary.org/",
+   "notes": "The library says it serves New City, Congers and Bardonia."
+  },
+  "more": [
+   {
+    "name": "Clarkstown/Pearl River Senior Activity Center (Meals on Wheels Rockland)",
+    "phone": "845-624-6334",
+    "url": "https://mowrockland.org/services/senior-activity-centers/clarkstown-pearl-river-senior-activity-center/",
+    "note": "Weekday lunch center, 10 am to 2 pm, at 121 West Nyack Road, Nanuet, free to join for Rockland residents 60 and older. Suggested donation of $4 for lunch and $2 for a ride."
+   },
+   {
+    "name": "Town of Clarkstown Assessor",
+    "phone": "845-639-2031",
+    "url": "https://www.clarkstown.gov/assessor/",
+    "note": "At Town Hall, 10 Maple Avenue, New City, open 9 am to 5 pm. The office handles exemptions for older homeowners."
+   },
+   {
+    "name": "TRIPS Paratransit (Rockland County)",
+    "phone": "845-364-8747",
+    "url": "https://www.rocklandcountyny.gov/departments/public-transportation/trips-paratransit",
+    "note": "County shared-ride bus, by appointment, for residents 60 and older who find the regular buses hard to use. Weekdays 7 am to 7 pm, limited Saturdays. For help applying, call the county Transit Information Center at 845-364-3333."
+   }
+  ],
+  "places": [
+   {
+    "name": "Congers Lake Memorial Park",
+    "note": "A Town of Clarkstown park at 8 Gilchrest Road for Clarkstown residents only, with a picnic area, a bocce court and a 100-acre lake where fishing is allowed. Town parks close at dusk."
+   }
+  ],
+  "sources": [
+   [
+    "Town of Clarkstown: Senior Citizens",
+    "https://www.clarkstown.gov/recreation/seniors/"
+   ],
+   [
+    "Town of Clarkstown: Community Centers",
+    "https://www.clarkstown.gov/recreation/community-centers"
+   ],
+   [
+    "Town of Clarkstown: Mini Trans",
+    "https://www.clarkstown.gov/minitrans"
+   ],
+   [
+    "Town of Clarkstown: Assessor",
+    "https://www.clarkstown.gov/assessor/"
+   ],
+   [
+    "Town of Clarkstown: Comprehensive Plan Update (hamlets)",
+    "https://www.clarkstown.gov/wp-content/uploads/2022/02/Final-Comprehensive-Plan-Update-FGEIS-2021.pdf"
+   ],
+   [
+    "Town of Clarkstown: Parks",
+    "https://www.clarkstown.gov/?p=1382"
+   ],
+   [
+    "Clarkstown/Pearl River Senior Activity Center (Meals on Wheels Rockland)",
+    "https://mowrockland.org/services/senior-activity-centers/clarkstown-pearl-river-senior-activity-center/"
+   ],
+   [
+    "Meals on Wheels Rockland: Senior Activity Centers",
+    "https://mowrockland.org/services/senior-activity-centers/"
+   ],
+   [
+    "New City Library: About the Library",
+    "https://newcitylibrary.org/?p=354"
+   ],
+   [
+    "New City Library: Contact Us",
+    "https://newcitylibrary.org/?p=357"
+   ],
+   [
+    "Rockland County: TRIPS Paratransit",
+    "https://www.rocklandcountyny.gov/departments/public-transportation/trips-paratransit"
+   ],
+   [
+    "Rockland County Office for the Aging: Transportation",
+    "https://www.rocklandcountyny.gov/departments/office-for-the-aging/transportation"
+   ],
+   [
+    "Rockland County: How to Apply for Regular TRIPS Service",
+    "https://rocklandcountyny.gov/departments/public-transportation/trips-paratransit/how-to-apply-for-regular-trips-service"
+   ]
+  ],
+  "updated": "2026-12-12",
+  "checked": "2026-12-12"
+ },
+ {
   "slug": "cornwall-ny",
   "name": "Cornwall",
   "county": "orange",
@@ -1783,6 +2084,93 @@
   "countyName": "Westchester County",
   "updated": "2026-11-25",
   "checked": "2026-11-25"
+ },
+ {
+  "slug": "elmsford-ny",
+  "name": "Elmsford",
+  "county": "westchester",
+  "countyName": "Westchester County",
+  "intro": "Elmsford is a village in the Town of Greenburgh. Seniors 55 and older meet every Wednesday at 12:30 pm at the village Senior/Community Center on North Stone Avenue, and Greenburgh serves a weekday lunch for residents 60 and older at the Theodore D. Young Community Center nearby.",
+  "seniorCenter": {
+   "name": "Elmsford Senior/Community Center",
+   "address": "10 N Stone Avenue, Elmsford, NY 10523",
+   "phone": "914-920-2266",
+   "url": "https://www.elmsford.gov/202/Seniors",
+   "notes": "All seniors 55 and older meet every Wednesday at 12:30 pm. The village offers fitness classes, educational seminars and social events. A monthly calendar and a senior registration form are on the village Seniors page."
+  },
+  "transport": {
+   "name": "Greenburgh Nutrition Program rides and Bee-Line ParaTransit",
+   "phone": "914-989-1807",
+   "url": "https://www.greenburghny.com/287/Senior-Activities",
+   "notes": "Greenburgh provides rides to its weekday lunch sites when needed; call the lunch site to arrange one. For other trips, Bee-Line ParaTransit serves people who cannot ride regular Bee-Line buses, within 3/4 mile of a bus route and during that route's hours. Book Monday to Friday, 9 am to 5 pm, up to 7 days ahead at 914-995-7272. The fare is $5 a trip."
+  },
+  "library": {
+   "name": "Greenburgh Public Library",
+   "address": "300 Tarrytown Road, Elmsford, NY 10523",
+   "phone": "914-721-8200",
+   "url": "https://www.greenburghlibrary.org/",
+   "notes": "Open Monday to Wednesday 9:30 am to 8:30 pm, Thursday to Saturday 9:30 am to 5 pm, and Sunday 1 to 5 pm. Its free card is for residents of unincorporated Greenburgh, so Village of Elmsford residents should call to ask which card fits their address."
+  },
+  "more": [
+   {
+    "name": "Theodore D. Young Community Center (Greenburgh lunch site)",
+    "phone": "914-989-3600",
+    "url": "https://www.greenburghny.com/287/Senior-Activities",
+    "note": "32 Manhattan Avenue, White Plains. Greenburgh serves a hot lunch here Monday to Friday for town residents 60 and older, for a $4 suggested contribution; no one is turned away for inability to pay. Reserve one business day ahead (the town's nutrition line is 914-989-1807)."
+   },
+   {
+    "name": "Greenburgh Home Delivered Meals",
+    "phone": "914-989-1807",
+    "url": "https://www.greenburghny.com/287/Senior-Activities",
+    "note": "A hot lunch delivered daily to residents 60 and older who are homebound by illness, disability or isolation. The suggested contribution is $4 a day."
+   },
+   {
+    "name": "Gerard J. Byrne Center (Town of Greenburgh)",
+    "phone": "914-989-1800",
+    "url": "https://www.greenburghny.com/287/Senior-Activities",
+    "note": "At Anthony F. Veteran Park, 11 Olympic Lane, Ardsley. Open Monday to Friday, 9:30 am to 5 pm. Most classes cost $35, and day trips such as Broadway shows and museum tours are offered. Greenburgh Parks and Recreation (914-989-1800, weekdays 9 am to 5 pm) takes registration online or at its registration office, Monday to Friday, 10 am to 4 pm (914-989-1811)."
+   }
+  ],
+  "sources": [
+   [
+    "Village of Elmsford: Seniors",
+    "https://www.elmsford.gov/202/Seniors"
+   ],
+   [
+    "Town of Greenburgh: Senior Activities",
+    "https://www.greenburghny.com/287/Senior-Activities"
+   ],
+   [
+    "Westchester County DSPS: Nutrition Programs and Site Directory",
+    "https://seniorcitizens.westchestercountyny.gov/nutrition-health-and-wellness/nutrition-programs"
+   ],
+   [
+    "Greenburgh Public Library: About the Library",
+    "https://greenburghlibrary.org/welcome/aboutthelibrary"
+   ],
+   [
+    "Greenburgh Public Library: Library Card",
+    "https://greenburghlibrary.org/welcome/librarycard"
+   ],
+   [
+    "NY.gov: Westchester County municipalities",
+    "https://www.ny.gov/counties/westchester"
+   ],
+   [
+    "Westchester County DOT: Bee-Line ParaTransit",
+    "https://transportation.westchestercountyny.gov/bee-line-paratransit"
+   ],
+   [
+    "Westchester County DOT: Fares",
+    "https://transportation.westchestercountyny.gov/fares"
+   ],
+   [
+    "Westchester County DOT: ParaTransit Quick Reference",
+    "https://transportation.westchestercountyny.gov/images/stories/pdfs/ParaTransit/paratquickrefguide07312025.pdf"
+   ]
+  ],
+  "updated": "2026-12-12",
+  "checked": "2026-12-12"
  },
  {
   "slug": "florida-ny",
@@ -3040,6 +3428,93 @@
   ],
   "updated": "2026-11-26",
   "checked": "2026-11-26"
+ },
+ {
+  "slug": "irvington-ny",
+  "name": "Irvington",
+  "county": "westchester",
+  "countyName": "Westchester County",
+  "intro": "Irvington is a village in the Town of Greenburgh, on the Hudson River. The village runs the Irvington Senior Center at 29 Bridge Street, and Greenburgh serves a weekday lunch for town residents 60 and older at three sites nearby.",
+  "seniorCenter": {
+   "name": "Irvington Senior Center",
+   "address": "29 Bridge Street, Irvington, NY 10533",
+   "phone": "914-591-7786",
+   "url": "https://irvingtonny.gov/DocumentCenter/View/13852/March-2026-Calendar",
+   "notes": "The village's March 2026 calendar shows the center open Tuesday to Thursday, 8 am to 3 pm, and Friday, 8 am to 1:30 pm. Regular activities include bingo, canasta, mahjong, yoga, Zumba, strength and balance, dancing, knitting and morning shopping trips to Stop & Shop and ShopRite. Special trips and events need a sign-up, and trips need at least 8 people. Call the center for the current month's calendar and how to join. The calendar does not list a lunch; Greenburgh's lunch program is open to town residents 60 and older, Irvington included."
+  },
+  "transport": {
+   "name": "Greenburgh Nutrition Program rides and Bee-Line ParaTransit",
+   "phone": "914-989-1807",
+   "url": "https://www.greenburghny.com/287/Senior-Activities",
+   "notes": "Greenburgh provides rides to its weekday lunch sites when needed; call the lunch site to arrange one. For other trips, Bee-Line ParaTransit serves people who cannot ride regular Bee-Line buses, within 3/4 mile of a bus route and during that route's hours. Book Monday to Friday, 9 am to 5 pm, up to 7 days ahead at 914-995-7272. The fare is $5 a trip."
+  },
+  "library": {
+   "name": "Irvington Public Library",
+   "address": "12 South Astor Street, Irvington, NY 10533",
+   "phone": "914-591-7840",
+   "url": "https://irvingtonlibrary.org/hours",
+   "notes": "Open Monday, Wednesday and Friday 10 am to 5 pm, Tuesday and Thursday 10 am to 9 pm, and Saturday 10 am to 5 pm."
+  },
+  "more": [
+   {
+    "name": "Greenburgh Nutrition Program (weekday lunch)",
+    "phone": "914-989-1807",
+    "url": "https://www.greenburghny.com/287/Senior-Activities",
+    "note": "A hot lunch Monday to Friday for town residents 60 and older at the Embassy Community Center in Dobbs Ferry, The Neighborhood House (43 Wildey Street, Tarrytown) and the Theodore D. Young Community Center (32 Manhattan Avenue, White Plains). The suggested contribution is $4, and no one is turned away. Reserve one business day ahead."
+   },
+   {
+    "name": "Greenburgh Home Delivered Meals",
+    "phone": "914-989-1807",
+    "url": "https://www.greenburghny.com/287/Senior-Activities",
+    "note": "A hot lunch delivered daily to residents 60 and older who are homebound by illness, disability or isolation. The suggested contribution is $4 a day."
+   },
+   {
+    "name": "Village of Irvington (Village Offices)",
+    "phone": "914-591-7070",
+    "url": "https://www.irvingtonny.gov/239/History",
+    "note": "85 Main Street, Irvington."
+   }
+  ],
+  "sources": [
+   [
+    "Village of Irvington: March 2026 Senior Center Calendar",
+    "https://irvingtonny.gov/DocumentCenter/View/13852/March-2026-Calendar"
+   ],
+   [
+    "Village of Irvington: History of the Irvington Senior Center",
+    "https://www.irvingtonny.gov/239/History"
+   ],
+   [
+    "Town of Greenburgh: Senior Activities",
+    "https://www.greenburghny.com/287/Senior-Activities"
+   ],
+   [
+    "Irvington Public Library: Hours",
+    "https://irvingtonlibrary.org/hours"
+   ],
+   [
+    "Westchester Library System: Member libraries",
+    "https://www.westchesterlibraries.org/about-wls/member-libraries/list-of-member-libraries/"
+   ],
+   [
+    "NY.gov: Westchester County municipalities",
+    "https://www.ny.gov/counties/westchester"
+   ],
+   [
+    "Westchester County DOT: Bee-Line ParaTransit",
+    "https://transportation.westchestercountyny.gov/bee-line-paratransit"
+   ],
+   [
+    "Westchester County DOT: Fares",
+    "https://transportation.westchestercountyny.gov/fares"
+   ],
+   [
+    "Westchester County DOT: ParaTransit Quick Reference",
+    "https://transportation.westchestercountyny.gov/images/stories/pdfs/ParaTransit/paratquickrefguide07312025.pdf"
+   ]
+  ],
+  "updated": "2026-12-12",
+  "checked": "2026-12-12"
  },
  {
   "slug": "kent-ny",
@@ -5336,6 +5811,109 @@
   "updated": "2026-11-25"
  },
  {
+  "slug": "orangeburg-ny",
+  "name": "Orangeburg",
+  "county": "rockland",
+  "countyName": "Rockland County",
+  "intro": "Orangeburg is a hamlet in the Town of Orangetown, and Orangetown Town Hall is here at 26 Orangeburg Road. The town's Blauvelt/Orangeburg senior club meets at the OMM Club House, the Orangeburg Library is on South Greenbush Road, and Meals on Wheels Rockland's Orangetown lunch center is in Tappan.",
+  "seniorCenter": {
+   "name": "Orangetown Senior Activity Center (Meals on Wheels Rockland)",
+   "address": "Tappan Reformed Church, 35 Kings Highway, Tappan, NY 10983",
+   "phone": "845-580-2292",
+   "url": "https://mowrockland.org/services/senior-activity-centers/orangetown-senior-activity-center/",
+   "notes": "Open Monday to Friday, 10 am to 2 pm. Free to join for any Rockland resident 60 and older who is able to take part. Lunch is made daily, with kosher, therapeutic and mechanically altered choices. The suggested donation is $4 a day for lunch and $2 a day for a ride, and no one is turned away for not giving. Centers close on holidays and bad weather days. To join, call the center to set up a visit, then fill out a registration packet."
+  },
+  "transport": {
+   "name": "TRIPS Paratransit (Rockland County)",
+   "phone": "845-364-8747",
+   "url": "https://www.rocklandcountyny.gov/departments/public-transportation/trips-paratransit",
+   "notes": "A shared-ride bus, by appointment, for Rockland residents 60 and older and people with disabilities who find the regular buses hard or impossible to use. Regular TRIPS runs 7 am to 7 pm Monday to Friday, with limited Saturday service from 8 am to 5 pm. To apply, get a form from the Office for the Aging or the Department of Public Transportation in Pomona; the photo ID card costs $2. The county's Transit Information Center is 845-364-3333."
+  },
+  "library": {
+   "name": "Orangeburg Library",
+   "address": "20 S. Greenbush Rd, Orangeburg, NY 10962",
+   "phone": "845-359-2244",
+   "url": "https://orangeburglibrary.org/",
+   "notes": "Open Monday to Thursday 10 am to 8 pm, Friday and Saturday 10 am to 3 pm, and Sunday 1 to 5 pm (closed Sundays in summer)."
+  },
+  "more": [
+   {
+    "name": "Orangetown Blauvelt/Orangeburg senior club",
+    "phone": "845-359-5100",
+    "url": "https://www.orangetown.com/senior-citzen-clubs/",
+    "note": "Meets at the OMM Club House in Orangeburg every other Thursday at 1 pm. The Pearl River B club also meets there on the 2nd and 4th Friday at 1 pm. Current members fill out the club form on the town site. The phone is Orangetown Town Hall."
+   },
+   {
+    "name": "Town of Orangetown Assessor",
+    "phone": "845-359-5100",
+    "url": "https://orangetown.com/assessor-overview",
+    "note": "At Town Hall, 26 Orangeburg Road, open Monday to Friday, 8 am to 5 pm (ext. 5002). The town lists a low income senior exemption for a primary home. Its FAQ says exemption applications and renewals are due between January 1 and March 1."
+   },
+   {
+    "name": "Clarkstown/Pearl River Senior Activity Center (Meals on Wheels Rockland)",
+    "phone": "845-624-6334",
+    "url": "https://mowrockland.org/services/senior-activity-centers/clarkstown-pearl-river-senior-activity-center/",
+    "note": "Another weekday lunch center, at 121 West Nyack Road, Nanuet, open to any Rockland resident 60 and older. Orangetown lists it for Pearl River."
+   }
+  ],
+  "sources": [
+   [
+    "Orangetown Senior Activity Center (Meals on Wheels Rockland)",
+    "https://mowrockland.org/services/senior-activity-centers/orangetown-senior-activity-center/"
+   ],
+   [
+    "Clarkstown/Pearl River Senior Activity Center (Meals on Wheels Rockland)",
+    "https://mowrockland.org/services/senior-activity-centers/clarkstown-pearl-river-senior-activity-center/"
+   ],
+   [
+    "Meals on Wheels Rockland: Senior Activity Centers",
+    "https://mowrockland.org/services/senior-activity-centers/"
+   ],
+   [
+    "Town of Orangetown: Senior Citizen Clubs",
+    "https://www.orangetown.com/senior-citzen-clubs/"
+   ],
+   [
+    "Town of Orangetown: Senior Citizen Information",
+    "https://www.orangetown.com/groups/senior/"
+   ],
+   [
+    "Town of Orangetown: Town Clerk (Town Hall contact)",
+    "https://orangetown.com/town-clerk-overview"
+   ],
+   [
+    "Town of Orangetown: Assessor",
+    "https://orangetown.com/assessor-overview"
+   ],
+   [
+    "Town of Orangetown: Assessor's Office FAQ",
+    "https://orangetown.com/assessors-office-faq"
+   ],
+   [
+    "Town of Orangetown: Comprehensive Plan, Community Character (draft)",
+    "https://www.orangetown.com/wp-content/uploads/2022/04/03-Community-Character-Historic-Resources.pdf"
+   ],
+   [
+    "Orangeburg Library: Contact Us",
+    "https://orangeburglibrary.org/contact-us/"
+   ],
+   [
+    "Rockland County: TRIPS Paratransit",
+    "https://www.rocklandcountyny.gov/departments/public-transportation/trips-paratransit"
+   ],
+   [
+    "Rockland County Office for the Aging: Transportation",
+    "https://www.rocklandcountyny.gov/departments/office-for-the-aging/transportation"
+   ],
+   [
+    "Rockland County: How to Apply for Regular TRIPS Service",
+    "https://rocklandcountyny.gov/departments/public-transportation/trips-paratransit/how-to-apply-for-regular-trips-service"
+   ]
+  ],
+  "updated": "2026-12-12",
+  "checked": "2026-12-12"
+ },
+ {
   "slug": "orangetown-ny",
   "name": "Orangetown",
   "county": "rockland",
@@ -5982,6 +6560,162 @@
   ],
   "checked": "2026-11-25",
   "updated": "2026-11-25"
+ },
+ {
+  "slug": "pleasantville-ny",
+  "name": "Pleasantville",
+  "county": "westchester",
+  "countyName": "Westchester County",
+  "intro": "Pleasantville is a village in the Town of Mount Pleasant. Its Clinton Street Senior Center serves residents 60 and older on weekdays, with a sit-down lunch Tuesday to Friday, home-delivered meals, shopping vans and volunteer medical escorts.",
+  "seniorCenter": {
+   "name": "Clinton Street Senior Center",
+   "address": "1A Clinton Street, Pleasantville, NY 10570",
+   "phone": "914-769-2021",
+   "url": "https://www.pleasantville-ny.gov/1881/Clinton-Street-Senior-Center",
+   "notes": "Recreational and supportive services for residents 60 and older, open weekdays 8 am to 4 pm. Lunch is served Tuesday to Friday at noon; reserve by 9 am the day you attend. A hot meal is $7. Rides to lunch are available for village residents for $1 round trip. Homebound residents 60 and older can get hot home-delivered meals ($7, five days a week, up to two a day) once pre-approved."
+  },
+  "transport": {
+   "name": "Clinton Street Senior Center vans",
+   "phone": "914-769-2021",
+   "url": "https://www.pleasantville-ny.gov/1881/Clinton-Street-Senior-Center",
+   "notes": "A weekly shopping van goes to the ShopRite in Thornwood Town Center on Thursdays, with pickups from 9 am, for $2 round trip; call by 9 am Wednesday, first come, first served. A monthly van goes to Walmart, the Jefferson Valley Mall and the Danbury Mall for $5 round trip. A van to stops in the village and the Thornwood shopping center runs by appointment for a $2 suggested donation. Volunteer medical escorts depend on availability; call at least a week ahead. For trips outside the village, the center's page also lists Ride Connect (914-242-7433) and Transportation Resources Access (914-764-3533). Bee-Line ParaTransit (914-995-7272, $5 a trip) serves people who cannot ride regular buses."
+  },
+  "library": {
+   "name": "Mount Pleasant Public Library",
+   "address": "350 Bedford Road, Pleasantville, NY 10570",
+   "phone": "914-769-0548",
+   "url": "https://www.westchesterlibraries.org/about-wls/member-libraries/list-of-member-libraries/"
+  },
+  "more": [
+   {
+    "name": "Village of Pleasantville Assessor's Office",
+    "phone": "914-769-1886",
+    "url": "https://www.pleasantville-ny.gov/departments",
+    "note": "At Village Hall, 80 Wheeler Avenue. Ask here about the senior citizen property tax exemption."
+   },
+   {
+    "name": "Village of Pleasantville (Village Clerk)",
+    "phone": "914-769-1975",
+    "url": "https://www.pleasantville-ny.gov/departments",
+    "note": "Village Hall, 80 Wheeler Avenue."
+   }
+  ],
+  "sources": [
+   [
+    "Village of Pleasantville: Clinton Street Senior Center",
+    "https://www.pleasantville-ny.gov/1881/Clinton-Street-Senior-Center"
+   ],
+   [
+    "Village of Pleasantville: Departments",
+    "https://www.pleasantville-ny.gov/departments"
+   ],
+   [
+    "Village of Pleasantville: How can I find out about tax exemptions?",
+    "https://www.pleasantville-ny.gov/node/2123"
+   ],
+   [
+    "Westchester Library System: Member libraries",
+    "https://www.westchesterlibraries.org/about-wls/member-libraries/list-of-member-libraries/"
+   ],
+   [
+    "NY.gov: Westchester County municipalities",
+    "https://www.ny.gov/counties/westchester"
+   ],
+   [
+    "Westchester County DOT: Bee-Line ParaTransit",
+    "https://transportation.westchestercountyny.gov/bee-line-paratransit"
+   ],
+   [
+    "Westchester County DOT: Fares",
+    "https://transportation.westchestercountyny.gov/fares"
+   ],
+   [
+    "Westchester County DOT: ParaTransit Quick Reference",
+    "https://transportation.westchestercountyny.gov/images/stories/pdfs/ParaTransit/paratquickrefguide07312025.pdf"
+   ]
+  ],
+  "updated": "2026-12-12",
+  "checked": "2026-12-12"
+ },
+ {
+  "slug": "pomona-ny",
+  "name": "Pomona",
+  "county": "rockland",
+  "countyName": "Rockland County",
+  "intro": "Pomona is a village in the Town of Ramapo that also takes in part of the Town of Haverstraw, with Village Hall at 100 Ladentown Road. Older residents can get a weekday lunch at the Meals on Wheels Ramapo center on New Hempstead Road, and Ramapo residents can use the town's drop-in senior center in Montebello.",
+  "seniorCenter": {
+   "name": "Ramapo Senior Activity Center (Meals on Wheels Rockland)",
+   "address": "Murchison Hall at New Hempstead Presbyterian Church, 484 New Hempstead Road, New City, NY 10956",
+   "phone": "845-356-2244",
+   "url": "https://mowrockland.org/services/senior-activity-centers/ramapo-senior-activity-center/",
+   "notes": "Open Monday to Friday, 10 am to 2 pm. Free to join for any Rockland resident 60 and older who is able to take part. Lunch is made daily, with kosher, therapeutic and mechanically altered choices. The suggested donation is $4 a day for lunch and $2 a day for a ride, and no one is turned away for not giving. Centers close on holidays and bad weather days. To join, call the center to set up a visit, then fill out a registration packet."
+  },
+  "transport": {
+   "name": "TRIPS Paratransit (Rockland County)",
+   "phone": "845-364-8747",
+   "url": "https://www.rocklandcountyny.gov/departments/public-transportation/trips-paratransit",
+   "notes": "A shared-ride bus, by appointment, for Rockland residents 60 and older and people with disabilities who find the regular buses hard or impossible to use. Regular TRIPS runs 7 am to 7 pm Monday to Friday, with limited Saturday service from 8 am to 5 pm. To apply, get a form from the Office for the Aging or the Department of Public Transportation in Pomona; the photo ID card costs $2. The county's Transit Information Center is 845-364-3333."
+  },
+  "more": [
+   {
+    "name": "Village of Pomona, Village Hall",
+    "phone": "845-354-0545",
+    "url": "https://pomonavillage.gov/",
+    "note": "100 Ladentown Road, Pomona, open Monday to Friday, 9 am to 4 pm."
+   },
+   {
+    "name": "Town of Ramapo Senior Citizens Center",
+    "phone": "845-369-1802",
+    "url": "https://www.ramapoparks.org/page/senior-citizens-center-143.html",
+    "note": "A drop-in center for Ramapo senior residents at 319 Haverstraw Road, Montebello, open Monday to Friday. Activities include chair fitness, ceramics, cards, mahjongg and pool tables. Chair fitness and ceramics sign-ups open the Friday before; call to reserve an activity."
+   },
+   {
+    "name": "Haverstraw Senior Activity Center (Meals on Wheels Rockland)",
+    "phone": "845-947-8005",
+    "url": "https://mowrockland.org/services/senior-activity-centers/haverstraw-senior-activity-center/",
+    "note": "Another weekday lunch center, 10 am to 2 pm, at 89 Hudson Avenue, Haverstraw, open to any Rockland resident 60 and older."
+   }
+  ],
+  "sources": [
+   [
+    "Ramapo Senior Activity Center (Meals on Wheels Rockland)",
+    "https://mowrockland.org/services/senior-activity-centers/ramapo-senior-activity-center/"
+   ],
+   [
+    "Haverstraw Senior Activity Center (Meals on Wheels Rockland)",
+    "https://mowrockland.org/services/senior-activity-centers/haverstraw-senior-activity-center/"
+   ],
+   [
+    "Meals on Wheels Rockland: Senior Activity Centers",
+    "https://mowrockland.org/services/senior-activity-centers/"
+   ],
+   [
+    "Village of Pomona",
+    "https://pomonavillage.gov/"
+   ],
+   [
+    "NY.gov: Rockland County municipalities",
+    "https://www.ny.gov/counties/rockland"
+   ],
+   [
+    "Ramapo Parks and Recreation: Senior Citizens Center",
+    "https://www.ramapoparks.org/page/senior-citizens-center-143.html"
+   ],
+   [
+    "Rockland County: TRIPS Paratransit",
+    "https://www.rocklandcountyny.gov/departments/public-transportation/trips-paratransit"
+   ],
+   [
+    "Rockland County Office for the Aging: Transportation",
+    "https://www.rocklandcountyny.gov/departments/office-for-the-aging/transportation"
+   ],
+   [
+    "Rockland County: How to Apply for Regular TRIPS Service",
+    "https://rocklandcountyny.gov/departments/public-transportation/trips-paratransit/how-to-apply-for-regular-trips-service"
+   ]
+  ],
+  "updated": "2026-12-12",
+  "checked": "2026-12-12"
  },
  {
   "slug": "port-chester-ny",
@@ -6735,6 +7469,84 @@
   "countyName": "Westchester County",
   "updated": "2026-11-25",
   "checked": "2026-11-25"
+ },
+ {
+  "slug": "rye-brook-ny",
+  "name": "Rye Brook",
+  "county": "westchester",
+  "countyName": "Westchester County",
+  "intro": "Rye Brook is a village in the Town of Rye. Its senior center at the Anthony J. Posillipo Community Center on Garibaldi Place is open weekdays to adults 55 and older, with a hot lunch Monday to Friday and exercise programs five times a week.",
+  "seniorCenter": {
+   "name": "Rye Brook Senior Center (Anthony J. Posillipo Community Center)",
+   "address": "32 Garibaldi Place, Rye Brook, NY 10573",
+   "phone": "914-939-7904",
+   "url": "https://ryebrookny.gov/senior-faq/",
+   "notes": "Open Monday to Friday, 9 am to 4 pm, for adults 55 and older. Membership is $20 a year for Rye Brook residents and $40 for nonresidents, due each September. A hot lunch is served Monday to Friday. Programs include tai chi, low impact aerobics, strength and weight training, chair and floor yoga, art classes, health lectures and screenings, musical events, and weekly and overnight trips. The village posts a senior transportation schedule and registration form on its Senior Services documents page."
+  },
+  "transport": {
+   "name": "Bee-Line ParaTransit",
+   "phone": "914-995-7272",
+   "url": "https://transportation.westchestercountyny.gov/bee-line-paratransit",
+   "notes": "For people who cannot ride regular Bee-Line buses, within 3/4 mile of a bus route and during that route's hours. Book Monday to Friday, 9 am to 5 pm, up to 7 days ahead. The fare is $5 a trip. Ask the senior center about the village's own senior transportation schedule."
+  },
+  "library": {
+   "name": "Port Chester-Rye Brook Public Library",
+   "address": "1 Haseco Avenue, Port Chester, NY 10573",
+   "phone": "914-939-6710",
+   "url": "https://portchester-ryebrooklibrary.org"
+  },
+  "more": [
+   {
+    "name": "Village of Rye Brook (Village Hall)",
+    "phone": "914-939-1121",
+    "url": "https://ryebrookny.gov/locations/village-of-rye-brook",
+    "note": "938 King Street. Open Monday to Friday, 8:30 am to 4:30 pm."
+   }
+  ],
+  "sources": [
+   [
+    "Village of Rye Brook: Senior Services",
+    "https://ryebrookny.gov/departments/senior-services"
+   ],
+   [
+    "Village of Rye Brook: Senior Services FAQ",
+    "https://ryebrookny.gov/senior-faq/"
+   ],
+   [
+    "Village of Rye Brook: Senior Services Documents",
+    "https://ryebrookny.gov/senior-documents/"
+   ],
+   [
+    "Westchester County DSPS: Senior Clubs and Centers, Q to S",
+    "https://seniorcitizens.westchestercountyny.gov/q-s"
+   ],
+   [
+    "Village of Rye Brook: Village Hall",
+    "https://ryebrookny.gov/locations/village-of-rye-brook"
+   ],
+   [
+    "Westchester Library System: Member libraries",
+    "https://www.westchesterlibraries.org/about-wls/member-libraries/list-of-member-libraries/"
+   ],
+   [
+    "NY.gov: Westchester County municipalities",
+    "https://www.ny.gov/counties/westchester"
+   ],
+   [
+    "Westchester County DOT: Bee-Line ParaTransit",
+    "https://transportation.westchestercountyny.gov/bee-line-paratransit"
+   ],
+   [
+    "Westchester County DOT: Fares",
+    "https://transportation.westchestercountyny.gov/fares"
+   ],
+   [
+    "Westchester County DOT: ParaTransit Quick Reference",
+    "https://transportation.westchestercountyny.gov/images/stories/pdfs/ParaTransit/paratquickrefguide07312025.pdf"
+   ]
+  ],
+  "updated": "2026-12-12",
+  "checked": "2026-12-12"
  },
  {
   "slug": "scarsdale-ny",
@@ -8280,6 +9092,119 @@
   ],
   "updated": "2026-11-26",
   "checked": "2026-11-26"
+ },
+ {
+  "slug": "valley-cottage-ny",
+  "name": "Valley Cottage",
+  "county": "rockland",
+  "countyName": "Rockland County",
+  "intro": "Valley Cottage is a hamlet in the Town of Clarkstown, home to the Valley Cottage Library on Route 303 and to Rockland Lake State Park. Older residents can ride the town Mini Trans bus for $0.40, join Clarkstown senior clubs that meet nearby in Congers, and get a weekday lunch at the Meals on Wheels center in Nanuet.",
+  "seniorCenter": {
+   "name": "Clarkstown/Pearl River Senior Activity Center (Meals on Wheels Rockland)",
+   "address": "121 West Nyack Road, Nanuet, NY 10954",
+   "phone": "845-624-6334",
+   "url": "https://mowrockland.org/services/senior-activity-centers/clarkstown-pearl-river-senior-activity-center/",
+   "notes": "Open Monday to Friday, 10 am to 2 pm. Free to join for any Rockland resident 60 and older who is able to take part. Lunch is made daily, with kosher, therapeutic and mechanically altered choices. The suggested donation is $4 a day for lunch and $2 a day for a ride, and no one is turned away for not giving. Centers close on holidays and bad weather days. To join, call the center to set up a visit, then fill out a registration packet. The center's page also has an online interest form."
+  },
+  "transport": {
+   "name": "Clarkstown Mini Trans",
+   "phone": "845-639-2000",
+   "url": "https://www.clarkstown.gov/minitrans",
+   "notes": "The town bus runs five routes, A to E, that all meet at the Nanuet Mall. It runs Monday to Friday 6:55 am to 8:05 pm and Saturday 9 am to 7:10 pm, with no Sunday service. The senior and disabled fare is $0.40, with a $0.15 transfer. Mini Trans also gives door-to-door rides to all the Clarkstown senior clubs on weekdays, and rides from senior complexes to local supermarkets with carry-in bag service. The phone is the town's main line; ask for Mini Trans. Check the route pages on the town site for stops near you."
+  },
+  "library": {
+   "name": "Valley Cottage Library",
+   "address": "110 Route 303, Valley Cottage, NY 10989",
+   "phone": "845-268-7700",
+   "url": "https://www.valleycottagelibrary.org/",
+   "notes": "Open Monday to Thursday 10 am to 9 pm, Friday and Saturday 10 am to 5 pm, and Sunday noon to 4 pm (no Sunday hours in summer). The library mails library items to Nyack School District residents who can't safely visit the library because of a health condition, or who live in a nursing care facility, 1 to 3 items at a time with prepaid return postage. Call the library to register; a doctor's note may be needed."
+  },
+  "more": [
+   {
+    "name": "Clarkstown senior clubs in Congers",
+    "phone": "845-639-2000",
+    "url": "https://www.clarkstown.gov/recreation/seniors/",
+    "note": "The town lists no club that meets in Valley Cottage. Congers I (Wednesdays) and Congers II (Tuesdays) meet 1 to 4 pm at the Congers Lake Community Center, for Clarkstown residents 55 and older with a free town Senior ID card. Mini Trans gives door-to-door rides to the clubs on weekdays."
+   },
+   {
+    "name": "Town of Clarkstown Assessor",
+    "phone": "845-639-2031",
+    "url": "https://www.clarkstown.gov/assessor/",
+    "note": "At Town Hall, 10 Maple Avenue, New City, open 9 am to 5 pm. The office handles exemptions for older homeowners."
+   },
+   {
+    "name": "TRIPS Paratransit (Rockland County)",
+    "phone": "845-364-8747",
+    "url": "https://www.rocklandcountyny.gov/departments/public-transportation/trips-paratransit",
+    "note": "County shared-ride bus, by appointment, for residents 60 and older who find the regular buses hard to use. Weekdays 7 am to 7 pm, limited Saturdays. For help applying, call the county Transit Information Center at 845-364-3333."
+   }
+  ],
+  "places": [
+   {
+    "name": "Rockland Lake State Park",
+    "note": "At 299 Rockland Lake Road in Valley Cottage, open year round from daylight to dusk. A 3.2-mile paved trail closed to motor vehicles circles the lake, and there are picnic areas with tables. A $10 vehicle fee is collected in season (in 2026, on spring and fall weekends and every day in summer). Park office 845-268-3020."
+   }
+  ],
+  "sources": [
+   [
+    "Clarkstown/Pearl River Senior Activity Center (Meals on Wheels Rockland)",
+    "https://mowrockland.org/services/senior-activity-centers/clarkstown-pearl-river-senior-activity-center/"
+   ],
+   [
+    "Meals on Wheels Rockland: Senior Activity Centers",
+    "https://mowrockland.org/services/senior-activity-centers/"
+   ],
+   [
+    "Town of Clarkstown: Senior Citizens",
+    "https://www.clarkstown.gov/recreation/seniors/"
+   ],
+   [
+    "Town of Clarkstown: Community Centers",
+    "https://www.clarkstown.gov/recreation/community-centers"
+   ],
+   [
+    "Town of Clarkstown: Comprehensive Plan Update (hamlets)",
+    "https://www.clarkstown.gov/wp-content/uploads/2022/02/Final-Comprehensive-Plan-Update-FGEIS-2021.pdf"
+   ],
+   [
+    "Town of Clarkstown: Mini Trans",
+    "https://www.clarkstown.gov/minitrans"
+   ],
+   [
+    "Town of Clarkstown: Assessor",
+    "https://www.clarkstown.gov/assessor/"
+   ],
+   [
+    "Valley Cottage Library: Directions, Hours, Holidays",
+    "https://www.valleycottagelibrary.org/directions-hours-holidays"
+   ],
+   [
+    "Valley Cottage Library: Curbside FAQ",
+    "https://www.valleycottagelibrary.org/curbside-faq"
+   ],
+   [
+    "Valley Cottage Library: Register for Homebound Delivery",
+    "https://www.valleycottagelibrary.org/register-for-homebound-delivery"
+   ],
+   [
+    "NYS Parks: Rockland Lake State Park",
+    "https://parks.ny.gov/visit/state-parks/rockland-lake-state-park"
+   ],
+   [
+    "Rockland County: TRIPS Paratransit",
+    "https://www.rocklandcountyny.gov/departments/public-transportation/trips-paratransit"
+   ],
+   [
+    "Rockland County Office for the Aging: Transportation",
+    "https://www.rocklandcountyny.gov/departments/office-for-the-aging/transportation"
+   ],
+   [
+    "Rockland County: How to Apply for Regular TRIPS Service",
+    "https://rocklandcountyny.gov/departments/public-transportation/trips-paratransit/how-to-apply-for-regular-trips-service"
+   ]
+  ],
+  "updated": "2026-12-12",
+  "checked": "2026-12-12"
  },
  {
   "slug": "wakefield-bronx-ny",
