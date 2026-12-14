@@ -2612,7 +2612,7 @@ Sources:
 ## New York estate tax: the 2026 exclusion, the cliff and filing
 
 URL: https://seniorsofny.com/article/estate-tax-ny/
-Updated: 2026-11-25
+Updated: 2026-12-14
 
 Most New York estates owe no state estate tax, but the ones near the line need to plan carefully. Here is the 2026 exclusion amount, the cliff, and what an executor must file.
 
@@ -2626,7 +2626,7 @@ Q: What is the New York estate tax exemption for 2026?
 A: The basic exclusion amount is $7,350,000 for dates of death from January 1 through December 31, 2026. For 2025 deaths it was $7,160,000.
 
 Q: What is the 2027 New York estate tax exclusion?
-A: As of late November 2026, the New York State Department of Taxation and Finance had not published the 2027 amount. Check tax.ny.gov for the update.
+A: The basic exclusion amount is $7,590,000 for dates of death from January 1 through December 31, 2027, according to the New York State Department of Taxation and Finance. Above $7,969,500 (105% of that amount), no credit applies.
 
 Q: Will my parents' house in Nassau County push their estate over the New York limit?
 A: Add the house's value to their bank and retirement accounts, life insurance they own and other assets. If the total for a 2026 death is more than $7,350,000, the estate must file Form ET-706. Above $7,717,500 (105% of the exclusion), tax applies to the whole taxable estate.
@@ -2711,7 +2711,7 @@ Sources:
 ## Moving a parent between New Jersey and New York: what changes
 
 URL: https://seniorsofny.com/article/moving-parent-nj-ny/
-Updated: 2026-11-26
+Updated: 2026-12-14
 
 Lots of families straddle the Hudson. When a parent moves from Bergen County to Rockland, or from Queens to Hackensack, some things move with them and some have to start over. Here is the list.
 
@@ -2734,7 +2734,7 @@ Q: How soon must a new New York resident get a New York license?
 A: Within 30 days of becoming a resident, in person at a DMV office. New York treats living in the state for 90 days as presumed residency.
 
 Q: Does New Jersey have an estate tax?
-A: Not for deaths on or after January 1, 2018. New Jersey still has an inheritance tax, but spouses, children, grandchildren, parents and stepchildren are Class A beneficiaries and exempt. New York has an estate tax with a 2026 exclusion of $7,350,000.
+A: Not for deaths on or after January 1, 2018. New Jersey still has an inheritance tax, but spouses, children, grandchildren, parents and stepchildren are Class A beneficiaries and exempt. New York has an estate tax with an exclusion of $7,350,000 for 2026 deaths and $7,590,000 for 2027 deaths.
 
 Q: Does Enhanced STAR follow a parent who moves to New York?
 A: No. STAR belongs to the home. A new homeowner registers for the STAR credit. For Enhanced STAR, one resident owner must be 65 by December 31 of the benefit year, with income of $113,550 or less for 2027 benefits.
@@ -2744,7 +2744,7 @@ Sources:
 ## Moving a parent between New York and Pennsylvania: what changes
 
 URL: https://seniorsofny.com/article/moving-parent-ny-pa/
-Updated: 2026-11-26
+Updated: 2026-12-14
 
 Medicare moves with your parent. EPIC, STAR, Medicaid and the driver's license do not. Here is how New York and Pennsylvania compare, with each state's own figures and the aging office for each NJ-near PA county.
 
@@ -2767,7 +2767,7 @@ Q: Will my parent's New York Medicaid home care continue after a move to Pennsyl
 A: No. Medicaid does not transfer between states. Your parent applies in Pennsylvania through COMPASS, by phone at 1-866-550-4355 or at the County Assistance Office. Pennsylvania has no minimum time as a resident for Medicaid.
 
 Q: If Dad moves to Pennsylvania but keeps his house in Westchester, does New York estate tax still matter?
-A: It can. Tax.ny.gov says a nonresident's estate may have to file a New York estate tax return if it includes real or tangible property in New York and is over the basic exclusion amount, which is $7,350,000 for 2026 deaths. Pennsylvania inheritance tax may also apply. Ask an estate attorney.
+A: It can. Tax.ny.gov says a nonresident's estate may have to file a New York estate tax return if it includes real or tangible property in New York and is over the basic exclusion amount, which is $7,350,000 for 2026 deaths and $7,590,000 for 2027 deaths. Pennsylvania inheritance tax may also apply. Ask an estate attorney.
 
 Q: How soon does my mother need a Pennsylvania driver's license?
 A: PennDOT says within 60 days of becoming a resident. She fills out Form DL-180R, brings proof of identity and residency and her Social Security card, passes a vision test and surrenders her New York license.
@@ -3107,7 +3107,7 @@ Sources:
 ## When a parent dies in New York: the first days and weeks
 
 URL: https://seniorsofny.com/article/when-a-parent-dies-ny/
-Updated: 2026-11-26
+Updated: 2026-12-14
 
 The first week is mostly phone calls and paperwork, and most of it can wait a day or two. Here is what has to happen first, who to tell, and when the Surrogate's Court comes in.
 

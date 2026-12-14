@@ -8,13 +8,6 @@
    "link": "#/article/senior-homeowners-exemption-ny"
   },
   {
-   "date": "2026-10-15",
-   "end": "2026-12-07",
-   "title": "Medicare open enrollment",
-   "text": "Compare and change your Medicare Advantage or Part D plan for 2027. Free, unbiased help from HIICAP: 1-800-701-0501.",
-   "link": "#/article/medicare-open-enrollment-ny"
-  },
-  {
    "date": "2026-12-31",
    "title": "SSI raise arrives",
    "text": "The first Supplemental Security Income payments with the 3.6% increase go out on December 31, 2026.",
@@ -45,6 +38,12 @@
    "title": "Medicare General Enrollment Period",
    "text": "Missed your first chance to sign up for Part A or B? You can sign up now. Coverage starts the month after you sign up.",
    "link": "#/article/medicare-open-enrollment-ny"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Higher NY estate tax exclusion",
+   "text": "For deaths on or after January 1, 2027, the New York estate tax basic exclusion amount is $7,590,000, up from $7,350,000 in 2026.",
+   "link": "#/article/estate-tax-ny"
   },
   {
    "date": "2027-01-04",
@@ -514,16 +513,6 @@
   }
  ],
  "spotlight": [
-  {
-   "until": "2026-12-07",
-   "mon": "Dec",
-   "day": "7",
-   "title": "Medicare open enrollment ends",
-   "text": "Your last chance to change Medicare Advantage or drug plans for 2027. HIICAP counselors help for free.",
-   "count": true,
-   "link": "#/article/medicare-open-enrollment-ny",
-   "cta": "Compare your options"
-  },
   {
    "until": "2027-01-01",
    "mon": "Jan",
