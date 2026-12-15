@@ -236,15 +236,18 @@
 - [Seniors in Dobbs Ferry, NY](https://seniorsofny.com/town/dobbs-ferry-ny/): senior center, rides, library and outings in Westchester County
 - [Seniors in Dongan Hills, NY](https://seniorsofny.com/town/dongan-hills-staten-island-ny/): senior center, rides, library and outings in Staten Island (Richmond County)
 - [Seniors in East Harlem, NY](https://seniorsofny.com/town/east-harlem-manhattan-ny/): senior center, rides, library and outings in Manhattan (New York County)
+- [Seniors in East Village, NY](https://seniorsofny.com/town/east-village-manhattan-ny/): senior center, rides, library and outings in Manhattan (New York County)
 - [Seniors in Eastchester, NY](https://seniorsofny.com/town/eastchester-ny/): senior center, rides, library and outings in Westchester County
 - [Seniors in Elmsford, NY](https://seniorsofny.com/town/elmsford-ny/): senior center, rides, library and outings in Westchester County
 - [Seniors in Florida, NY](https://seniorsofny.com/town/florida-ny/): senior center, rides, library and outings in Orange County
+- [Seniors in Fordham, NY](https://seniorsofny.com/town/fordham-bronx-ny/): senior center, rides, library and outings in The Bronx (Bronx County)
 - [Seniors in Garrison, NY](https://seniorsofny.com/town/garrison-ny/): senior center, rides, library and outings in Putnam County
 - [Seniors in Goshen, NY](https://seniorsofny.com/town/goshen-ny/): senior center, rides, library and outings in Orange County
 - [Seniors in Great Kills, NY](https://seniorsofny.com/town/great-kills-staten-island-ny/): senior center, rides, library and outings in Staten Island (Richmond County)
 - [Seniors in Greenburgh, NY](https://seniorsofny.com/town/greenburgh-ny/): senior center, rides, library and outings in Westchester County
 - [Seniors in Greenwich Village, NY](https://seniorsofny.com/town/greenwich-village-manhattan-ny/): senior center, rides, library and outings in Manhattan (New York County)
 - [Seniors in Greenwood Lake, NY](https://seniorsofny.com/town/greenwood-lake-ny/): senior center, rides, library and outings in Orange County
+- [Seniors in Hamilton Heights, NY](https://seniorsofny.com/town/hamilton-heights-manhattan-ny/): senior center, rides, library and outings in Manhattan (New York County)
 - [Seniors in Harlem, NY](https://seniorsofny.com/town/harlem-manhattan-ny/): senior center, rides, library and outings in Manhattan (New York County)
 - [Seniors in Harrison, NY](https://seniorsofny.com/town/harrison-ny/): senior center, rides, library and outings in Westchester County
 - [Seniors in Hastings-on-Hudson, NY](https://seniorsofny.com/town/hastings-on-hudson-ny/): senior center, rides, library and outings in Westchester County
@@ -276,6 +279,7 @@
 - [Seniors in Mount Kisco, NY](https://seniorsofny.com/town/mount-kisco-ny/): senior center, rides, library and outings in Westchester County
 - [Seniors in Mount Pleasant, NY](https://seniorsofny.com/town/mount-pleasant-ny/): senior center, rides, library and outings in Westchester County
 - [Seniors in Mount Vernon, NY](https://seniorsofny.com/town/mount-vernon-ny/): senior center, rides, library and outings in Westchester County
+- [Seniors in Murray Hill and Kips Bay, NY](https://seniorsofny.com/town/murray-hill-kips-bay-manhattan-ny/): senior center, rides, library and outings in Manhattan (New York County)
 - [Seniors in Nanuet, NY](https://seniorsofny.com/town/nanuet-ny/): senior center, rides, library and outings in Rockland County
 - [Seniors in New Castle (Chappaqua), NY](https://seniorsofny.com/town/new-castle-ny/): senior center, rides, library and outings in Westchester County
 - [Seniors in New City, NY](https://seniorsofny.com/town/new-city-ny/): senior center, rides, library and outings in Rockland County
@@ -286,6 +290,7 @@
 - [Seniors in Newburgh (City), NY](https://seniorsofny.com/town/newburgh-ny/): senior center, rides, library and outings in Orange County
 - [Seniors in North Castle (Armonk), NY](https://seniorsofny.com/town/north-castle-ny/): senior center, rides, library and outings in Westchester County
 - [Seniors in North Salem, NY](https://seniorsofny.com/town/north-salem-ny/): senior center, rides, library and outings in Westchester County
+- [Seniors in Norwood, NY](https://seniorsofny.com/town/norwood-bronx-ny/): senior center, rides, library and outings in The Bronx (Bronx County)
 - [Seniors in Nyack, NY](https://seniorsofny.com/town/nyack-ny/): senior center, rides, library and outings in Rockland County
 - [Seniors in Orangeburg, NY](https://seniorsofny.com/town/orangeburg-ny/): senior center, rides, library and outings in Rockland County
 - [Seniors in Orangetown, NY](https://seniorsofny.com/town/orangetown-ny/): senior center, rides, library and outings in Rockland County
@@ -295,6 +300,7 @@
 - [Seniors in Pearl River, NY](https://seniorsofny.com/town/pearl-river-ny/): senior center, rides, library and outings in Rockland County
 - [Seniors in Peekskill, NY](https://seniorsofny.com/town/peekskill-ny/): senior center, rides, library and outings in Westchester County
 - [Seniors in Pelham, NY](https://seniorsofny.com/town/pelham-ny/): senior center, rides, library and outings in Westchester County
+- [Seniors in Pelham Bay, NY](https://seniorsofny.com/town/pelham-bay-bronx-ny/): senior center, rides, library and outings in The Bronx (Bronx County)
 - [Seniors in Philipstown, NY](https://seniorsofny.com/town/philipstown-ny/): senior center, rides, library and outings in Putnam County
 - [Seniors in Piermont, NY](https://seniorsofny.com/town/piermont-ny/): senior center, rides, library and outings in Rockland County
 - [Seniors in Pleasantville, NY](https://seniorsofny.com/town/pleasantville-ny/): senior center, rides, library and outings in Westchester County
@@ -314,6 +320,7 @@
 - [Seniors in Sleepy Hollow, NY](https://seniorsofny.com/town/sleepy-hollow-ny/): senior center, rides, library and outings in Westchester County
 - [Seniors in Sloatsburg, NY](https://seniorsofny.com/town/sloatsburg-ny/): senior center, rides, library and outings in Rockland County
 - [Seniors in Somers, NY](https://seniorsofny.com/town/somers-ny/): senior center, rides, library and outings in Westchester County
+- [Seniors in Soundview, NY](https://seniorsofny.com/town/soundview-bronx-ny/): senior center, rides, library and outings in The Bronx (Bronx County)
 - [Seniors in South Beach, NY](https://seniorsofny.com/town/south-beach-staten-island-ny/): senior center, rides, library and outings in Staten Island (Richmond County)
 - [Seniors in Southeast, NY](https://seniorsofny.com/town/southeast-ny/): senior center, rides, library and outings in Putnam County
 - [Seniors in Spring Valley, NY](https://seniorsofny.com/town/spring-valley-ny/): senior center, rides, library and outings in Rockland County
@@ -323,6 +330,7 @@
 - [Seniors in Suffern, NY](https://seniorsofny.com/town/suffern-ny/): senior center, rides, library and outings in Rockland County
 - [Seniors in Tappan, NY](https://seniorsofny.com/town/tappan-ny/): senior center, rides, library and outings in Rockland County
 - [Seniors in Tarrytown, NY](https://seniorsofny.com/town/tarrytown-ny/): senior center, rides, library and outings in Westchester County
+- [Seniors in Throgs Neck, NY](https://seniorsofny.com/town/throgs-neck-bronx-ny/): senior center, rides, library and outings in The Bronx (Bronx County)
 - [Seniors in Todt Hill, NY](https://seniorsofny.com/town/todt-hill-staten-island-ny/): senior center, rides, library and outings in Staten Island (Richmond County)
 - [Seniors in Tottenville, NY](https://seniorsofny.com/town/tottenville-staten-island-ny/): senior center, rides, library and outings in Staten Island (Richmond County)
 - [Seniors in Town of Newburgh, NY](https://seniorsofny.com/town/newburgh-town-ny/): senior center, rides, library and outings in Orange County
