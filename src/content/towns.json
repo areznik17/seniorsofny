@@ -1,5 +1,89 @@
 [
  {
+  "slug": "airmont-ny",
+  "name": "Airmont",
+  "county": "rockland",
+  "countyName": "Rockland County",
+  "intro": "Airmont is a village in the Town of Ramapo, with Village Hall at 251 Cherry Lane (mail goes to Tallman). Older residents can use the Town of Ramapo drop-in senior center in Montebello and the county's TRIPS ride service.",
+  "seniorCenter": {
+   "name": "Town of Ramapo Senior Citizens Center",
+   "address": "319 Haverstraw Road, Montebello, NY",
+   "phone": "845-369-1802",
+   "url": "https://www.ramapoparks.org/page/senior-citizens-center-143.html",
+   "notes": "A drop-in center run by Ramapo Parks and Recreation for Ramapo senior residents, open Monday to Friday. It is in Montebello, also in the Town of Ramapo. The posted weekly schedule includes pool tables, chair fitness, ceramics, knit and crochet, bridge, pinochle, canasta, mahjongg and poker. Game tables are first come, first served. Chair fitness and ceramics sign-ups open the Friday before, with a limit of two ceramics classes a week per person. Call the center at this number to reserve an activity."
+  },
+  "transport": {
+   "name": "TRIPS Paratransit (Rockland County)",
+   "phone": "845-364-8747",
+   "url": "https://www.rocklandcountyny.gov/departments/public-transportation/trips-paratransit",
+   "notes": "A shared-ride, curb-to-curb bus service from the county Department of Public Transportation for Rockland residents 60 and older, and for people with disabilities, who find the regular buses hard or impossible to use. Regular TRIPS runs 7 am to 7 pm Monday to Friday, with limited Saturday service from 8 am to 5 pm. Riders apply first, using a separate application for seniors. Once approved, a numbered photo ID card costs $2. Ride requests go to 845-364-TRIP (8747). For help with the application, the county lists 845-364-2065."
+  },
+  "more": [
+   {
+    "name": "Village of Airmont, Village Hall",
+    "phone": "845-414-5522",
+    "url": "https://airmont.org/",
+    "note": "251 Cherry Lane. Mailing address PO Box 578, Tallman, NY 10982."
+   },
+   {
+    "name": "Town of Ramapo Assessor",
+    "phone": "845-357-5100",
+    "url": "https://www.ramapo.gov/page/senior-citizen-limited-income-94.html",
+    "note": "Town Hall, 237 Route 59, Suffern (ext. 255 for the Assessor). The town offers a partial exemption for senior citizens with limited income. Applications are due on or before March 1 and go to the town Assessor, not the state. New applicants use form RP-467 and renewals use RP-467-Rnw. Forms must be printed and signed by hand. They can't be sent electronically."
+   },
+   {
+    "name": "Meals on Wheels Programs and Services of Rockland",
+    "phone": "845-624-6325",
+    "url": "https://rocklandcountyny.gov/departments/office-for-the-aging/nutrition",
+    "note": "121 West Nyack Road, Nanuet. The county Office for the Aging lists it for senior lunches and for home-delivered meals to Rockland residents who are shut in by illness, disability or age and can't shop or cook. Contributions are voluntary, and no one is turned away for not giving."
+   }
+  ],
+  "sources": [
+   [
+    "Village of Airmont",
+    "https://airmont.org/"
+   ],
+   [
+    "Rockland County: Town and Village Government Offices directory (updated July 2, 2026)",
+    "https://www.rocklandcountyny.gov/home/showpublisheddocument/8858/639186051262000000"
+   ],
+   [
+    "NY.gov: Rockland County municipalities",
+    "https://www.ny.gov/counties/rockland"
+   ],
+   [
+    "Ramapo Parks and Recreation: Senior Citizens Center",
+    "https://www.ramapoparks.org/page/senior-citizens-center-143.html"
+   ],
+   [
+    "Rockland County: TRIPS Paratransit",
+    "https://www.rocklandcountyny.gov/departments/public-transportation/trips-paratransit"
+   ],
+   [
+    "Town of Ramapo: Assessor's Office",
+    "https://www.ramapo.gov/page/assessors-office-21.html"
+   ],
+   [
+    "Town of Ramapo: Senior Citizen Limited Income exemption",
+    "https://www.ramapo.gov/page/senior-citizen-limited-income-94.html"
+   ],
+   [
+    "Rockland County Office for the Aging: Nutrition",
+    "https://rocklandcountyny.gov/departments/office-for-the-aging/nutrition"
+   ],
+   [
+    "Rockland County: Contact Public Transportation",
+    "https://www.rocklandcountyny.gov/departments/public-transportation/contact-public-transportation"
+   ],
+   [
+    "Rockland County: How to apply for Regular TRIPS service",
+    "https://rocklandcountyny.gov/departments/public-transportation/trips-paratransit/how-to-apply-for-regular-trips-service"
+   ]
+  ],
+  "updated": "2026-12-17",
+  "checked": "2026-12-17"
+ },
+ {
   "slug": "ardsley-ny",
   "name": "Ardsley",
   "county": "westchester",
@@ -693,6 +777,97 @@
   "checked": "2026-11-25"
  },
  {
+  "slug": "buchanan-ny",
+  "name": "Buchanan",
+  "county": "westchester",
+  "countyName": "Westchester County",
+  "intro": "Buchanan is a village in the Town of Cortlandt, with Village Hall at 236 Tate Avenue. Its older residents can use the Town of Cortlandt's senior services, The Cortlandt Golden Connection, at the Muriel H. Morabito Community Center in Cortlandt Manor, which offers lunch, home-delivered meals and a weekday bus for town residents 60 and older.",
+  "seniorCenter": {
+   "name": "Muriel H. Morabito Community Center (The Cortlandt Golden Connection)",
+   "address": "29 Westbrook Drive, Cortlandt Manor, NY 10567",
+   "phone": "914-528-1572",
+   "url": "https://www.townofcortlandtny.gov/cn/webpage.cfm?tpid=3248",
+   "notes": "For Town of Cortlandt residents 60 and older. The center offers lunch and senior programs, and a weekday bus brings seniors in. The lunch contribution is $3 for the Nutrition Program or Grab 'N' Go. Call 914-528-5164 the day before by 11 am to reserve lunch and the bus."
+  },
+  "transport": {
+   "name": "Cortlandt senior bus to the Community Center",
+   "phone": "914-528-5164",
+   "url": "https://www.townofcortlandtny.gov/cn/webpage.cfm?TPID=17716",
+   "notes": "Runs Monday to Friday to the Morabito Community Center for lunch and senior programs, with morning pickup and afternoon return. The contribution is $3 for the trip to and from the center, and at least 6 riders are needed. Call the day before by 11 am; some restrictions apply. For other trips, Bee-Line ParaTransit (914-995-7272) serves people who cannot ride regular Bee-Line buses, for a $5 fare."
+  },
+  "library": {
+   "name": "Hendrick Hudson Free Library",
+   "address": "185 Kings Ferry Road, Montrose, NY 10548",
+   "phone": "914-739-5654",
+   "url": "https://henhudfreelibrary.org/",
+   "notes": "In the hamlet of Montrose, also in the Town of Cortlandt. Open Monday to Thursday 9 am to 8 pm, Friday 9 am to 6 pm, Saturday 9 am to 5 pm and Sunday 1 to 5 pm. Holiday hours differ (for example, it closes at 1 pm on December 24, 2026 and is closed December 25), so check the library's site."
+  },
+  "more": [
+   {
+    "name": "Village of Buchanan, Village Hall",
+    "phone": "914-737-1033",
+    "url": "https://buchananny.gov/contact.html",
+    "note": "236 Tate Avenue, Buchanan, NY 10511, open Monday to Friday, 8:30 am to 4:30 pm."
+   },
+   {
+    "name": "Buchanan Senior Citizens Club",
+    "phone": "914-293-8392",
+    "url": "https://buchananny.gov/seniors.html",
+    "note": "The village lists a senior citizens consultant at this number for its senior club. Call for meeting days."
+   },
+   {
+    "name": "Cortlandt Home Delivered Meals",
+    "phone": "914-528-8377",
+    "url": "https://www.townofcortlandtny.gov/cn/webpage.cfm?TID=20&TPID=17717",
+    "note": "Meals at home with a $4 contribution. Call to check eligibility."
+   }
+  ],
+  "sources": [
+   [
+    "Village of Buchanan: Contact the Village",
+    "https://buchananny.gov/contact.html"
+   ],
+   [
+    "Village of Buchanan: Senior Citizens",
+    "https://buchananny.gov/seniors.html"
+   ],
+   [
+    "Town of Cortlandt: Town Profile",
+    "https://www.townofcortlandtny.gov/cn/webpage.cfm?tpid=2564"
+   ],
+   [
+    "Town of Cortlandt: Senior Services",
+    "https://www.townofcortlandtny.gov/cn/webpage.cfm?tpid=3248"
+   ],
+   [
+    "Town of Cortlandt: Bus Transportation to the Community Center",
+    "https://www.townofcortlandtny.gov/cn/webpage.cfm?TPID=17716"
+   ],
+   [
+    "Town of Cortlandt: Nutrition Program",
+    "https://www.townofcortlandtny.gov/cn/webpage.cfm?TID=20&TPID=17717"
+   ],
+   [
+    "Westchester County DSPS: Nutrition Programs and Site Directory",
+    "https://seniorcitizens.westchestercountyny.gov/nutrition-health-and-wellness/nutrition-programs"
+   ],
+   [
+    "Hendrick Hudson Free Library: Hours and Location",
+    "https://henhudfreelibrary.org/about-us/hours-and-location/"
+   ],
+   [
+    "Westchester County DOT: Bee-Line ParaTransit",
+    "https://transportation.westchestercountyny.gov/bee-line-paratransit"
+   ],
+   [
+    "Westchester County DOT: ParaTransit Quick Reference Card",
+    "https://transportation.westchestercountyny.gov/images/stories/pdfs/ParaTransit/paratransit-quick-reference-palm-card.pdf"
+   ]
+  ],
+  "updated": "2026-12-17",
+  "checked": "2026-12-17"
+ },
+ {
   "slug": "carmel-ny",
   "name": "Carmel",
   "county": "putnam",
@@ -1034,6 +1209,104 @@
   ],
   "updated": "2026-11-25",
   "checked": "2026-11-25"
+ },
+ {
+  "slug": "chestnut-ridge-ny",
+  "name": "Chestnut Ridge",
+  "county": "rockland",
+  "countyName": "Rockland County",
+  "intro": "Chestnut Ridge is a village in the Town of Ramapo, with village offices at 277 Old Nyack Turnpike. The town's drop-in senior center is in Montebello, and the county lists a daily senior program in nearby Monsey.",
+  "seniorCenter": {
+   "name": "Town of Ramapo Senior Citizens Center",
+   "address": "319 Haverstraw Road, Montebello, NY",
+   "phone": "845-369-1802",
+   "url": "https://www.ramapoparks.org/page/senior-citizens-center-143.html",
+   "notes": "A drop-in center run by Ramapo Parks and Recreation for Ramapo senior residents, open Monday to Friday. It is in Montebello, also in the Town of Ramapo. The posted weekly schedule includes pool tables, chair fitness, ceramics, knit and crochet, bridge, pinochle, canasta, mahjongg and poker. Game tables are first come, first served. Chair fitness and ceramics sign-ups open the Friday before, with a limit of two ceramics classes a week per person. Call the center at this number to reserve an activity."
+  },
+  "transport": {
+   "name": "TRIPS Paratransit (Rockland County)",
+   "phone": "845-364-8747",
+   "url": "https://www.rocklandcountyny.gov/departments/public-transportation/trips-paratransit",
+   "notes": "A shared-ride, curb-to-curb bus service from the county Department of Public Transportation for Rockland residents 60 and older, and for people with disabilities, who find the regular buses hard or impossible to use. Regular TRIPS runs 7 am to 7 pm Monday to Friday, with limited Saturday service from 8 am to 5 pm. Riders apply first, using a separate application for seniors. Once approved, a numbered photo ID card costs $2. Ride requests go to 845-364-TRIP (8747). For help with the application, the county lists 845-364-2065."
+  },
+  "more": [
+   {
+    "name": "Village of Chestnut Ridge, village offices",
+    "phone": "845-425-2805",
+    "url": "https://chestnutridgevillage.org/contact-us/",
+    "note": "277 Old Nyack Turnpike, Chestnut Ridge."
+   },
+   {
+    "name": "Town of Ramapo Assessor",
+    "phone": "845-357-5100",
+    "url": "https://www.ramapo.gov/page/senior-citizen-limited-income-94.html",
+    "note": "Town Hall, 237 Route 59, Suffern (ext. 255 for the Assessor). The town offers a partial exemption for senior citizens with limited income. Applications are due on or before March 1 and go to the town Assessor, not the state. New applicants use form RP-467 and renewals use RP-467-Rnw. Forms must be printed and signed by hand. They can't be sent electronically."
+   },
+   {
+    "name": "Community Outreach Center",
+    "phone": "845-356-9600",
+    "url": "https://rocklandcountyny.gov/departments/office-for-the-aging/senior-centers-clubs",
+    "note": "21 Remsen Avenue, Suite 201, Monsey. Listed by the county Office for the Aging as a daily social program with lectures, musical performances, meals and door-to-door rides. Registration is required."
+   },
+   {
+    "name": "Meals on Wheels Programs and Services of Rockland",
+    "phone": "845-624-6325",
+    "url": "https://rocklandcountyny.gov/departments/office-for-the-aging/nutrition",
+    "note": "121 West Nyack Road, Nanuet. The county Office for the Aging lists it for senior lunches and for home-delivered meals to Rockland residents who are shut in by illness, disability or age and can't shop or cook. Contributions are voluntary, and no one is turned away for not giving."
+   }
+  ],
+  "sources": [
+   [
+    "Village of Chestnut Ridge",
+    "https://chestnutridgevillage.org/"
+   ],
+   [
+    "Village of Chestnut Ridge: Contact Us",
+    "https://chestnutridgevillage.org/contact-us/"
+   ],
+   [
+    "Rockland County: Town and Village Government Offices directory (updated July 2, 2026)",
+    "https://www.rocklandcountyny.gov/home/showpublisheddocument/8858/639186051262000000"
+   ],
+   [
+    "NY.gov: Rockland County municipalities",
+    "https://www.ny.gov/counties/rockland"
+   ],
+   [
+    "Ramapo Parks and Recreation: Senior Citizens Center",
+    "https://www.ramapoparks.org/page/senior-citizens-center-143.html"
+   ],
+   [
+    "Rockland County: TRIPS Paratransit",
+    "https://www.rocklandcountyny.gov/departments/public-transportation/trips-paratransit"
+   ],
+   [
+    "Town of Ramapo: Assessor's Office",
+    "https://www.ramapo.gov/page/assessors-office-21.html"
+   ],
+   [
+    "Town of Ramapo: Senior Citizen Limited Income exemption",
+    "https://www.ramapo.gov/page/senior-citizen-limited-income-94.html"
+   ],
+   [
+    "Rockland County Office for the Aging: Senior Centers/Clubs",
+    "https://rocklandcountyny.gov/departments/office-for-the-aging/senior-centers-clubs"
+   ],
+   [
+    "Rockland County Office for the Aging: Nutrition",
+    "https://rocklandcountyny.gov/departments/office-for-the-aging/nutrition"
+   ],
+   [
+    "Rockland County: Contact Public Transportation",
+    "https://www.rocklandcountyny.gov/departments/public-transportation/contact-public-transportation"
+   ],
+   [
+    "Rockland County: How to apply for Regular TRIPS service",
+    "https://rocklandcountyny.gov/departments/public-transportation/trips-paratransit/how-to-apply-for-regular-trips-service"
+   ]
+  ],
+  "updated": "2026-12-17",
+  "checked": "2026-12-17"
  },
  {
   "slug": "chinatown-manhattan-ny",
@@ -3173,6 +3446,85 @@
   "checked": "2026-11-25"
  },
  {
+  "slug": "hartsdale-ny",
+  "name": "Hartsdale",
+  "county": "westchester",
+  "countyName": "Westchester County",
+  "intro": "Hartsdale is one of the unincorporated neighborhoods of the Town of Greenburgh, so town services cover it directly. Greenburgh's senior hub is the Gerard J. Byrne Center at Anthony F. Veteran Park in Ardsley, and the town runs a weekday lunch program for residents 60 and older at sites in Dobbs Ferry, Tarrytown and White Plains.",
+  "seniorCenter": {
+   "name": "Gerard J. Byrne Center at Anthony F. Veteran Park (Town of Greenburgh)",
+   "address": "Anthony F. Veteran Park, Greenburgh Parks and Recreation, 11 Olympic Lane, Ardsley, NY 10502",
+   "phone": "914-989-1822",
+   "url": "https://www.greenburghny.com/287/Senior-Activities",
+   "notes": "Senior activities run by Greenburgh Parks and Recreation, Monday to Friday, 9:30 am to 5 pm, with day trips such as Broadway shows and museum tours. Most classes cost $35. The Parks and Recreation office line is 914-989-1800. The town's hot lunch for residents 60 and older runs Monday to Friday at the Embassy Community Center, 60 Palisade Street, Dobbs Ferry; The Neighborhood House, 43 Wildey Street, Tarrytown; and the Theodore D. Young Community Center, 32 Manhattan Avenue, White Plains. The suggested contribution is $4, guests under 60 pay $7, and no one is denied a meal for not being able to pay. Call one business day ahead to reserve, at 914-989-1807 or 914-989-1808."
+  },
+  "transport": {
+   "name": "Greenburgh senior lunch transportation",
+   "phone": "914-989-1807",
+   "url": "https://www.greenburghny.com/287/Senior-Activities",
+   "notes": "The town provides rides to its lunch sites if needed, arranged through the lunch site: Embassy Community Center 914-231-8529, The Neighborhood House 914-330-3855, Theodore D. Young Community Center 914-989-3600. The nutrition program is at 914-989-1807 or 914-989-1808. For other trips, Bee-Line ParaTransit (914-995-7272) serves people who cannot ride regular Bee-Line buses, for a $5 fare."
+  },
+  "library": {
+   "name": "Greenburgh Public Library",
+   "address": "300 Tarrytown Road, Elmsford, NY 10523",
+   "phone": "914-721-8200",
+   "url": "https://greenburghlibrary.org/",
+   "notes": "Open Monday to Wednesday 9:30 am to 8:30 pm, Thursday to Saturday 9:30 am to 5 pm, and Sunday 1 to 5 pm from September through May (closed Sundays Memorial Day weekend through Labor Day). For GPS, the library says to use 300 East Main Street, Elmsford."
+  },
+  "more": [
+   {
+    "name": "Greenburgh Home Delivered Meals",
+    "phone": "914-989-1807",
+    "url": "https://www.greenburghny.com/287/Senior-Activities",
+    "note": "A hot lunch delivered daily to residents 60 and older who are homebound by illness or disability or otherwise isolated. The suggested contribution is $4. You can also call 914-989-1808."
+   },
+   {
+    "name": "Sacred Heart Leisure Club",
+    "phone": "914-949-0028",
+    "url": "https://seniorcitizens.westchestercountyny.gov/d-h",
+    "note": "A senior club at 10 Lawton Avenue, Hartsdale, listed in the county's senior club directory. Call for meeting days."
+   },
+   {
+    "name": "Greenburgh Parks and Recreation registration office",
+    "phone": "914-989-1811",
+    "url": "https://www.greenburghny.com/287/Senior-Activities",
+    "note": "Open Monday to Friday, 10 am to 4 pm, for program sign-ups."
+   }
+  ],
+  "sources": [
+   [
+    "Town of Greenburgh: Senior Activities",
+    "https://www.greenburghny.com/287/Senior-Activities"
+   ],
+   [
+    "Town of Greenburgh: Your Online Guide to the Town (unincorporated neighborhoods)",
+    "https://www.greenburghny.com/650/Welcome-Your-Online-Guide-to-the-Town-of"
+   ],
+   [
+    "Westchester County DSPS: Nutrition Programs and Site Directory",
+    "https://seniorcitizens.westchestercountyny.gov/nutrition-health-and-wellness/nutrition-programs"
+   ],
+   [
+    "Westchester County DSPS: Senior Clubs and Centers (D-H)",
+    "https://seniorcitizens.westchestercountyny.gov/d-h"
+   ],
+   [
+    "Greenburgh Public Library: Welcome",
+    "https://greenburghlibrary.org/welcome"
+   ],
+   [
+    "Westchester County DOT: Bee-Line ParaTransit",
+    "https://transportation.westchestercountyny.gov/bee-line-paratransit"
+   ],
+   [
+    "Westchester County DOT: ParaTransit Quick Reference Card",
+    "https://transportation.westchestercountyny.gov/images/stories/pdfs/ParaTransit/paratransit-quick-reference-palm-card.pdf"
+   ]
+  ],
+  "updated": "2026-12-17",
+  "checked": "2026-12-17"
+ },
+ {
   "slug": "hastings-on-hudson-ny",
   "name": "Hastings-on-Hudson",
   "intro": "Hastings-on-Hudson is a village in the Town of Greenburgh. Its Senior Outreach program at the James Harmon Community Center on Main Street gives free, private help to village residents 62 and older, from Medicare choices to housing and caregiver referrals, and posts monthly senior lunches and trips.",
@@ -3568,6 +3920,90 @@
   ],
   "updated": "2026-11-25",
   "checked": "2026-11-25"
+ },
+ {
+  "slug": "hillburn-ny",
+  "name": "Hillburn",
+  "county": "rockland",
+  "countyName": "Rockland County",
+  "intro": "Hillburn is a village in the Town of Ramapo, with Village Hall at 31 Mountain Avenue. Older residents can use the Town of Ramapo drop-in senior center in Montebello and the county's TRIPS ride service.",
+  "seniorCenter": {
+   "name": "Town of Ramapo Senior Citizens Center",
+   "address": "319 Haverstraw Road, Montebello, NY",
+   "phone": "845-369-1802",
+   "url": "https://www.ramapoparks.org/page/senior-citizens-center-143.html",
+   "notes": "A drop-in center run by Ramapo Parks and Recreation for Ramapo senior residents, open Monday to Friday. It is in Montebello, also in the Town of Ramapo. The posted weekly schedule includes pool tables, chair fitness, ceramics, knit and crochet, bridge, pinochle, canasta, mahjongg and poker. Game tables are first come, first served. Chair fitness and ceramics sign-ups open the Friday before, with a limit of two ceramics classes a week per person. Call the center at this number to reserve an activity."
+  },
+  "transport": {
+   "name": "TRIPS Paratransit (Rockland County)",
+   "phone": "845-364-8747",
+   "url": "https://www.rocklandcountyny.gov/departments/public-transportation/trips-paratransit",
+   "notes": "A shared-ride, curb-to-curb bus service from the county Department of Public Transportation for Rockland residents 60 and older, and for people with disabilities, who find the regular buses hard or impossible to use. Regular TRIPS runs 7 am to 7 pm Monday to Friday, with limited Saturday service from 8 am to 5 pm. Riders apply first, using a separate application for seniors. Once approved, a numbered photo ID card costs $2. Ride requests go to 845-364-TRIP (8747). For help with the application, the county lists 845-364-2065."
+  },
+  "more": [
+   {
+    "name": "Village of Hillburn, Village Hall",
+    "phone": "845-357-2036",
+    "url": "https://hillburn.org/",
+    "note": "31 Mountain Avenue, Hillburn."
+   },
+   {
+    "name": "Town of Ramapo Assessor",
+    "phone": "845-357-5100",
+    "url": "https://www.ramapo.gov/page/senior-citizen-limited-income-94.html",
+    "note": "Town Hall, 237 Route 59, Suffern (ext. 255 for the Assessor). The town offers a partial exemption for senior citizens with limited income. Applications are due on or before March 1 and go to the town Assessor, not the state. New applicants use form RP-467 and renewals use RP-467-Rnw. Forms must be printed and signed by hand. They can't be sent electronically."
+   },
+   {
+    "name": "Meals on Wheels Programs and Services of Rockland",
+    "phone": "845-624-6325",
+    "url": "https://rocklandcountyny.gov/departments/office-for-the-aging/nutrition",
+    "note": "121 West Nyack Road, Nanuet. The county Office for the Aging lists it for senior lunches and for home-delivered meals to Rockland residents who are shut in by illness, disability or age and can't shop or cook. Contributions are voluntary, and no one is turned away for not giving."
+   }
+  ],
+  "sources": [
+   [
+    "Village of Hillburn: Contact Us",
+    "https://hillburn.org/Contact-Us"
+   ],
+   [
+    "Rockland County: Town and Village Government Offices directory (updated July 2, 2026)",
+    "https://www.rocklandcountyny.gov/home/showpublisheddocument/8858/639186051262000000"
+   ],
+   [
+    "NY.gov: Rockland County municipalities",
+    "https://www.ny.gov/counties/rockland"
+   ],
+   [
+    "Ramapo Parks and Recreation: Senior Citizens Center",
+    "https://www.ramapoparks.org/page/senior-citizens-center-143.html"
+   ],
+   [
+    "Rockland County: TRIPS Paratransit",
+    "https://www.rocklandcountyny.gov/departments/public-transportation/trips-paratransit"
+   ],
+   [
+    "Town of Ramapo: Assessor's Office",
+    "https://www.ramapo.gov/page/assessors-office-21.html"
+   ],
+   [
+    "Town of Ramapo: Senior Citizen Limited Income exemption",
+    "https://www.ramapo.gov/page/senior-citizen-limited-income-94.html"
+   ],
+   [
+    "Rockland County Office for the Aging: Nutrition",
+    "https://rocklandcountyny.gov/departments/office-for-the-aging/nutrition"
+   ],
+   [
+    "Rockland County: Contact Public Transportation",
+    "https://www.rocklandcountyny.gov/departments/public-transportation/contact-public-transportation"
+   ],
+   [
+    "Rockland County: How to apply for Regular TRIPS service",
+    "https://rocklandcountyny.gov/departments/public-transportation/trips-paratransit/how-to-apply-for-regular-trips-service"
+   ]
+  ],
+  "updated": "2026-12-17",
+  "checked": "2026-12-17"
  },
  {
   "slug": "huguenot-staten-island-ny",
@@ -8680,6 +9116,109 @@
   "checked": "2026-11-25"
  },
  {
+  "slug": "south-nyack-ny",
+  "name": "South Nyack",
+  "county": "rockland",
+  "countyName": "Rockland County",
+  "intro": "South Nyack is a hamlet of the Town of Orangetown. The town welcomed the former village as its newest hamlet as of April 1, 2022, and Town Hall in Orangeburg now handles its local services. The nearest senior lunch center and library are in the neighboring Village of Nyack.",
+  "seniorCenter": {
+   "name": "Nyack Senior Center (Meals on Wheels Rockland)",
+   "address": "90 Depew Avenue, Nyack, NY 10960",
+   "phone": "845-353-1311",
+   "url": "https://nyack.gov/nyack-senior-center",
+   "notes": "One of four senior activity centers run by Meals on Wheels Programs and Services of Rockland. Lunch is served daily, with kosher, therapeutic and mechanically altered choices, and rides are available to and from the center. The Village of Nyack lists exercise classes, computer workshops with the Nyack Library, morning bingo, afternoon movies and shopping trips. Call for hours and to sign up."
+  },
+  "transport": {
+   "name": "TRIPS Paratransit (Rockland County)",
+   "phone": "845-364-8747",
+   "url": "https://www.rocklandcountyny.gov/departments/public-transportation/trips-paratransit",
+   "notes": "A shared-ride, curb-to-curb bus service from the county Department of Public Transportation for Rockland residents 60 and older, and for people with disabilities, who find the regular buses hard or impossible to use. Regular TRIPS runs 7 am to 7 pm Monday to Friday, with limited Saturday service from 8 am to 5 pm. Riders apply first, using a separate application for seniors. Once approved, a numbered photo ID card costs $2. Ride requests go to 845-364-TRIP (8747). For help with the application, the county lists 845-364-2065."
+  },
+  "library": {
+   "name": "Nyack Library",
+   "address": "59 South Broadway, Nyack, NY 10960",
+   "phone": "845-358-3370",
+   "url": "https://nyacklibrary.org/",
+   "notes": "Open Monday to Thursday 10 am to 8 pm, Friday 10 am to 6 pm, Saturday 10 am to 5 pm and Sunday noon to 4 pm, with holiday closings posted on its site. The free Homebound Delivery Service sends library materials by mail to people who can't visit because of illness, disability or age (ext. 235 or 214). Ask the library about a card if you live in South Nyack."
+  },
+  "more": [
+   {
+    "name": "Town of Orangetown, Town Hall",
+    "phone": "845-359-5100",
+    "url": "https://www.orangetown.com/wp-content/uploads/2022/01/South-Nyack4.pdf",
+    "note": "26 Orangeburg Road, Orangeburg, NY 10962. The town took over South Nyack's services when the village dissolved."
+   },
+   {
+    "name": "Town of Orangetown Assessor",
+    "phone": "845-359-5100",
+    "url": "https://orangetown.com/assessor-overview",
+    "note": "At Town Hall, ext. 5002, open Monday to Friday, 8 am to 5 pm. The town lists a low income senior exemption for a primary home. The town's FAQ says exemption applications and renewals go to the Assessor's Office from January 1 through March 1 each year."
+   },
+   {
+    "name": "Meals on Wheels Programs and Services of Rockland",
+    "phone": "845-624-6325",
+    "url": "https://rocklandcountyny.gov/departments/office-for-the-aging/nutrition",
+    "note": "121 West Nyack Road, Nanuet. The county Office for the Aging lists it for senior lunches and for home-delivered meals to Rockland residents who are shut in by illness, disability or age and can't shop or cook. Contributions are voluntary, and no one is turned away for not giving."
+   }
+  ],
+  "sources": [
+   [
+    "Town of Orangetown: Welcome packet for South Nyack residents",
+    "https://www.orangetown.com/wp-content/uploads/2022/01/South-Nyack4.pdf"
+   ],
+   [
+    "Rockland County: Town and Village Government Offices directory (updated July 2, 2026)",
+    "https://www.rocklandcountyny.gov/home/showpublisheddocument/8858/639186051262000000"
+   ],
+   [
+    "Village of Nyack: Nyack Senior Center",
+    "https://nyack.gov/nyack-senior-center"
+   ],
+   [
+    "Nyack Library: About",
+    "https://nyacklibrary.org/about/"
+   ],
+   [
+    "Nyack Library: Homebound Delivery Service",
+    "https://nyacklibrary.org/using-your-library/homebound-delivery-service/"
+   ],
+   [
+    "Town of Orangetown: Assessor",
+    "https://orangetown.com/assessor-overview"
+   ],
+   [
+    "Town of Orangetown: Assessor's Office FAQ",
+    "https://orangetown.com/assessors-office-faq"
+   ],
+   [
+    "Rockland County: TRIPS Paratransit",
+    "https://www.rocklandcountyny.gov/departments/public-transportation/trips-paratransit"
+   ],
+   [
+    "Rockland County Office for the Aging: Nutrition",
+    "https://rocklandcountyny.gov/departments/office-for-the-aging/nutrition"
+   ],
+   [
+    "Rockland County: Contact Public Transportation",
+    "https://www.rocklandcountyny.gov/departments/public-transportation/contact-public-transportation"
+   ],
+   [
+    "Rockland County: How to apply for Regular TRIPS service",
+    "https://rocklandcountyny.gov/departments/public-transportation/trips-paratransit/how-to-apply-for-regular-trips-service"
+   ],
+   [
+    "Town of Orangetown: Town Clerk (Town Hall contact)",
+    "https://orangetown.com/town-clerk-overview"
+   ],
+   [
+    "Nyack Library: Hours and closings",
+    "https://nyacklibrary.org/about/hours-closings/"
+   ]
+  ],
+  "updated": "2026-12-17",
+  "checked": "2026-12-17"
+ },
+ {
   "slug": "southeast-ny",
   "name": "Southeast",
   "county": "putnam",
@@ -9296,6 +9835,75 @@
   "countyName": "Westchester County",
   "updated": "2026-11-25",
   "checked": "2026-11-25"
+ },
+ {
+  "slug": "thornwood-ny",
+  "name": "Thornwood",
+  "county": "westchester",
+  "countyName": "Westchester County",
+  "intro": "Thornwood is an unincorporated hamlet in the Town of Mount Pleasant. Its senior services come from the town's Office of Elder Americans at Town Hall in Valhalla, with county-listed lunch sites at the Office of Elder Americans and Bradhurst Senior Center in Hawthorne and the Mount Pleasant Community Center in Valhalla.",
+  "seniorCenter": {
+   "name": "Office of Elder Americans and Bradhurst Senior Center",
+   "address": "63 Bradhurst Avenue, Hawthorne, NY",
+   "phone": "914-592-6441",
+   "url": "https://www.mtpleasantny.gov/241/Seniors-Office-of-Elder-Americans",
+   "notes": "The county lists this center for congregate lunch, home-delivered meals and adult day care. The town's Office of Elder Americans serves town residents 60 and older with congregate lunch, home-delivered meals, nutrition counseling, case management, transportation, shopping help, weekly activities, telephone reassurance and wellness check calls, and an assistive device donation program (walkers, canes, wheelchairs and other mobility aids, when available). Separate senior programs (trips, arts and crafts, cards, bingo, exercise and art classes) are open to residents of the unincorporated town who are 55 and older. The second county-listed lunch site is the Mount Pleasant Community Center, 1 Lozza Drive, Valhalla (914-769-0155), and pre-registration is required."
+  },
+  "transport": {
+   "name": "Office of Elder Americans transportation",
+   "phone": "914-742-2310",
+   "url": "https://www.mtpleasantny.gov/241/Seniors-Office-of-Elder-Americans",
+   "notes": "Transportation and shopping help are among the Office of Elder Americans' services for town residents 60 and older; call the office for details. For other trips, Bee-Line ParaTransit (914-995-7272) serves people who cannot ride regular Bee-Line buses, for a $5 fare."
+  },
+  "library": {
+   "name": "Mount Pleasant Public Library",
+   "address": "350 Bedford Road, Pleasantville, NY 10570",
+   "phone": "914-769-0548",
+   "url": "https://mountpleasantlibrary.org/",
+   "notes": "Main library open Monday to Thursday 10 am to 8 pm, Friday and Saturday 10 am to 5 pm, and Sunday 1 to 5 pm. The branch library is at 125 Lozza Drive, Valhalla (914-741-0276), open Monday to Thursday 10 am to 5 pm and Friday and Saturday 10 am to 2 pm, closed Sunday."
+  },
+  "more": [
+   {
+    "name": "Seniors / Office of Elder Americans at Town Hall",
+    "phone": "914-742-2310",
+    "url": "https://www.mtpleasantny.gov/241/Seniors-Office-of-Elder-Americans",
+    "note": "One Town Hall Plaza, Valhalla. The office's main line."
+   },
+   {
+    "name": "Town of Mount Pleasant, Town Hall",
+    "phone": "914-742-2300",
+    "url": "https://www.mtpleasantny.gov/291/About-Mount-Pleasant",
+    "note": "Main town line."
+   }
+  ],
+  "sources": [
+   [
+    "Town of Mount Pleasant: Seniors / Office of Elder Americans",
+    "https://www.mtpleasantny.gov/241/Seniors-Office-of-Elder-Americans"
+   ],
+   [
+    "Town of Mount Pleasant: About Mount Pleasant",
+    "https://www.mtpleasantny.gov/291/About-Mount-Pleasant"
+   ],
+   [
+    "Westchester County DSPS: Nutrition Programs and Site Directory",
+    "https://seniorcitizens.westchestercountyny.gov/nutrition-health-and-wellness/nutrition-programs"
+   ],
+   [
+    "Mount Pleasant Public Library: Contact Us",
+    "https://mountpleasantlibrary.org/index.php/about/contact-us"
+   ],
+   [
+    "Westchester County DOT: Bee-Line ParaTransit",
+    "https://transportation.westchestercountyny.gov/bee-line-paratransit"
+   ],
+   [
+    "Westchester County DOT: ParaTransit Quick Reference Card",
+    "https://transportation.westchestercountyny.gov/images/stories/pdfs/ParaTransit/paratransit-quick-reference-palm-card.pdf"
+   ]
+  ],
+  "updated": "2026-12-17",
+  "checked": "2026-12-17"
  },
  {
   "slug": "throgs-neck-bronx-ny",
@@ -10021,6 +10629,75 @@
   "checked": "2026-11-26"
  },
  {
+  "slug": "valhalla-ny",
+  "name": "Valhalla",
+  "county": "westchester",
+  "countyName": "Westchester County",
+  "intro": "Valhalla is an unincorporated hamlet in the Town of Mount Pleasant, and Mount Pleasant Town Hall is here at One Town Hall Plaza. The Mount Pleasant Community Center on Lozza Drive is a county-listed weekday lunch site for people 60 and older, and the county also lists the Office of Elder Americans and Bradhurst Senior Center in nearby Hawthorne.",
+  "seniorCenter": {
+   "name": "Mount Pleasant Community Center (senior lunch site)",
+   "address": "1 Lozza Drive, Valhalla, NY",
+   "phone": "914-769-0155",
+   "url": "https://seniorcitizens.westchestercountyny.gov/nutrition-health-and-wellness/nutrition-programs",
+   "notes": "The county lists this center for congregate lunch and home-delivered meals for adults 60 and older. Pre-registration is required, all seniors can take part regardless of income, and the contribution is voluntary. The county also lists the Office of Elder Americans and Bradhurst Senior Center, 63 Bradhurst Avenue, Hawthorne (914-592-6441), for lunch, home-delivered meals and adult day care. Town senior programs such as trips, arts and crafts, cards, bingo and exercise classes are open to residents of the unincorporated town who are 55 and older."
+  },
+  "transport": {
+   "name": "Office of Elder Americans transportation",
+   "phone": "914-742-2310",
+   "url": "https://www.mtpleasantny.gov/241/Seniors-Office-of-Elder-Americans",
+   "notes": "Transportation and shopping help are among the Office of Elder Americans' services for town residents 60 and older; call the office for details. For other trips, Bee-Line ParaTransit (914-995-7272) serves people who cannot ride regular Bee-Line buses, for a $5 fare."
+  },
+  "library": {
+   "name": "Mount Pleasant Public Library, Branch Library",
+   "address": "125 Lozza Drive, Valhalla, NY 10595",
+   "phone": "914-741-0276",
+   "url": "https://mountpleasantlibrary.org/",
+   "notes": "Open Monday to Thursday 10 am to 5 pm and Friday and Saturday 10 am to 2 pm, closed Sunday. The main library is at 350 Bedford Road, Pleasantville (914-769-0548), with longer hours and Sunday afternoons."
+  },
+  "more": [
+   {
+    "name": "Seniors / Office of Elder Americans at Town Hall",
+    "phone": "914-742-2310",
+    "url": "https://www.mtpleasantny.gov/241/Seniors-Office-of-Elder-Americans",
+    "note": "One Town Hall Plaza, Valhalla. The office's main line. Services for town residents 60 and older include telephone reassurance and wellness check calls, and information and referral."
+   },
+   {
+    "name": "Town of Mount Pleasant, Town Hall",
+    "phone": "914-742-2300",
+    "url": "https://www.mtpleasantny.gov/291/About-Mount-Pleasant",
+    "note": "Main town line, One Town Hall Plaza, Valhalla."
+   }
+  ],
+  "sources": [
+   [
+    "Town of Mount Pleasant: Seniors / Office of Elder Americans",
+    "https://www.mtpleasantny.gov/241/Seniors-Office-of-Elder-Americans"
+   ],
+   [
+    "Town of Mount Pleasant: About Mount Pleasant",
+    "https://www.mtpleasantny.gov/291/About-Mount-Pleasant"
+   ],
+   [
+    "Westchester County DSPS: Nutrition Programs and Site Directory",
+    "https://seniorcitizens.westchestercountyny.gov/nutrition-health-and-wellness/nutrition-programs"
+   ],
+   [
+    "Mount Pleasant Public Library: Contact Us",
+    "https://mountpleasantlibrary.org/index.php/about/contact-us"
+   ],
+   [
+    "Westchester County DOT: Bee-Line ParaTransit",
+    "https://transportation.westchestercountyny.gov/bee-line-paratransit"
+   ],
+   [
+    "Westchester County DOT: ParaTransit Quick Reference Card",
+    "https://transportation.westchestercountyny.gov/images/stories/pdfs/ParaTransit/paratransit-quick-reference-palm-card.pdf"
+   ]
+  ],
+  "updated": "2026-12-17",
+  "checked": "2026-12-17"
+ },
+ {
   "slug": "valley-cottage-ny",
   "name": "Valley Cottage",
   "county": "rockland",
@@ -10551,6 +11228,96 @@
   ],
   "updated": "2026-11-25",
   "checked": "2026-11-25"
+ },
+ {
+  "slug": "wesley-hills-ny",
+  "name": "Wesley Hills",
+  "county": "rockland",
+  "countyName": "Rockland County",
+  "intro": "Wesley Hills is a village in the Town of Ramapo, with Village Hall at 432 Route 306. The Town of Ramapo drop-in senior center is in Montebello, and the county lists a daily senior program in nearby Monsey.",
+  "seniorCenter": {
+   "name": "Town of Ramapo Senior Citizens Center",
+   "address": "319 Haverstraw Road, Montebello, NY",
+   "phone": "845-369-1802",
+   "url": "https://www.ramapoparks.org/page/senior-citizens-center-143.html",
+   "notes": "A drop-in center run by Ramapo Parks and Recreation for Ramapo senior residents, open Monday to Friday. It is in Montebello, also in the Town of Ramapo. The posted weekly schedule includes pool tables, chair fitness, ceramics, knit and crochet, bridge, pinochle, canasta, mahjongg and poker. Game tables are first come, first served. Chair fitness and ceramics sign-ups open the Friday before, with a limit of two ceramics classes a week per person. Call the center at this number to reserve an activity."
+  },
+  "transport": {
+   "name": "TRIPS Paratransit (Rockland County)",
+   "phone": "845-364-8747",
+   "url": "https://www.rocklandcountyny.gov/departments/public-transportation/trips-paratransit",
+   "notes": "A shared-ride, curb-to-curb bus service from the county Department of Public Transportation for Rockland residents 60 and older, and for people with disabilities, who find the regular buses hard or impossible to use. Regular TRIPS runs 7 am to 7 pm Monday to Friday, with limited Saturday service from 8 am to 5 pm. Riders apply first, using a separate application for seniors. Once approved, a numbered photo ID card costs $2. Ride requests go to 845-364-TRIP (8747). For help with the application, the county lists 845-364-2065."
+  },
+  "more": [
+   {
+    "name": "Village of Wesley Hills, Village Hall",
+    "phone": "845-354-0400",
+    "url": "https://www.rocklandcountyny.gov/home/showpublisheddocument/8858/639186051262000000",
+    "note": "432 Route 306, Wesley Hills. Address and phone are from the county's town and village directory."
+   },
+   {
+    "name": "Town of Ramapo Assessor",
+    "phone": "845-357-5100",
+    "url": "https://www.ramapo.gov/page/senior-citizen-limited-income-94.html",
+    "note": "Town Hall, 237 Route 59, Suffern (ext. 255 for the Assessor). The town offers a partial exemption for senior citizens with limited income. Applications are due on or before March 1 and go to the town Assessor, not the state. New applicants use form RP-467 and renewals use RP-467-Rnw. Forms must be printed and signed by hand. They can't be sent electronically."
+   },
+   {
+    "name": "Community Outreach Center",
+    "phone": "845-356-9600",
+    "url": "https://rocklandcountyny.gov/departments/office-for-the-aging/senior-centers-clubs",
+    "note": "21 Remsen Avenue, Suite 201, Monsey. Listed by the county Office for the Aging as a daily social program with lectures, musical performances, meals and door-to-door rides. Registration is required."
+   },
+   {
+    "name": "Meals on Wheels Programs and Services of Rockland",
+    "phone": "845-624-6325",
+    "url": "https://rocklandcountyny.gov/departments/office-for-the-aging/nutrition",
+    "note": "121 West Nyack Road, Nanuet. The county Office for the Aging lists it for senior lunches and for home-delivered meals to Rockland residents who are shut in by illness, disability or age and can't shop or cook. Contributions are voluntary, and no one is turned away for not giving."
+   }
+  ],
+  "sources": [
+   [
+    "Rockland County: Town and Village Government Offices directory (updated July 2, 2026)",
+    "https://www.rocklandcountyny.gov/home/showpublisheddocument/8858/639186051262000000"
+   ],
+   [
+    "NY.gov: Rockland County municipalities",
+    "https://www.ny.gov/counties/rockland"
+   ],
+   [
+    "Ramapo Parks and Recreation: Senior Citizens Center",
+    "https://www.ramapoparks.org/page/senior-citizens-center-143.html"
+   ],
+   [
+    "Rockland County: TRIPS Paratransit",
+    "https://www.rocklandcountyny.gov/departments/public-transportation/trips-paratransit"
+   ],
+   [
+    "Town of Ramapo: Assessor's Office",
+    "https://www.ramapo.gov/page/assessors-office-21.html"
+   ],
+   [
+    "Town of Ramapo: Senior Citizen Limited Income exemption",
+    "https://www.ramapo.gov/page/senior-citizen-limited-income-94.html"
+   ],
+   [
+    "Rockland County Office for the Aging: Senior Centers/Clubs",
+    "https://rocklandcountyny.gov/departments/office-for-the-aging/senior-centers-clubs"
+   ],
+   [
+    "Rockland County Office for the Aging: Nutrition",
+    "https://rocklandcountyny.gov/departments/office-for-the-aging/nutrition"
+   ],
+   [
+    "Rockland County: Contact Public Transportation",
+    "https://www.rocklandcountyny.gov/departments/public-transportation/contact-public-transportation"
+   ],
+   [
+    "Rockland County: How to apply for Regular TRIPS service",
+    "https://rocklandcountyny.gov/departments/public-transportation/trips-paratransit/how-to-apply-for-regular-trips-service"
+   ]
+  ],
+  "updated": "2026-12-17",
+  "checked": "2026-12-17"
  },
  {
   "slug": "west-brighton-staten-island-ny",

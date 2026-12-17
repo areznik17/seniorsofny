@@ -1,0 +1,66 @@
+[
+ {
+  "slug": "pelham-manor-ny",
+  "name": "Pelham Manor",
+  "county": "westchester",
+  "countyName": "Westchester County",
+  "intro": "Pelham Manor is a village in the Town of Pelham. Town of Pelham senior programs for residents 55 and older meet at the Daronco Town House on Fifth Avenue, and the town runs a medical van for older residents.",
+  "seniorCenter": {
+   "name": "Daronco Town House (Town of Pelham senior programs)",
+   "address": "20 Fifth Avenue, Pelham, NY 10803",
+   "phone": "914-738-5004",
+   "url": "https://townofpelhamny.gov/pelham-recreation/senior-citizens/",
+   "notes": "For Town of Pelham residents 55 and older. The senior club meets Mondays, 1 to 4 pm, with bingo, meetings and special events, and collects minimal monthly dues. Senior exercise runs Tuesday and Thursday, 10 to 11 am, yoga for seniors Friday, 10 to 11 am, and cards (bridge, mahjong and more) Wednesday and Friday, 1 to 4 pm. The phone is the town's senior advocate office."
+  },
+  "transport": {
+   "name": "Town of Pelham medical van",
+   "phone": "914-864-1155",
+   "url": "https://townofpelhamny.gov/pelham-recreation/senior-citizens/",
+   "notes": "Medical trips only (no shopping or personal trips), Monday to Thursday, with the first pickup at 9:15 am and the last at 3 pm. Book 24 hours ahead. Riders sit in the back and must get in and out without help, and anyone with cold or flu symptoms is turned away. The van covers Pelham, New Rochelle, Larchmont, Eastchester, Bronxville, Mount Vernon, the Lord and Taylor area of Scarsdale and the Ridge Hill area of Yonkers. For other trips, Bee-Line ParaTransit (914-995-7272) serves people who cannot ride regular Bee-Line buses, for a $5 fare."
+  },
+  "library": {
+   "name": "Town of Pelham Public Library",
+   "address": "530 Colonial Avenue, Pelham, NY 10803",
+   "phone": "914-738-1234",
+   "url": "https://www.pelhamlibrary.org/",
+   "notes": "Open Monday and Thursday 10 am to 8 pm, Tuesday, Wednesday and Friday 10 am to 5 pm, and Saturday 10 am to 4 pm, closed Sunday. The library does not follow the school district's weather closings, so call or check its site."
+  },
+  "more": [
+   {
+    "name": "Resident Emergency Assistance List (R.E.A.L.)",
+    "phone": "914-738-5004",
+    "url": "https://townofpelhamny.gov/pelham-recreation/senior-citizens/",
+    "note": "Run by the Pelham and Pelham Manor police departments with the town. Older residents and people with special needs in the villages of Pelham and Pelham Manor can join a confidential list used to check on them during storms and power outages. List family, friends or neighbors as contacts."
+   },
+   {
+    "name": "Bee-Line ParaTransit (Westchester County)",
+    "phone": "914-995-7272",
+    "url": "https://transportation.westchestercountyny.gov/bee-line-paratransit",
+    "note": "County shared-ride, curb to curb service for people who cannot use regular Bee-Line buses. It runs within 3/4 mile of a regular Bee-Line bus route, during the hours that route runs. The fare is $5 a trip, exact fare or ticket. Book Monday to Friday, 9 am to 5 pm, up to 7 days ahead; next-day trips must be booked by 5 pm, and cancellations need at least 2 hours' notice. You must be found eligible first (press 3 on the phone line to request an application)."
+   }
+  ],
+  "sources": [
+   [
+    "Town of Pelham: Pelham Recreation, Senior Citizens",
+    "https://townofpelhamny.gov/pelham-recreation/senior-citizens/"
+   ],
+   [
+    "Westchester County DSPS: Senior Clubs and Centers (N-P)",
+    "https://seniorcitizens.westchestercountyny.gov/n-p"
+   ],
+   [
+    "Town of Pelham Public Library: Library Hours",
+    "https://www.pelhamlibrary.org/using-library/library-hours/"
+   ],
+   [
+    "Westchester County DOT: Bee-Line ParaTransit",
+    "https://transportation.westchestercountyny.gov/bee-line-paratransit"
+   ],
+   [
+    "Westchester County DOT: ParaTransit Quick Reference Card",
+    "https://transportation.westchestercountyny.gov/images/stories/pdfs/ParaTransit/paratransit-quick-reference-palm-card.pdf"
+   ]
+  ],
+  "updated": "2026-12-17"
+ }
+]
