@@ -1,0 +1,313 @@
+[
+ {
+  "slug": "eltingville-staten-island-ny",
+  "name": "Eltingville",
+  "county": "staten-island",
+  "countyName": "Staten Island (Richmond County)",
+  "intro": "Eltingville is a Staten Island neighborhood. In the 10312 ZIP code, NYC Aging lists the JCC's Avis/South Shore Older Adult Center on Arthur Kill Road, and the New York Public Library lists the Huguenot Park Library on Huguenot Avenue. Homeowners 65 and older can apply to NYC Finance for the Senior Citizen Homeowners' Exemption by March 15.",
+  "seniorCenter": {
+   "name": "JCC Avis/South Shore Older Adult Center (Jewish Community Center of Staten Island)",
+   "address": "1297 Arthur Kill Road, Staten Island, NY 10312",
+   "phone": "718-475-5283",
+   "url": "https://sijcc.org/older-adult-centers",
+   "notes": "One of three older adult centers the JCC of Staten Island runs in the NYC Aging network. NYC Aging lists it as open Monday to Friday, 9:30 am to 3:30 pm. The JCC lists meal programs and transportation services, and runs transportation between its three centers so members can attend classes and events at any of them. Staff speak English, Russian and Ukrainian at this building. Call before the first visit to ask about lunch and whether the van can pick up your parent."
+  },
+  "transport": {
+   "name": "Access-A-Ride (MTA paratransit)",
+   "phone": "877-337-2017",
+   "url": "https://www.mta.info/accessibility/access-a-ride",
+   "notes": "Shared-ride service for people whose disabilities keep them from using buses or the subway. It runs 24 hours a day, every day, including holidays, in all five boroughs. The fare is the same as the full subway and bus fare, paid in exact change, and an authorized personal care attendant rides free. Press 2 to book a trip one to two days ahead (agents 7 am to 5 pm, every day), or press 4 for eligibility and application questions (9 am to 5 pm, Monday to Friday). Anyone 65 or older can also get the MTA Reduced Fare, $1.50 a ride on the subway, local buses and the Staten Island Railway."
+  },
+  "library": {
+   "name": "Huguenot Park Library",
+   "address": "830 Huguenot Avenue, Staten Island, NY 10312",
+   "phone": "718-984-4636",
+   "url": "https://www.nypl.org/locations/huguenot-park",
+   "notes": "Fully accessible. Open Monday to Thursday 10 am to 6 pm, Friday and Saturday 10 am to 5 pm, closed Sunday. Wi-Fi, computers and classes for all ages, and Shelf Help, where a librarian picks five books for your parent and sends them to the branch. NYPL plans to move this branch to a new site, so check the branch page before you go. The New York Public Library no longer charges late fines."
+  },
+  "more": [
+   {
+    "name": "NY Connects Staten Island (Community Agency for Senior Citizens)",
+    "phone": "718-489-3954",
+    "url": "https://www.nyc.gov/site/dfta/services/ny-connects.page",
+    "note": "Free help finding long-term care and support so your parent can stay at home. Staff check eligibility for benefits, help with applications, refer to home care and connect caregivers to support groups. Open Monday to Friday, 9 am to 5 pm, and until 7 pm on Tuesdays."
+   },
+   {
+    "name": "Aging Connect (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/transportation.page",
+    "note": "NYC Aging's main line. Ask about rides to medical and social service appointments for residents 60 and older who lack transportation or cannot use public transit, and about older adult centers near your parent."
+   },
+   {
+    "name": "Senior Citizen Homeowners' Exemption (NYC Department of Finance)",
+    "phone": "311",
+    "url": "https://www.nyc.gov/site/finance/property/landlords-sche.page",
+    "note": "For homeowners 65 and older with combined owner and spouse or co-owner income of $58,399 or less. It cuts the home's assessed value by 5% to 50%, depending on income. Apply or renew by March 15 for the tax year that starts July 1; online filing is open September 28 to March 15."
+   },
+   {
+    "name": "HIICAP Medicare counseling (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page",
+    "note": "Free, confidential help with Medicare Parts A, B, C and D, Medigap, EPIC, the Medicare Savings Program and Extra Help. Call Aging Connect to reach a counselor in person or by phone."
+   }
+  ],
+  "sources": [
+   [
+    "NYC Aging: Staten Island older adult centers list (PDF)",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/about/Staten-Island-CLEAN-2.pdf"
+   ],
+   [
+    "JCC of Staten Island: Older Adult Services",
+    "https://sijcc.org/older-adult-centers"
+   ],
+   [
+    "JCC of Staten Island: Senior Centers",
+    "https://www.sijcc.org/senior-centers.html"
+   ],
+   [
+    "JCC of Staten Island: Locations and Hours",
+    "https://www.sijcc.org/locationshours.html"
+   ],
+   [
+    "NYPL: Huguenot Park Library",
+    "https://www.nypl.org/locations/huguenot-park"
+   ],
+   [
+    "NYPL: Location Finder",
+    "https://www.nypl.org/locations"
+   ],
+   [
+    "MTA: Access-A-Ride Paratransit Service",
+    "https://www.mta.info/accessibility/access-a-ride"
+   ],
+   [
+    "MTA: Contact the Department of Paratransit",
+    "https://www.mta.info/accessibility/access-a-ride/contact"
+   ],
+   [
+    "MTA: Access-A-Ride fare policy",
+    "https://www.mta.info/accessibility/access-a-ride/policies-and-forms/fare-policy"
+   ],
+   [
+    "MTA: Reduced-Fare program",
+    "https://www.mta.info/fares-tolls/subway-bus/reduced-fare"
+   ],
+   [
+    "NYC Aging: NY Connects",
+    "https://www.nyc.gov/site/dfta/services/ny-connects.page"
+   ],
+   [
+    "NYC Aging: Transportation",
+    "https://www.nyc.gov/site/dfta/services/transportation.page"
+   ],
+   [
+    "NYC Finance: Senior Citizen Homeowners' Exemption (SCHE)",
+    "https://www.nyc.gov/site/finance/property/landlords-sche.page"
+   ],
+   [
+    "NYC Aging: Health Insurance Assistance (HIICAP)",
+    "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page"
+   ]
+  ],
+  "updated": "2026-12-19"
+ },
+ {
+  "slug": "new-springville-staten-island-ny",
+  "name": "New Springville",
+  "county": "staten-island",
+  "countyName": "Staten Island (Richmond County)",
+  "intro": "New Springville is a Staten Island neighborhood. The JCC's Bernikow Older Adult Center on Manor Road is the NYC Aging older adult center listed in the 10314 ZIP code, and the Todt Hill-Westerleigh Library on Victory Boulevard, also in 10314, has free parking and full accessibility. NY Connects Staten Island and Aging Connect can help with home care, rides and benefits.",
+  "seniorCenter": {
+   "name": "JCC Bernikow Older Adult Center (Jewish Community Center of Staten Island)",
+   "address": "1466 Manor Road, Staten Island, NY 10314",
+   "phone": "718-517-7445",
+   "url": "https://sijcc.org/older-adult-centers",
+   "notes": "One of three older adult centers the JCC of Staten Island runs in the NYC Aging network, inside the Joan and Alan Bernikow JCC building. NYC Aging lists the center as open Monday to Friday, 9 am to 4 pm. The JCC lists meal programs and transportation services, and runs transportation between its three centers so members can attend classes and events at any of them. For help signing up, the JCC lists its intake and case assistance line, 718-517-7449. Call before the first visit to ask about lunch and pickup."
+  },
+  "transport": {
+   "name": "Access-A-Ride (MTA paratransit)",
+   "phone": "877-337-2017",
+   "url": "https://www.mta.info/accessibility/access-a-ride",
+   "notes": "Shared-ride service for people whose disabilities keep them from using buses or the subway. It runs 24 hours a day, every day, including holidays, in all five boroughs. The fare is the same as the full subway and bus fare, paid in exact change, and an authorized personal care attendant rides free. Press 2 to book a trip one to two days ahead (agents 7 am to 5 pm, every day), or press 4 for eligibility and application questions (9 am to 5 pm, Monday to Friday). Anyone 65 or older can also get the MTA Reduced Fare, $1.50 a ride on the subway, local buses and the Staten Island Railway."
+  },
+  "library": {
+   "name": "Todt Hill-Westerleigh Library",
+   "address": "2550 Victory Boulevard, Staten Island, NY 10314",
+   "phone": "718-494-1642",
+   "url": "https://www.nypl.org/locations/todt-hill-westerleigh",
+   "notes": "Fully accessible, with free parking, near the College of Staten Island. Open at this site since April 18, 1991. Open Monday to Thursday 10 am to 7 pm, Friday and Saturday 10 am to 5 pm, closed Sunday. Wi-Fi, computers and adult programs. The New York Public Library no longer charges late fines."
+  },
+  "more": [
+   {
+    "name": "NY Connects Staten Island (Community Agency for Senior Citizens)",
+    "phone": "718-489-3954",
+    "url": "https://www.nyc.gov/site/dfta/services/ny-connects.page",
+    "note": "Free help finding long-term care and support so your parent can stay at home. Staff check eligibility for benefits, help with applications, refer to home care and connect caregivers to support groups. Open Monday to Friday, 9 am to 5 pm, and until 7 pm on Tuesdays."
+   },
+   {
+    "name": "Aging Connect (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/transportation.page",
+    "note": "NYC Aging's main line. Ask about rides to medical and social service appointments for residents 60 and older who lack transportation or cannot use public transit, and about older adult centers near your parent. Group trips for shopping and outings need at least five older adults."
+   },
+   {
+    "name": "Senior Citizen Homeowners' Exemption (NYC Department of Finance)",
+    "phone": "311",
+    "url": "https://www.nyc.gov/site/finance/property/landlords-sche.page",
+    "note": "For homeowners 65 and older with combined owner and spouse or co-owner income of $58,399 or less, who have owned the home at least 12 months in a row. It cuts the assessed value by 5% to 50%, depending on income. Apply or renew by March 15 for the tax year that starts July 1."
+   },
+   {
+    "name": "HIICAP Medicare counseling (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page",
+    "note": "Free, confidential help with Medicare Parts A, B, C and D, Medigap, EPIC, the Medicare Savings Program and Extra Help. Call Aging Connect to reach a counselor in person or by phone."
+   }
+  ],
+  "sources": [
+   [
+    "NYC Aging: Staten Island older adult centers list (PDF)",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/about/Staten-Island-CLEAN-2.pdf"
+   ],
+   [
+    "JCC of Staten Island: Older Adult Services",
+    "https://sijcc.org/older-adult-centers"
+   ],
+   [
+    "JCC of Staten Island: Senior Centers",
+    "https://www.sijcc.org/senior-centers.html"
+   ],
+   [
+    "JCC of Staten Island: Locations and Hours",
+    "https://www.sijcc.org/locationshours.html"
+   ],
+   [
+    "NYPL: Todt Hill-Westerleigh Library",
+    "https://www.nypl.org/locations/todt-hill-westerleigh"
+   ],
+   [
+    "NYPL: Location Finder",
+    "https://www.nypl.org/locations"
+   ],
+   [
+    "MTA: Access-A-Ride Paratransit Service",
+    "https://www.mta.info/accessibility/access-a-ride"
+   ],
+   [
+    "MTA: Contact the Department of Paratransit",
+    "https://www.mta.info/accessibility/access-a-ride/contact"
+   ],
+   [
+    "MTA: Access-A-Ride fare policy",
+    "https://www.mta.info/accessibility/access-a-ride/policies-and-forms/fare-policy"
+   ],
+   [
+    "MTA: Reduced-Fare program",
+    "https://www.mta.info/fares-tolls/subway-bus/reduced-fare"
+   ],
+   [
+    "NYC Aging: NY Connects",
+    "https://www.nyc.gov/site/dfta/services/ny-connects.page"
+   ],
+   [
+    "NYC Aging: Transportation",
+    "https://www.nyc.gov/site/dfta/services/transportation.page"
+   ],
+   [
+    "NYC Finance: Senior Citizen Homeowners' Exemption (SCHE)",
+    "https://www.nyc.gov/site/finance/property/landlords-sche.page"
+   ],
+   [
+    "NYC Aging: Health Insurance Assistance (HIICAP)",
+    "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page"
+   ]
+  ],
+  "updated": "2026-12-19"
+ },
+ {
+  "slug": "highland-falls-ny",
+  "name": "Highland Falls",
+  "county": "orange",
+  "countyName": "Orange County",
+  "intro": "Highland Falls is a village in the Town of Highlands, and Town Hall, the library and the town police are all on its Main Street. The town Dial-A-Bus picks up in the village on weekdays at half fare for riders 60 and older. Orange County lists the Highland Falls senior dining site as closed for now, so the county's NY Connects line is the place to call for meals and rides to appointments.",
+  "transport": {
+   "name": "Town of Highlands Dial-A-Bus",
+   "phone": "845-446-7433",
+   "url": "https://highlands-ny.gov/Departments-Officials/Dial-a-Bus",
+   "notes": "Open to all Town of Highlands residents, including the village. Weekday service runs from 8 am, with the last pickup at 3:45 pm, around Highland Falls, Fort Montgomery, Bear Mountain and West Point. On Saturdays the bus goes to the Vails Gate area (ShopRite, Walmart and the Newburgh Mall) if at least five riders sign up; no Sunday service. The fare is $1, and half fare for seniors 60 and older, disabled riders and Medicare card holders. Call 845-446-RIDE at least 24 hours ahead."
+  },
+  "library": {
+   "name": "Highland Falls Library",
+   "address": "298 Main Street, Highland Falls, NY 10928",
+   "phone": "845-446-3113",
+   "url": "https://highlandfallslibrary.org/",
+   "notes": "Open Monday and Wednesday to Friday 10 am to 5 pm, Tuesday 10 am to 7 pm and Saturday 10 am to 2 pm; closed Sunday."
+  },
+  "more": [
+   {
+    "name": "Town of Highlands Town Hall",
+    "phone": "845-446-4280",
+    "url": "https://highlands-ny.gov/Contact/Contact-the-Town",
+    "note": "254 Main Street, Highland Falls. Open Monday to Friday, 8 am to 4:30 pm. The town police are at 37 Main Street (845-446-4010; call 911 in an emergency)."
+   },
+   {
+    "name": "Town of Highlands Assessor (senior exemption and Enhanced STAR)",
+    "phone": "845-446-4280 ext. 315",
+    "url": "https://www.highlands-ny.gov/Departments-Officials/Assessor",
+    "note": "At Town Hall, open Tuesday to Thursday 9:30 am to 4 pm or by appointment. For the senior citizen exemption, the owner must be 65 by December 31 and live in the home, and the assessor's page lists a gross income limit of $37,399. Use form RP-467 to apply (RP-467-Rnw to renew) and RP-425-E with RP-425-IVP for Enhanced STAR. The page lists March 1 as the filing deadline."
+   },
+   {
+    "name": "Orange County NY Connects (Office for the Aging)",
+    "phone": "845-615-3710",
+    "url": "https://www.orangecountyny.gov/Faq.aspx?QID=472",
+    "note": "The county says to call this line if your parent has a doctor's appointment but no ride. NY Connects also answers questions about long-term services and the Home Energy Assistance Program (HEAP)."
+   },
+   {
+    "name": "Orange County Office for the Aging",
+    "phone": "845-615-3700",
+    "url": "https://www.orangecountyny.gov/151/Aging",
+    "note": "40 Matthews Street, Suite 305, Goshen. Open Monday to Friday, 9 am to 5 pm. Home visits can be scheduled for homebound seniors, and bilingual help is available. The county Senior Dining Program lists its Highland Falls site (845-751-0181) as closed for now; the nearest listed open site is in Cornwall, at Munger Cottage on Monday, Thursday and Friday (845-534-4500, reserve 24 hours ahead, $3.50 suggested contribution)."
+   },
+   {
+    "name": "HIICAP Medicare counseling (Orange County)",
+    "phone": "845-862-5315",
+    "url": "https://www.orangecountyny.gov/1424/Health-Ins-Info-Counseling-Assistance-Pr",
+    "note": "Free help in person or by phone with Medicare, Part D drug plans, Medicare Advantage choices, Extra Help, the Medicare Savings Program and appeals."
+   }
+  ],
+  "sources": [
+   [
+    "Town of Highlands: Dial-a-Bus",
+    "https://highlands-ny.gov/Departments-Officials/Dial-a-Bus"
+   ],
+   [
+    "Town of Highlands: Contact the Town",
+    "https://highlands-ny.gov/Contact/Contact-the-Town"
+   ],
+   [
+    "Town of Highlands: Highland Falls Library",
+    "https://highlands-ny.gov/Departments-Officials/Highlands-Falls-Library"
+   ],
+   [
+    "Town of Highlands: Assessor",
+    "https://www.highlands-ny.gov/Departments-Officials/Assessor"
+   ],
+   [
+    "Orange County: Office for the Aging",
+    "https://www.orangecountyny.gov/151/Aging"
+   ],
+   [
+    "Orange County: FAQ, transportation to appointments",
+    "https://www.orangecountyny.gov/Faq.aspx?QID=472"
+   ],
+   [
+    "Orange County Office for the Aging: Senior Dining Program",
+    "https://www.orangecountyny.gov/165/Senior-Dining-Program"
+   ],
+   [
+    "Orange County: HIICAP",
+    "https://www.orangecountyny.gov/1424/Health-Ins-Info-Counseling-Assistance-Pr"
+   ]
+  ],
+  "updated": "2026-12-19"
+ }
+]

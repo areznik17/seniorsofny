@@ -1,0 +1,526 @@
+[
+ {
+  "slug": "city-island-bronx-ny",
+  "name": "City Island",
+  "county": "bronx",
+  "countyName": "The Bronx (Bronx County)",
+  "intro": "City Island sits in Long Island Sound in the northeast Bronx and is part of Bronx Community District 10. PSS runs the City Island Center, an older adult center listed by NYC Aging, on City Island Avenue, with its own van for members. The City Island Library has been on City Island Avenue since 1970 but is temporarily closed.",
+  "seniorCenter": {
+   "name": "PSS City Island Center",
+   "address": "116 City Island Avenue, Bronx, NY 10464",
+   "phone": "718-885-0727",
+   "url": "https://pssusa.org/city-island",
+   "notes": "Run by PSS and listed by NYC Aging as an older adult center for people 60 and older. Open Monday to Friday, 8 am to 3 pm (call or text the number above). Lunch is served at the center or as grab-and-go. Programs include Tai Chi for Arthritis, yoga stretch and cardio classes, an arthritis workshop, acrylic painting, arts and crafts, technology classes, benefits presentations, card and board games, dance parties, shopping trips and outings. A van runs during center hours; call the driver at 347-834-6466. By bus, take the Bx29 to City Island Avenue and Pilot Street, and check that the sign reads City Island, not Co-op City."
+  },
+  "transport": {
+   "name": "Access-A-Ride (MTA paratransit)",
+   "phone": "877-337-2017",
+   "url": "https://www.mta.info/accessibility/access-a-ride/contact",
+   "notes": "Paratransit for people whose disabilities keep them from using buses or the subway. The fare is the same as the full subway and bus fare, paid to the driver in exact change, and a personal care attendant rides free when PCA is marked on the rider's Access-A-Ride ID card. Press 2 to book, change or cancel a trip one to two days ahead (agents 7 am to 5 pm, every day), press 3 for help with a trip today (24 hours), or press 4 for eligibility and applications (9 am to 5 pm, Monday to Friday). Anyone 65 or older can also get the MTA Reduced Fare, $1.50 a ride on the subway and local buses, and can usually get the card the same day at an MTA Customer Service Center with a photo ID."
+  },
+  "library": {
+   "name": "City Island Library",
+   "address": "320 City Island Avenue, Bronx, NY 10464",
+   "phone": "718-885-1703",
+   "url": "https://www.nypl.org/locations/city-island",
+   "notes": "NYPL lists this branch as temporarily closed and links to capital construction work at the location, so check the branch page before you go. It is fully accessible and holds a ship collection of more than 1,000 volumes on boat building, naval history and the sea. The New York Public Library no longer charges late fines."
+  },
+  "more": [
+   {
+    "name": "R.A.I.N. transportation for older adults",
+    "phone": "347-341-7679",
+    "url": "https://www.raininc.org/continuum-of-care/transportation/",
+    "note": "Rides for older adults to medical and other appointments, errands and older adult centers in Bronx Community Districts 9, 10 and 11. Ask for extension 264 or 265."
+   },
+   {
+    "name": "NY Connects Bronx (Neighborhood SHOPP)",
+    "phone": "347-862-5200",
+    "url": "https://www.nyc.gov/site/dfta/services/ny-connects.page",
+    "note": "Free, single point of contact for information on long-term care and the supports that help people stay independent at home. Neighborhood SHOPP runs NY Connects in the Bronx for NYC Aging. Open Monday to Friday, 9 am to 5 pm, and until 7 pm on Wednesdays."
+   },
+   {
+    "name": "Aging Connect (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/transportation.page",
+    "note": "NYC Aging's main line (212-AGING-NYC). Ask about rides to medical and social service appointments for residents 60 and older who lack transportation or cannot use public transit, and about group trips for five or more older adults."
+   },
+   {
+    "name": "HIICAP Medicare counseling (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page",
+    "note": "Free, confidential counseling on Medicare Parts A, B, C and D, Medigap, EPIC, the Medicare Savings Program and Extra Help. Call Aging Connect to reach a counselor."
+   },
+   {
+    "name": "DSS OneNumber (NYC Human Resources Administration)",
+    "phone": "718-557-1399",
+    "url": "https://www.nyc.gov/site/hra/about/contact.page",
+    "note": "One number for HRA programs. Press 2 for SNAP only, press 3 for Medicaid, press 4 for housing or rent help, or press 1 for cash assistance and One Shot Deals."
+   }
+  ],
+  "sources": [
+   [
+    "NYC Aging: Bronx older adult centers list (PDF)",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/about/BRONX-CLEAN-2.pdf"
+   ],
+   [
+    "NYC Council: Department for the Aging Air Conditioner Report, September 2026 (PDF)",
+    "https://council.nyc.gov/budget/wp-content/uploads/sites/54/2026/09/Department-for-the-Aging-Air-Conditioner-Report-1.pdf"
+   ],
+   [
+    "PSS: City Island Center",
+    "https://pssusa.org/city-island"
+   ],
+   [
+    "Bronx Community Board 10: About",
+    "https://www.nyc.gov/site/bronxcb10/about/about-bxcb10.page"
+   ],
+   [
+    "NYPL: City Island Library",
+    "https://www.nypl.org/locations/city-island"
+   ],
+   [
+    "NYPL: About the City Island Library",
+    "https://m.nypl.org/about/locations/city-island"
+   ],
+   [
+    "NYPL: Hours and locations",
+    "https://www.nypl.org/hours/"
+   ],
+   [
+    "R.A.I.N.: Transportation",
+    "https://www.raininc.org/continuum-of-care/transportation/"
+   ],
+   [
+    "MTA: Contact the Department of Paratransit",
+    "https://www.mta.info/accessibility/access-a-ride/contact"
+   ],
+   [
+    "MTA: Access-A-Ride Paratransit Service",
+    "https://www.mta.info/accessibility/access-a-ride/welcome-to-access-a-ride-paratransit-service"
+   ],
+   [
+    "MTA: Access-A-Ride fare policy",
+    "https://www.mta.info/accessibility/access-a-ride/policies-and-forms/fare-policy"
+   ],
+   [
+    "MTA: Reduced-Fare program",
+    "https://www.mta.info/fares-tolls/subway-bus/reduced-fare"
+   ],
+   [
+    "NYC Aging: NY Connects",
+    "https://www.nyc.gov/site/dfta/services/ny-connects.page"
+   ],
+   [
+    "NYC Aging: Transportation",
+    "https://www.nyc.gov/site/dfta/services/transportation.page"
+   ],
+   [
+    "NYC Aging: Health Insurance Assistance (HIICAP)",
+    "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page"
+   ],
+   [
+    "NYC HRA: Contact HRA",
+    "https://www.nyc.gov/site/hra/about/contact.page"
+   ]
+  ],
+  "updated": "2026-12-19"
+ },
+ {
+  "slug": "pelham-parkway-bronx-ny",
+  "name": "Pelham Parkway",
+  "county": "bronx",
+  "countyName": "The Bronx (Bronx County)",
+  "intro": "Pelham Parkway is in the east Bronx and is part of Bronx Community District 11, along with Allerton, Morris Park and Van Nest. PSS runs the Parkside Center on Adee Avenue, and JASA runs the Sue Ginsburg Older Adult Center on Waring Avenue; both are listed by NYC Aging. The Pelham Parkway-Van Nest Library is on Barnes Avenue, around the corner from the Lydig Avenue shops.",
+  "seniorCenter": {
+   "name": "PSS Parkside Center",
+   "address": "644 Adee Avenue, Bronx, NY 10467",
+   "phone": "718-881-7780",
+   "url": "https://pssusa.org/parkside/",
+   "notes": "Run by PSS and listed by NYC Aging as an older adult center for people 60 and older. Open Monday to Friday, 8 am to 4 pm, with lunch served at the center. Programs include dance, the Stay Well exercise program, walking, Zumba, meditation, arts and crafts, a sewing class, computer and social media training, group trips, gardening and help with benefits and entitlements. The building is accessible. The center is between Bronx Park East and White Plains Road; take the 2 train to Allerton Avenue or the Bx39 bus to Adee Avenue."
+  },
+  "transport": {
+   "name": "Access-A-Ride (MTA paratransit)",
+   "phone": "877-337-2017",
+   "url": "https://www.mta.info/accessibility/access-a-ride/contact",
+   "notes": "Paratransit for people whose disabilities keep them from using buses or the subway. The fare is the same as the full subway and bus fare, paid to the driver in exact change, and a personal care attendant rides free when PCA is marked on the rider's Access-A-Ride ID card. Press 2 to book, change or cancel a trip one to two days ahead (agents 7 am to 5 pm, every day), press 3 for help with a trip today (24 hours), or press 4 for eligibility and applications (9 am to 5 pm, Monday to Friday). Anyone 65 or older can also get the MTA Reduced Fare, $1.50 a ride on the subway and local buses, and can usually get the card the same day at an MTA Customer Service Center with a photo ID."
+  },
+  "library": {
+   "name": "Pelham Parkway-Van Nest Library",
+   "address": "2147 Barnes Avenue, Bronx, NY 10462",
+   "phone": "718-829-5864",
+   "url": "https://www.nypl.org/locations/pelham-parkway-van-nest",
+   "notes": "A one-story branch with adult, teen and children's collections, a large world languages collection and programs in its glass-enclosed community room. Check the branch page for this week's hours. The New York Public Library no longer charges late fines."
+  },
+  "more": [
+   {
+    "name": "JASA Sue Ginsburg Older Adult Center",
+    "phone": "718-881-1758",
+    "url": "https://jasa.org/services/older-adult-centers",
+    "note": "975 Waring Avenue, listed by NYC Aging and partly funded by NYC Aging. Its August 2026 calendar shows Monday to Friday, 8:30 am to 4:30 pm, closed on federal and Jewish holidays, with lunch in the dining room from noon to 1 pm and grab-and-go meals on request. Activities include Tai Chi, chair Zumba, cycling, arts and crafts, technology class, karaoke, bingo and blood pressure checks. Spanish is spoken. Open to people 60 and older."
+   },
+   {
+    "name": "PSS Caregiver Hotline",
+    "phone": "866-665-1713",
+    "url": "https://pssusa.org/parkside/",
+    "note": "Toll-free line run by PSS, the nonprofit behind the Parkside Center, for family members caring for an older adult."
+   },
+   {
+    "name": "R.A.I.N. transportation for older adults",
+    "phone": "347-341-7679",
+    "url": "https://www.raininc.org/continuum-of-care/transportation/",
+    "note": "Rides for older adults to medical and other appointments, errands and older adult centers in Bronx Community Districts 9, 10 and 11. Ask for extension 264 or 265."
+   },
+   {
+    "name": "NY Connects Bronx (Neighborhood SHOPP)",
+    "phone": "347-862-5200",
+    "url": "https://www.nyc.gov/site/dfta/services/ny-connects.page",
+    "note": "Free, single point of contact for information on long-term care and the supports that help people stay independent at home. Neighborhood SHOPP runs NY Connects in the Bronx for NYC Aging. Open Monday to Friday, 9 am to 5 pm, and until 7 pm on Wednesdays."
+   },
+   {
+    "name": "Aging Connect (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/transportation.page",
+    "note": "NYC Aging's main line (212-AGING-NYC). Ask about rides to medical and social service appointments for residents 60 and older who lack transportation or cannot use public transit, and about group trips for five or more older adults."
+   },
+   {
+    "name": "HIICAP Medicare counseling (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page",
+    "note": "Free, confidential counseling on Medicare Parts A, B, C and D, Medigap, EPIC, the Medicare Savings Program and Extra Help. Call Aging Connect to reach a counselor."
+   },
+   {
+    "name": "DSS OneNumber (NYC Human Resources Administration)",
+    "phone": "718-557-1399",
+    "url": "https://www.nyc.gov/site/hra/about/contact.page",
+    "note": "One number for HRA programs. Press 2 for SNAP only, press 3 for Medicaid, press 4 for housing or rent help, or press 1 for cash assistance and One Shot Deals."
+   }
+  ],
+  "sources": [
+   [
+    "NYC Aging: Bronx older adult centers list (PDF)",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/about/BRONX-CLEAN-2.pdf"
+   ],
+   [
+    "NYC Council: Department for the Aging Air Conditioner Report, September 2026 (PDF)",
+    "https://council.nyc.gov/budget/wp-content/uploads/sites/54/2026/09/Department-for-the-Aging-Air-Conditioner-Report-1.pdf"
+   ],
+   [
+    "PSS: Parkside Center",
+    "https://pssusa.org/parkside/"
+   ],
+   [
+    "JASA: Older Adult Centers",
+    "https://jasa.org/services/older-adult-centers"
+   ],
+   [
+    "JASA: Sue Ginsburg Older Adult Center, August 2026 calendar (PDF)",
+    "https://www.jasa.org/sites/default/files/inline-files/August%202026%20Sue%20Ginsburg%20OAC%20Calendar%20%281%29_0.pdf"
+   ],
+   [
+    "Bronx Community Board 11: About",
+    "https://www.nyc.gov/site/bronxcb11/about/about.page"
+   ],
+   [
+    "NYPL: Pelham Parkway-Van Nest Library",
+    "https://m.nypl.org/locations/pelham-parkway-van-nest"
+   ],
+   [
+    "NYPL: Hours and locations",
+    "https://www.nypl.org/hours/"
+   ],
+   [
+    "R.A.I.N.: Transportation",
+    "https://www.raininc.org/continuum-of-care/transportation/"
+   ],
+   [
+    "MTA: Contact the Department of Paratransit",
+    "https://www.mta.info/accessibility/access-a-ride/contact"
+   ],
+   [
+    "MTA: Access-A-Ride Paratransit Service",
+    "https://www.mta.info/accessibility/access-a-ride/welcome-to-access-a-ride-paratransit-service"
+   ],
+   [
+    "MTA: Access-A-Ride fare policy",
+    "https://www.mta.info/accessibility/access-a-ride/policies-and-forms/fare-policy"
+   ],
+   [
+    "MTA: Reduced-Fare program",
+    "https://www.mta.info/fares-tolls/subway-bus/reduced-fare"
+   ],
+   [
+    "NYC Aging: NY Connects",
+    "https://www.nyc.gov/site/dfta/services/ny-connects.page"
+   ],
+   [
+    "NYC Aging: Transportation",
+    "https://www.nyc.gov/site/dfta/services/transportation.page"
+   ],
+   [
+    "NYC Aging: Health Insurance Assistance (HIICAP)",
+    "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page"
+   ],
+   [
+    "NYC HRA: Contact HRA",
+    "https://www.nyc.gov/site/hra/about/contact.page"
+   ]
+  ],
+  "updated": "2026-12-19"
+ },
+ {
+  "slug": "bedford-park-bronx-ny",
+  "name": "Bedford Park",
+  "county": "bronx",
+  "countyName": "The Bronx (Bronx County)",
+  "intro": "Bedford Park is in the north Bronx and is part of Bronx Community District 7, with Norwood, Fordham, Kingsbridge Heights and University Heights. NYC Aging funds the Sister Annunciata Bethell Older Adult Center on East 204th Street, run by the Bedford Park Multi-Service Center for Senior Citizens. The Mosholu Library is close by on East 205th Street.",
+  "seniorCenter": {
+   "name": "Sister Annunciata Bethell Older Adult Center",
+   "address": "243 East 204th Street, Bronx, NY 10458",
+   "phone": "718-365-3725",
+   "url": "https://www.nyc.gov/assets/dfta/downloads/pdf/about/BRONX-CLEAN-2.pdf",
+   "notes": "Listed in NYC Aging's Bronx older adult center directory and on NYC Aging's September 2026 list of sites. The City Record shows NYC Aging renewed its older adult center contract, under the Bedford Park Multi-Service Center for Senior Citizens, in December 2024. We could not find a website for the center, so call before you go to ask about hours, meals, activities and how to join."
+  },
+  "transport": {
+   "name": "Access-A-Ride (MTA paratransit)",
+   "phone": "877-337-2017",
+   "url": "https://www.mta.info/accessibility/access-a-ride/contact",
+   "notes": "Paratransit for people whose disabilities keep them from using buses or the subway. The fare is the same as the full subway and bus fare, paid to the driver in exact change, and a personal care attendant rides free when PCA is marked on the rider's Access-A-Ride ID card. Press 2 to book, change or cancel a trip one to two days ahead (agents 7 am to 5 pm, every day), press 3 for help with a trip today (24 hours), or press 4 for eligibility and applications (9 am to 5 pm, Monday to Friday). Anyone 65 or older can also get the MTA Reduced Fare, $1.50 a ride on the subway and local buses, and can usually get the card the same day at an MTA Customer Service Center with a photo ID."
+  },
+  "library": {
+   "name": "Mosholu Library",
+   "address": "285 East 205th Street, Bronx, NY 10467",
+   "phone": "718-882-8239",
+   "url": "https://www.nypl.org/locations/mosholu",
+   "notes": "A one-story modernist building that opened in 1955, next to Whalen Park and the Perry Avenue exit of the D train. Check the branch page for this week's hours. The New York Public Library no longer charges late fines."
+  },
+  "more": [
+   {
+    "name": "NY Connects Bronx (Neighborhood SHOPP)",
+    "phone": "347-862-5200",
+    "url": "https://www.nyc.gov/site/dfta/services/ny-connects.page",
+    "note": "Free, single point of contact for information on long-term care and the supports that help people stay independent at home. Neighborhood SHOPP runs NY Connects in the Bronx for NYC Aging. Open Monday to Friday, 9 am to 5 pm, and until 7 pm on Wednesdays."
+   },
+   {
+    "name": "Aging Connect (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/transportation.page",
+    "note": "NYC Aging's main line (212-AGING-NYC). Ask about rides to medical and social service appointments for residents 60 and older who lack transportation or cannot use public transit, and about group trips for five or more older adults."
+   },
+   {
+    "name": "HIICAP Medicare counseling (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page",
+    "note": "Free, confidential counseling on Medicare Parts A, B, C and D, Medigap, EPIC, the Medicare Savings Program and Extra Help. Call Aging Connect to reach a counselor."
+   },
+   {
+    "name": "DSS OneNumber (NYC Human Resources Administration)",
+    "phone": "718-557-1399",
+    "url": "https://www.nyc.gov/site/hra/about/contact.page",
+    "note": "One number for HRA programs. Press 2 for SNAP only, press 3 for Medicaid, press 4 for housing or rent help, or press 1 for cash assistance and One Shot Deals."
+   },
+   {
+    "name": "Rent Freeze Program (SCRIE)",
+    "phone": "311",
+    "url": "https://access.nyc.gov/programs/senior-citizens-rent-increase-exemption",
+    "note": "For renters 62 and older in a rent-controlled, rent-stabilized or other rent-regulated apartment, with household income of $75,000 or less, who spend more than one-third of monthly income on rent. SCRIE freezes the rent at the current amount and the landlord gets a property tax credit. Apply online through the Department of Finance (faster), by mail or at a Finance assistance center. Call 311 and ask about SCRIE."
+   }
+  ],
+  "sources": [
+   [
+    "NYC Aging: Bronx older adult centers list (PDF)",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/about/BRONX-CLEAN-2.pdf"
+   ],
+   [
+    "NYC Council: Department for the Aging Air Conditioner Report, September 2026 (PDF)",
+    "https://council.nyc.gov/budget/wp-content/uploads/sites/54/2026/09/Department-for-the-Aging-Air-Conditioner-Report-1.pdf"
+   ],
+   [
+    "NYC City Record: NYC Aging award notice, Sister Annunciata Bethell OAC",
+    "https://a856-cityrecord.nyc.gov/RequestDetail/20241206011"
+   ],
+   [
+    "Bronx Community Board 7: Purpose",
+    "https://www.nyc.gov/site/bronxcb7/about/purpose.page"
+   ],
+   [
+    "NYPL: Mosholu Library",
+    "https://www.nypl.org/locations/mosholu"
+   ],
+   [
+    "NYPL: Hours and locations",
+    "https://www.nypl.org/hours/"
+   ],
+   [
+    "MTA: Contact the Department of Paratransit",
+    "https://www.mta.info/accessibility/access-a-ride/contact"
+   ],
+   [
+    "MTA: Access-A-Ride Paratransit Service",
+    "https://www.mta.info/accessibility/access-a-ride/welcome-to-access-a-ride-paratransit-service"
+   ],
+   [
+    "MTA: Access-A-Ride fare policy",
+    "https://www.mta.info/accessibility/access-a-ride/policies-and-forms/fare-policy"
+   ],
+   [
+    "MTA: Reduced-Fare program",
+    "https://www.mta.info/fares-tolls/subway-bus/reduced-fare"
+   ],
+   [
+    "NYC Aging: NY Connects",
+    "https://www.nyc.gov/site/dfta/services/ny-connects.page"
+   ],
+   [
+    "NYC Aging: Transportation",
+    "https://www.nyc.gov/site/dfta/services/transportation.page"
+   ],
+   [
+    "NYC Aging: Health Insurance Assistance (HIICAP)",
+    "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page"
+   ],
+   [
+    "NYC HRA: Contact HRA",
+    "https://www.nyc.gov/site/hra/about/contact.page"
+   ],
+   [
+    "ACCESS NYC: Senior Citizen Rent Increase Exemption (SCRIE)",
+    "https://access.nyc.gov/programs/senior-citizens-rent-increase-exemption"
+   ],
+   [
+    "NYC Rent Freeze Program: Am I eligible?",
+    "https://www.nyc.gov/site/rentfreeze/qualifications/qualifications.page"
+   ]
+  ],
+  "updated": "2026-12-19"
+ },
+ {
+  "slug": "stuyvesant-town-manhattan-ny",
+  "name": "Stuyvesant Town and Peter Cooper Village",
+  "county": "manhattan",
+  "countyName": "Manhattan (New York County)",
+  "intro": "Stuyvesant Town and Peter Cooper Village are on Manhattan's east side and are part of Manhattan Community District 6. NYC Aging's Manhattan list of older adult centers and NORC programs does not include one inside the complex, so the nearby option is Stein Senior Center on East 23rd Street. The Epiphany Library is on the same street.",
+  "seniorCenter": {
+   "name": "Stein Senior Center",
+   "address": "204 East 23rd Street, 2nd Floor, New York, NY 10010",
+   "phone": "646-395-8083",
+   "url": "https://steinseniorcenter.org",
+   "notes": "Funded in part by NYC Aging. Open Monday to Friday, 8 am to 4 pm, with a congregate lunch. Programs include classes and special events, social, educational and cultural activities, help with government benefits, caregiver support and a program for older adults with early-stage dementia. Membership is free and open to anyone 60 or older."
+  },
+  "transport": {
+   "name": "Access-A-Ride (MTA paratransit)",
+   "phone": "877-337-2017",
+   "url": "https://www.mta.info/accessibility/access-a-ride/contact",
+   "notes": "Paratransit for people whose disabilities keep them from using buses or the subway. The fare is the same as the full subway and bus fare, paid to the driver in exact change, and a personal care attendant rides free when PCA is marked on the rider's Access-A-Ride ID card. Press 2 to book, change or cancel a trip one to two days ahead (agents 7 am to 5 pm, every day), press 3 for help with a trip today (24 hours), or press 4 for eligibility and applications (9 am to 5 pm, Monday to Friday). Anyone 65 or older can also get the MTA Reduced Fare, $1.50 a ride on the subway and local buses, and can usually get the card the same day at an MTA Customer Service Center with a photo ID."
+  },
+  "library": {
+   "name": "Epiphany Library",
+   "address": "228 East 23rd Street, New York, NY 10010",
+   "phone": "212-679-2645",
+   "url": "https://www.nypl.org/locations/epiphany",
+   "notes": "Check the branch page for this week's hours. The New York Public Library no longer charges late fines."
+  },
+  "more": [
+   {
+    "name": "Rent Freeze Program (SCRIE)",
+    "phone": "311",
+    "url": "https://access.nyc.gov/programs/senior-citizens-rent-increase-exemption",
+    "note": "For renters 62 and older in a rent-controlled, rent-stabilized or other rent-regulated apartment, with household income of $75,000 or less, who spend more than one-third of monthly income on rent. SCRIE freezes the rent at the current amount and the landlord gets a property tax credit. Apply online through the Department of Finance (faster), by mail or at a Finance assistance center. Call 311 and ask about SCRIE."
+   },
+   {
+    "name": "NY Connects Manhattan (Hudson Guild)",
+    "phone": "212-966-9852",
+    "url": "https://www.nyc.gov/site/dfta/services/ny-connects.page",
+    "note": "Free, single point of contact for information on long-term care and the supports that help people stay independent at home. Hudson Guild runs NY Connects in Manhattan for NYC Aging. Open 9 am to 5 pm on Monday, Tuesday, Thursday and Friday, and 9 am to 7 pm on Wednesday."
+   },
+   {
+    "name": "Aging Connect (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/transportation.page",
+    "note": "NYC Aging's main line (212-AGING-NYC). Ask about rides to medical and social service appointments for residents 60 and older who lack transportation or cannot use public transit, and about group trips for five or more older adults."
+   },
+   {
+    "name": "HIICAP Medicare counseling (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page",
+    "note": "Free, confidential counseling on Medicare Parts A, B, C and D, Medigap, EPIC, the Medicare Savings Program and Extra Help. Call Aging Connect to reach a counselor."
+   },
+   {
+    "name": "DSS OneNumber (NYC Human Resources Administration)",
+    "phone": "718-557-1399",
+    "url": "https://www.nyc.gov/site/hra/about/contact.page",
+    "note": "One number for HRA programs. Press 2 for SNAP only, press 3 for Medicaid, press 4 for housing or rent help, or press 1 for cash assistance and One Shot Deals."
+   }
+  ],
+  "sources": [
+   [
+    "NYC Aging: Manhattan older adult centers list (PDF)",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/about/Manhattan-CLEAN-2-v2.pdf"
+   ],
+   [
+    "NYC Aging: Naturally Occurring Retirement Communities",
+    "https://www.nyc.gov/site/dfta/services/naturally-occurring-retirement-communities.page"
+   ],
+   [
+    "NYSOFA: Classic NORC program contact list, April 2026 (PDF)",
+    "https://aging.ny.gov/system/files/documents/2026/04/classic-norc-program-contact-information-distribution-list-041726.pdf"
+   ],
+   [
+    "NYC Council: Department for the Aging Air Conditioner Report, September 2026 (PDF)",
+    "https://council.nyc.gov/budget/wp-content/uploads/sites/54/2026/09/Department-for-the-Aging-Air-Conditioner-Report-1.pdf"
+   ],
+   [
+    "NYC Community Boards: Manhattan boards",
+    "https://www.nyc.gov/site/communityboards/about/manhattan-boards.page"
+   ],
+   [
+    "Stein Senior Center",
+    "https://steinseniorcenter.org"
+   ],
+   [
+    "NYPL: Hours and locations",
+    "https://www.nypl.org/hours/"
+   ],
+   [
+    "MTA: Contact the Department of Paratransit",
+    "https://www.mta.info/accessibility/access-a-ride/contact"
+   ],
+   [
+    "MTA: Access-A-Ride Paratransit Service",
+    "https://www.mta.info/accessibility/access-a-ride/welcome-to-access-a-ride-paratransit-service"
+   ],
+   [
+    "MTA: Access-A-Ride fare policy",
+    "https://www.mta.info/accessibility/access-a-ride/policies-and-forms/fare-policy"
+   ],
+   [
+    "MTA: Reduced-Fare program",
+    "https://www.mta.info/fares-tolls/subway-bus/reduced-fare"
+   ],
+   [
+    "NYC Aging: NY Connects",
+    "https://www.nyc.gov/site/dfta/services/ny-connects.page"
+   ],
+   [
+    "NYC Aging: Transportation",
+    "https://www.nyc.gov/site/dfta/services/transportation.page"
+   ],
+   [
+    "NYC Aging: Health Insurance Assistance (HIICAP)",
+    "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page"
+   ],
+   [
+    "NYC HRA: Contact HRA",
+    "https://www.nyc.gov/site/hra/about/contact.page"
+   ],
+   [
+    "ACCESS NYC: Senior Citizen Rent Increase Exemption (SCRIE)",
+    "https://access.nyc.gov/programs/senior-citizens-rent-increase-exemption"
+   ],
+   [
+    "NYC Rent Freeze Program: Am I eligible?",
+    "https://www.nyc.gov/site/rentfreeze/qualifications/qualifications.page"
+   ]
+  ],
+  "updated": "2026-12-19"
+ }
+]

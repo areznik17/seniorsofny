@@ -1,0 +1,89 @@
+[
+ {
+  "slug": "highland-falls-ny",
+  "name": "Highland Falls",
+  "county": "orange",
+  "countyName": "Orange County",
+  "intro": "Highland Falls is a village in the Town of Highlands, and Town Hall, the library and the town police are all on its Main Street. The town Dial-A-Bus picks up in the village on weekdays at half fare for riders 60 and older. Orange County lists the Highland Falls senior dining site as closed for now, so the county's NY Connects line is the place to call for meals and rides to appointments.",
+  "transport": {
+   "name": "Town of Highlands Dial-A-Bus",
+   "phone": "845-446-7433",
+   "url": "https://highlands-ny.gov/Departments-Officials/Dial-a-Bus",
+   "notes": "Open to all Town of Highlands residents, including the village. Weekday service runs from 8 am, with the last pickup at 3:45 pm, around Highland Falls, Fort Montgomery, Bear Mountain and West Point. On Saturdays the bus goes to the Vails Gate area (ShopRite, Walmart and the Newburgh Mall) if at least five riders sign up; no Sunday service. The fare is $1, and half fare for seniors 60 and older, disabled riders and Medicare card holders. Call 845-446-RIDE at least 24 hours ahead."
+  },
+  "library": {
+   "name": "Highland Falls Library",
+   "address": "298 Main Street, Highland Falls, NY 10928",
+   "phone": "845-446-3113",
+   "url": "https://highlands-ny.gov/Departments-Officials/Highlands-Falls-Library",
+   "notes": "Open Monday and Wednesday to Friday 10 am to 5 pm, Tuesday 10 am to 7 pm and Saturday 10 am to 2 pm; closed Sunday."
+  },
+  "more": [
+   {
+    "name": "Town of Highlands Town Hall",
+    "phone": "845-446-4280",
+    "url": "https://highlands-ny.gov/Contact/Contact-the-Town",
+    "note": "254 Main Street, Highland Falls. Open Monday to Friday, 8 am to 4:30 pm. The town police are at 37 Main Street (845-446-4010; call 911 in an emergency)."
+   },
+   {
+    "name": "Town of Highlands Assessor (senior exemption)",
+    "phone": "845-446-4280 ext. 315",
+    "url": "https://www.highlands-ny.gov/Departments-Officials/Assessor",
+    "note": "Open Tuesday to Thursday, 9:30 am to 4 pm, or call for an appointment. For the senior citizen exemption, the owner must be 65 by December 31 and the home must be the owner's primary residence. Apply on form RP-467 (RP-467-Rnw to renew). The assessor's page lists March 1 as the filing deadline. Income limits change, so call to confirm the current limit before your parent files."
+   },
+   {
+    "name": "Orange County NY Connects (Office for the Aging)",
+    "phone": "845-615-3710",
+    "url": "https://www.orangecountyny.gov/Faq.aspx?QID=472",
+    "note": "The county says to call this line if your parent has a doctor's appointment but no ride. The same line helps with meals, health insurance questions, grocery shopping and prescription pickup, and the Home Energy Assistance Program (HEAP)."
+   },
+   {
+    "name": "Orange County Office for the Aging",
+    "phone": "845-615-3700",
+    "url": "https://www.orangecountyny.gov/151/Aging",
+    "note": "40 Matthews Street, Suite 305, Goshen. Open Monday to Friday, 9 am to 5 pm. Home visits can be scheduled for homebound seniors, and bilingual help is available. The county Senior Dining Program lists its Highland Falls site (845-751-0181) as closed for now. The program also lists a site in Cornwall, at Munger Cottage on Monday, Thursday and Friday (845-534-4500, reserve 24 hours ahead, $3.50 suggested contribution)."
+   },
+   {
+    "name": "HIICAP Medicare counseling (Orange County)",
+    "phone": "845-862-5315",
+    "url": "https://www.orangecountyny.gov/1424/Health-Ins-Info-Counseling-Assistance-Pr",
+    "note": "Free help in person or by phone with Medicare, Part D drug plans, Medicare Advantage choices, Medigap, EPIC, Extra Help, the Medicare Savings Program and appeals."
+   }
+  ],
+  "sources": [
+   [
+    "Town of Highlands: Dial-a-Bus",
+    "https://highlands-ny.gov/Departments-Officials/Dial-a-Bus"
+   ],
+   [
+    "Town of Highlands: Contact the Town",
+    "https://highlands-ny.gov/Contact/Contact-the-Town"
+   ],
+   [
+    "Town of Highlands: Highland Falls Library",
+    "https://highlands-ny.gov/Departments-Officials/Highlands-Falls-Library"
+   ],
+   [
+    "Town of Highlands: Assessor",
+    "https://www.highlands-ny.gov/Departments-Officials/Assessor"
+   ],
+   [
+    "Orange County: Office for the Aging",
+    "https://www.orangecountyny.gov/151/Aging"
+   ],
+   [
+    "Orange County: FAQ, transportation to appointments",
+    "https://www.orangecountyny.gov/Faq.aspx?QID=472"
+   ],
+   [
+    "Orange County Office for the Aging: Senior Dining Program",
+    "https://www.orangecountyny.gov/165/Senior-Dining-Program"
+   ],
+   [
+    "Orange County: HIICAP",
+    "https://www.orangecountyny.gov/1424/Health-Ins-Info-Counseling-Assistance-Pr"
+   ]
+  ],
+  "updated": "2026-12-19"
+ }
+]
