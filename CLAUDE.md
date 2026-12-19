@@ -18,7 +18,7 @@ Live site is published by Netlify from the `site/` folder on every push to `main
 - Listings (nursing homes, hospice, home care, adult day, senior centers, funeral homes): every place confirmed on an official source (CMS Care Compare, NY DOH, NYSOFA, county or NYC sites) AND on its own website, with the phone from its own site. No rankings, no "best". Say it is not an endorsement. Never name private individuals.
 - Mobile: nothing may ever scroll sideways. Tables stack into cards on phones, filter buttons wrap.
 - SEO: every page has its own share card, a title under 65 characters, a description of 130 to 160 characters, a canonical tag, and is in the sitemap and llms.txt. No broken internal links.
-- No email signup, no contact form, never ask readers for corrections.
+- Email signup (owner, Dec 19 2026): one small signup in the footer of every page ("Get updates" button, "No spam. Unsubscribe anytime."; never "join" or "weekly"). Posts to Netlify Forms (form "newsletter") and netlify/functions/subscribe.mjs, which adds the reader to the shared Resend account with source_site="Seniors of NY". Needs RESEND_API_KEY in Netlify env. No welcome email until seniorsofny.com is verified in Resend. No contact form, never ask readers for corrections.
 - AI search: robots.txt explicitly allows every AI crawler (GPTBot, ClaudeBot, PerplexityBot, Google-Extended and others). Owner allows this on all his sites. Keep llms.txt and llms-full.txt current.
 - Images: square or horizontal crops only, real photos.
 
