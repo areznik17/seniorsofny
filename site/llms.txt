@@ -237,6 +237,7 @@
 - [Seniors in Cortlandt, NY](https://seniorsofny.com/town/cortlandt-ny/): senior center, rides, library and outings in Westchester County
 - [Seniors in Crawford (Pine Bush), NY](https://seniorsofny.com/town/crawford-ny/): senior center, rides, library and outings in Orange County
 - [Seniors in Croton-on-Hudson, NY](https://seniorsofny.com/town/croton-on-hudson-ny/): senior center, rides, library and outings in Westchester County
+- [Seniors in Deerpark, NY](https://seniorsofny.com/town/deerpark-ny/): senior center, rides, library and outings in Orange County
 - [Seniors in Dobbs Ferry, NY](https://seniorsofny.com/town/dobbs-ferry-ny/): senior center, rides, library and outings in Westchester County
 - [Seniors in Dongan Hills, NY](https://seniorsofny.com/town/dongan-hills-staten-island-ny/): senior center, rides, library and outings in Staten Island (Richmond County)
 - [Seniors in East Harlem, NY](https://seniorsofny.com/town/east-harlem-manhattan-ny/): senior center, rides, library and outings in Manhattan (New York County)
@@ -244,6 +245,7 @@
 - [Seniors in Eastchester, NY](https://seniorsofny.com/town/eastchester-ny/): senior center, rides, library and outings in Westchester County
 - [Seniors in Elmsford, NY](https://seniorsofny.com/town/elmsford-ny/): senior center, rides, library and outings in Westchester County
 - [Seniors in Eltingville, NY](https://seniorsofny.com/town/eltingville-staten-island-ny/): senior center, rides, library and outings in Staten Island (Richmond County)
+- [Seniors in Financial District and Battery Park City, NY](https://seniorsofny.com/town/financial-district-manhattan-ny/): senior center, rides, library and outings in Manhattan (New York County)
 - [Seniors in Florida, NY](https://seniorsofny.com/town/florida-ny/): senior center, rides, library and outings in Orange County
 - [Seniors in Fordham, NY](https://seniorsofny.com/town/fordham-bronx-ny/): senior center, rides, library and outings in The Bronx (Bronx County)
 - [Seniors in Garrison, NY](https://seniorsofny.com/town/garrison-ny/): senior center, rides, library and outings in Putnam County
@@ -263,6 +265,7 @@
 - [Seniors in Highlands (Highland Falls and West Point area), NY](https://seniorsofny.com/town/highlands-ny/): senior center, rides, library and outings in Orange County
 - [Seniors in Hillburn, NY](https://seniorsofny.com/town/hillburn-ny/): senior center, rides, library and outings in Rockland County
 - [Seniors in Huguenot, NY](https://seniorsofny.com/town/huguenot-staten-island-ny/): senior center, rides, library and outings in Staten Island (Richmond County)
+- [Seniors in Hunts Point, NY](https://seniorsofny.com/town/hunts-point-bronx-ny/): senior center, rides, library and outings in The Bronx (Bronx County)
 - [Seniors in Inwood, NY](https://seniorsofny.com/town/inwood-manhattan-ny/): senior center, rides, library and outings in Manhattan (New York County)
 - [Seniors in Irvington, NY](https://seniorsofny.com/town/irvington-ny/): senior center, rides, library and outings in Westchester County
 - [Seniors in Kent, NY](https://seniorsofny.com/town/kent-ny/): senior center, rides, library and outings in Putnam County
@@ -276,6 +279,7 @@
 - [Seniors in Mamaroneck (Village), NY](https://seniorsofny.com/town/mamaroneck-village-ny/): senior center, rides, library and outings in Westchester County
 - [Seniors in Mariners Harbor, NY](https://seniorsofny.com/town/mariners-harbor-staten-island-ny/): senior center, rides, library and outings in Staten Island (Richmond County)
 - [Seniors in Middletown, NY](https://seniorsofny.com/town/middletown-ny/): senior center, rides, library and outings in Orange County
+- [Seniors in Midland Beach, NY](https://seniorsofny.com/town/midland-beach-staten-island-ny/): senior center, rides, library and outings in Staten Island (Richmond County)
 - [Seniors in Midtown and Hell's Kitchen, NY](https://seniorsofny.com/town/midtown-hells-kitchen-manhattan-ny/): senior center, rides, library and outings in Manhattan (New York County)
 - [Seniors in Monroe, NY](https://seniorsofny.com/town/monroe-ny/): senior center, rides, library and outings in Orange County
 - [Seniors in Montebello, NY](https://seniorsofny.com/town/montebello-ny/): senior center, rides, library and outings in Rockland County
@@ -292,6 +296,7 @@
 - [Seniors in New City, NY](https://seniorsofny.com/town/new-city-ny/): senior center, rides, library and outings in Rockland County
 - [Seniors in New Dorp, NY](https://seniorsofny.com/town/new-dorp-staten-island-ny/): senior center, rides, library and outings in Staten Island (Richmond County)
 - [Seniors in New Dorp Beach, NY](https://seniorsofny.com/town/new-dorp-beach-staten-island-ny/): senior center, rides, library and outings in Staten Island (Richmond County)
+- [Seniors in New Hempstead, NY](https://seniorsofny.com/town/new-hempstead-ny/): senior center, rides, library and outings in Rockland County
 - [Seniors in New Rochelle, NY](https://seniorsofny.com/town/new-rochelle-ny/): senior center, rides, library and outings in Westchester County
 - [Seniors in New Springville, NY](https://seniorsofny.com/town/new-springville-staten-island-ny/): senior center, rides, library and outings in Staten Island (Richmond County)
 - [Seniors in New Windsor, NY](https://seniorsofny.com/town/new-windsor-ny/): senior center, rides, library and outings in Orange County
@@ -323,6 +328,7 @@
 - [Seniors in Richmondtown, NY](https://seniorsofny.com/town/richmondtown-staten-island-ny/): senior center, rides, library and outings in Staten Island (Richmond County)
 - [Seniors in Riverdale, NY](https://seniorsofny.com/town/riverdale-bronx-ny/): senior center, rides, library and outings in The Bronx (Bronx County)
 - [Seniors in Roosevelt Island, NY](https://seniorsofny.com/town/roosevelt-island-manhattan-ny/): senior center, rides, library and outings in Manhattan (New York County)
+- [Seniors in Rosebank, NY](https://seniorsofny.com/town/rosebank-staten-island-ny/): senior center, rides, library and outings in Staten Island (Richmond County)
 - [Seniors in Rye, NY](https://seniorsofny.com/town/rye-ny/): senior center, rides, library and outings in Westchester County
 - [Seniors in Rye Brook, NY](https://seniorsofny.com/town/rye-brook-ny/): senior center, rides, library and outings in Westchester County
 - [Seniors in Scarsdale, NY](https://seniorsofny.com/town/scarsdale-ny/): senior center, rides, library and outings in Westchester County
@@ -346,9 +352,11 @@
 - [Seniors in Todt Hill, NY](https://seniorsofny.com/town/todt-hill-staten-island-ny/): senior center, rides, library and outings in Staten Island (Richmond County)
 - [Seniors in Tottenville, NY](https://seniorsofny.com/town/tottenville-staten-island-ny/): senior center, rides, library and outings in Staten Island (Richmond County)
 - [Seniors in Town of Newburgh, NY](https://seniorsofny.com/town/newburgh-town-ny/): senior center, rides, library and outings in Orange County
+- [Seniors in Tremont, NY](https://seniorsofny.com/town/tremont-bronx-ny/): senior center, rides, library and outings in The Bronx (Bronx County)
 - [Seniors in Tuckahoe, NY](https://seniorsofny.com/town/tuckahoe-ny/): senior center, rides, library and outings in Westchester County
 - [Seniors in Tuxedo, NY](https://seniorsofny.com/town/tuxedo-ny/): senior center, rides, library and outings in Orange County
 - [Seniors in Upper East Side, NY](https://seniorsofny.com/town/upper-east-side-manhattan-ny/): senior center, rides, library and outings in Manhattan (New York County)
+- [Seniors in Upper Nyack, NY](https://seniorsofny.com/town/upper-nyack-ny/): senior center, rides, library and outings in Rockland County
 - [Seniors in Upper West Side, NY](https://seniorsofny.com/town/upper-west-side-manhattan-ny/): senior center, rides, library and outings in Manhattan (New York County)
 - [Seniors in Valhalla, NY](https://seniorsofny.com/town/valhalla-ny/): senior center, rides, library and outings in Westchester County
 - [Seniors in Valley Cottage, NY](https://seniorsofny.com/town/valley-cottage-ny/): senior center, rides, library and outings in Rockland County

@@ -449,7 +449,7 @@
    "address": "Tappan Reformed Church, 35 Kings Highway, Tappan, NY 10983",
    "phone": "845-580-2292",
    "url": "https://mowrockland.org/services/senior-activity-centers/orangetown-senior-activity-center/",
-   "notes": "Open Monday to Friday, 10 am to 2 pm. Free to join for any Rockland resident 60 and older who is able to take part. Lunch is made daily, with kosher, therapeutic and mechanically altered choices. The suggested donation is $4 a day for lunch and $2 a day for a ride, and no one is turned away for not giving. Centers close on holidays and bad weather days. To join, call the center to set up a visit, then fill out a registration packet."
+   "notes": "Open Monday to Friday, 10 am to 2 pm. Free to join for any Rockland resident 60 and older who is able to take part. Lunch is made daily, with kosher, therapeutic and mechanically altered choices. Contributions are voluntary and confidential, and no one is denied service for not giving; people who report income at or above 185% of the federal poverty level are asked to pay the full cost of the service. Centers close on holidays and bad weather days. To join, call the center to set up a visit, then fill out a registration packet."
   },
   "transport": {
    "name": "TRIPS Paratransit (Rockland County)",
@@ -528,7 +528,7 @@
     "https://rocklandcountyny.gov/departments/public-transportation/trips-paratransit/how-to-apply-for-regular-trips-service"
    ]
   ],
-  "updated": "2026-12-12",
+  "updated": "2026-12-22",
   "checked": "2026-12-12"
  },
  {
@@ -1551,7 +1551,7 @@
    "address": "121 West Nyack Road, Nanuet, NY 10954",
    "phone": "845-624-6334",
    "url": "https://mowrockland.org/services/senior-activity-centers/clarkstown-pearl-river-senior-activity-center/",
-   "notes": "Free to join for Rockland residents 60 and older. Open Monday to Friday, 10 am to 2 pm, and closed on holidays and bad weather days. Lunch is made daily, with kosher, therapeutic and mechanically altered choices. The suggested donation is $4 for lunch and $2 for a ride, and no one is refused service for not giving. Call or fill out the center's online form to join."
+   "notes": "Free to join for Rockland residents 60 and older. Open Monday to Friday, 10 am to 2 pm, and closed on holidays and bad weather days. Lunch is made daily, with kosher, therapeutic and mechanically altered choices. Contributions are voluntary and confidential, and no one is denied service for not giving; people who report income at or above 185% of the federal poverty level are asked to pay the full cost of the service. Call or fill out the center's online form to join."
   },
   "transport": {
    "name": "Clarkstown Mini Trans",
@@ -1641,7 +1641,7 @@
    ]
   ],
   "checked": "2026-11-25",
-  "updated": "2026-11-25"
+  "updated": "2026-12-22"
  },
  {
   "slug": "co-op-city-bronx-ny",
@@ -1848,7 +1848,7 @@
     "name": "Clarkstown/Pearl River Senior Activity Center (Meals on Wheels Rockland)",
     "phone": "845-624-6334",
     "url": "https://mowrockland.org/services/senior-activity-centers/clarkstown-pearl-river-senior-activity-center/",
-    "note": "Weekday lunch center, 10 am to 2 pm, at 121 West Nyack Road, Nanuet, free to join for Rockland residents 60 and older. Suggested donation of $4 for lunch and $2 for a ride."
+    "note": "Weekday lunch center, 10 am to 2 pm, at 121 West Nyack Road, Nanuet, free to join for Rockland residents 60 and older. Contributions are voluntary and confidential, and no one is denied service for not giving; people who report income at or above 185% of the federal poverty level are asked to pay the full cost of the service."
    },
    {
     "name": "Town of Clarkstown Assessor",
@@ -1923,7 +1923,7 @@
     "https://rocklandcountyny.gov/departments/public-transportation/trips-paratransit/how-to-apply-for-regular-trips-service"
    ]
   ],
-  "updated": "2026-12-12",
+  "updated": "2026-12-22",
   "checked": "2026-12-12"
  },
  {
@@ -2146,6 +2146,102 @@
   "countyName": "Westchester County",
   "updated": "2026-11-25",
   "checked": "2026-11-25"
+ },
+ {
+  "slug": "deerpark-ny",
+  "name": "Deerpark",
+  "county": "orange",
+  "countyName": "Orange County",
+  "intro": "Deerpark is a town in Orange County, with Town Hall at 420 Route 209 in Huguenot. The town runs a Tuesday and Thursday senior shuttle for residents 55 and older, and lists a Senior Center building at 410 Route 209. The City of Port Jervis Dial-A-Ride bus also reaches up to 3 miles into the town.",
+  "transport": {
+   "name": "Deerpark Senior Shuttle Service",
+   "phone": "845-440-1111",
+   "url": "https://townofdeerparkny.gov/?page_id=83",
+   "notes": "Runs Tuesdays and Thursdays for Deerpark residents 55 and older, for shopping, medical appointments and most essential services. The fare is $5 per round trip. Call Quality Bus Service at this number, ext. 1, the day before to get the times available."
+  },
+  "library": {
+   "name": "Port Jervis Free Library",
+   "address": "138 Pike Street, Port Jervis, NY 12771",
+   "phone": "845-856-7313",
+   "url": "https://www.portjervislibrary.org/",
+   "notes": "Open Monday, Tuesday and Thursday 10 am to 9 pm, Wednesday and Friday 10 am to 6 pm, and Saturday 10 am to 5 pm. Closed Sunday. Cards are free for permanent residents of the Port Jervis School District. Apply in person with a photo ID; adults also bring proof of address, such as a utility bill. Check the school district on your tax bill before you go."
+  },
+  "more": [
+   {
+    "name": "City of Port Jervis Dial-A-Ride",
+    "phone": "845-856-7999",
+    "url": "https://www.ridetransitorange.com/dial-a-ride",
+    "note": "Rides within Port Jervis and up to 3 miles into the Town of Deerpark. The bus runs Monday to Friday, 6 am to 5 pm, and the senior fare is $0.50. The office takes calls 8 am to noon on weekdays; call by noon the business day before your ride (by Friday noon for a Monday ride). No service on city holidays."
+   },
+   {
+    "name": "Town of Deerpark Assessor",
+    "phone": "845-856-2210",
+    "url": "https://townofdeerparkny.gov/?page_id=168",
+    "note": "At Town Hall, 420 Route 209, Huguenot (ext. 6), Monday to Friday, 9 am to 4 pm. March 1 is the filing deadline for all exemptions, including the senior citizen exemption (form RP-467, renewal RP-467rnw). People who age into Enhanced STAR no longer apply to the assessor; the state notifies the assessor instead."
+   },
+   {
+    "name": "Town of Deerpark, Town Hall",
+    "phone": "845-856-2210",
+    "url": "https://townofdeerparkny.gov/?page_id=83",
+    "note": "420 Route 209, Huguenot, NY 12746. Open Monday to Friday, 8 am to noon and 1 to 4 pm."
+   },
+   {
+    "name": "Orange County Office for the Aging",
+    "phone": "845-615-3700",
+    "url": "https://www.orangecountyny.gov/151/Aging",
+    "note": "40 Matthews Street, Suite 305, Goshen, open Monday to Friday, 9 am to 5 pm. Aging Services Specialists answer questions and can schedule home visits for homebound seniors. Bilingual help is available."
+   },
+   {
+    "name": "Orange County NY Connects",
+    "phone": "845-615-3710",
+    "url": "https://orangecountyny.gov/DocumentCenter/View/35407/County-Wide-Food-Assistance-Directory-2026-PDF?bidId=",
+    "note": "The referral line for the county's Home Delivered Meal Program, which needs a pre-screening and an in-home assessment. The county's June 2026 food directory lists no Office for the Aging senior dining site in Port Jervis or Deerpark."
+   }
+  ],
+  "sources": [
+   [
+    "Town of Deerpark: Town Hall and Senior Shuttle Service",
+    "https://townofdeerparkny.gov/?page_id=83"
+   ],
+   [
+    "Town of Deerpark: Senior Center (410 Route 209)",
+    "https://townofdeerparkny.gov/?p=9529"
+   ],
+   [
+    "Town of Deerpark: Assessor",
+    "https://townofdeerparkny.gov/?page_id=168"
+   ],
+   [
+    "Transit Orange: Dial-A-Ride",
+    "https://www.ridetransitorange.com/dial-a-ride"
+   ],
+   [
+    "Port Jervis Free Library: Contact Us",
+    "https://www.portjervislibrary.org/pages/index/228855/contact-us"
+   ],
+   [
+    "Port Jervis Free Library: Library services and hours",
+    "https://www.portjervislibrary.org/pages/index/228853/library-services"
+   ],
+   [
+    "Port Jervis Free Library: Library policies",
+    "https://www.portjervislibrary.org/pages/index/182689/library-policies"
+   ],
+   [
+    "Orange County Office for the Aging",
+    "https://www.orangecountyny.gov/151/Aging"
+   ],
+   [
+    "Orange County: County-Wide Food Assistance Directory (June 2026)",
+    "https://orangecountyny.gov/DocumentCenter/View/35407/County-Wide-Food-Assistance-Directory-2026-PDF?bidId="
+   ],
+   [
+    "City of Port Jervis: Dial-A-Bus",
+    "https://www.portjervisny.gov/dial-a-bus"
+   ]
+  ],
+  "updated": "2026-12-22",
+  "checked": "2026-12-22"
  },
  {
   "slug": "dobbs-ferry-ny",
@@ -2789,6 +2885,142 @@
   ],
   "updated": "2026-12-19",
   "checked": "2026-12-19"
+ },
+ {
+  "slug": "financial-district-manhattan-ny",
+  "name": "Financial District and Battery Park City",
+  "county": "manhattan",
+  "countyName": "Manhattan (New York County)",
+  "intro": "The Financial District and Battery Park City are at the southern tip of Manhattan. The Battery Park City Authority runs free outdoor and indoor programs for older residents, the MTA Customer Service Center at 3 Stone Street signs up people 65 and older for Reduced-Fare cards on weekdays, and Greenwich House runs an older adult center to the north at Independence Plaza on Greenwich Street.",
+  "seniorCenter": {
+   "name": "Greenwich House Older Adult Center at Independence Plaza",
+   "address": "310 Greenwich Street, New York, NY 10013",
+   "phone": "212-267-0499",
+   "url": "https://www.greenwichhouse.org/network-of-older-adult-centers/our-locations",
+   "notes": "Open Monday to Friday, 9 am to 5 pm, with lunch served 12 to 2 pm. Greenwich House centers are free for adults 60 and older, and you can register online or in person. Each center has a freshly prepared weekday lunch, case management for help with benefits, free WiFi and devices to use on site, and elevator or ramp access."
+  },
+  "transport": {
+   "name": "Access-A-Ride (MTA paratransit)",
+   "phone": "877-337-2017",
+   "url": "https://www.mta.info/accessibility/paratransit",
+   "notes": "Paratransit service for people whose disabilities keep them from using buses or the subway. It runs 24 hours a day, seven days a week, including holidays, in all five boroughs. The fare is the same as the full subway and bus fare, paid to the driver in exact change. A personal care attendant rides free when PCA is noted on the rider's Access-A-Ride ID card. Press 2 to book a trip one to two days ahead (agents 7 am to 5 pm, every day), or press 4 for eligibility and applications (9 am to 5 pm, Monday to Friday). In October 2024 the MTA opened a Paratransit Assessment Center at 3 Stone Street, used in the eligibility process for new applicants and people recertifying, and Access-A-Ride gives free trips to and from assessment appointments to applicants who ask. Anyone 65 or older can also get the MTA Reduced Fare, $1.50 a ride on the subway and local buses, and can usually get the Reduced-Fare OMNY card the same day by signing up in person with a photo ID, including at the Customer Service Center at 3 Stone Street on weekdays."
+  },
+  "library": {
+   "name": "Battery Park City Library",
+   "address": "175 North End Avenue, New York, NY 10282",
+   "phone": "212-790-3499",
+   "url": "https://www.nypl.org/locations/battery-park-city",
+   "notes": "Fully accessible. Opened in March 2010 as the New York Public Library's first green LEED-certified branch in Manhattan, with separate reading areas and public computers. Battery Park City Authority programs for older adults sometimes meet here. Check the branch page for this week's hours."
+  },
+  "more": [
+   {
+    "name": "Battery Park City Authority (BPC Seniors programs)",
+    "phone": "212-417-2000",
+    "url": "https://bpca.ny.gov/bpcseniors/",
+    "note": "The Authority posts each season's programs for older adults on its BPC Seniors page, such as group exercise, tai chi, book club and birding, held at 200 Rector Place, 6 River Terrace, the library, Wagner Park and Rector Park. Call or check the page for the current season."
+   },
+   {
+    "name": "Downtown Connection (free bus, Downtown Alliance)",
+    "url": "https://downtownny.com/about-us/services/downtown-connection-bus/",
+    "note": "A free, ADA accessible bus with 36 stops around the edge of Lower Manhattan, linking Battery Park City and the South Street Seaport. It runs daily from 10 am, with the last run at 7:30 pm, and buses come about every 15 minutes on average, traffic permitting."
+   },
+   {
+    "name": "NY Connects Manhattan (Hudson Guild)",
+    "phone": "212-966-9852",
+    "url": "https://www.nyc.gov/site/dfta/services/ny-connects.page",
+    "note": "Free, unbiased help finding long-term care and support, including home care referrals, caregiver support groups and help applying for benefits. Hudson Guild runs NY Connects in Manhattan for NYC Aging. Open 9 am to 5 pm on Monday, Tuesday, Thursday and Friday, and 9 am to 7 pm on Wednesday."
+   },
+   {
+    "name": "Aging Connect (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/transportation.page",
+    "note": "NYC Aging's main line (212-AGING-NYC). Ask about rides to essential medical and social service appointments for residents 60 and older who cannot use public transit, and about other older adult centers near your parent."
+   },
+   {
+    "name": "HIICAP Medicare counseling (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page",
+    "note": "Free, confidential help with Medicare Parts A, B, C and D, Medigap, EPIC, the Medicare Savings Program and Extra Help. Call Aging Connect to reach a counselor."
+   },
+   {
+    "name": "DSS OneNumber (NYC Human Resources Administration)",
+    "phone": "718-557-1399",
+    "url": "https://www.nyc.gov/site/hra/about/contact.page",
+    "note": "One number for HRA programs. Press 2 for SNAP only, press 3 for Medicaid, press 4 for housing or rent help, or press 5 for help because of a disability."
+   }
+  ],
+  "sources": [
+   [
+    "Greenwich House: Older adult center locations",
+    "https://www.greenwichhouse.org/network-of-older-adult-centers/our-locations"
+   ],
+   [
+    "Greenwich House: Network of Older Adult Centers",
+    "https://www.greenwichhouse.org/oac"
+   ],
+   [
+    "Battery Park City Authority: BPC Seniors",
+    "https://bpca.ny.gov/bpcseniors/"
+   ],
+   [
+    "Battery Park City Authority: Downtown Connection bus",
+    "https://bpca.ny.gov/place/bus/"
+   ],
+   [
+    "Downtown Alliance: Downtown Connection Bus",
+    "https://downtownny.com/about-us/services/downtown-connection-bus/"
+   ],
+   [
+    "Battery Park City Authority: Language services and contact",
+    "https://bpca.ny.gov/language-services"
+   ],
+   [
+    "MTA: Paratransit Assessment Center opens in Lower Manhattan (Oct 31, 2024)",
+    "https://www.mta.info/press-release/mta-announces-opening-of-paratransit-assessment-center-lower-manhattan-amid-high"
+   ],
+   [
+    "NYPL: Battery Park City Library",
+    "https://www.nypl.org/locations/battery-park-city"
+   ],
+   [
+    "MTA: Access-A-Ride Paratransit",
+    "https://www.mta.info/accessibility/paratransit"
+   ],
+   [
+    "MTA: Contact Access-A-Ride",
+    "https://www.mta.info/accessibility/access-a-ride/contact"
+   ],
+   [
+    "MTA: Access-A-Ride fare policy",
+    "https://www.mta.info/accessibility/access-a-ride/policies-and-forms/fare-policy"
+   ],
+   [
+    "MTA: Reduced-Fare program",
+    "https://www.mta.info/fares-tolls/subway-bus/reduced-fare"
+   ],
+   [
+    "NYC Aging: NY Connects",
+    "https://www.nyc.gov/site/dfta/services/ny-connects.page"
+   ],
+   [
+    "NYC Aging: Transportation",
+    "https://www.nyc.gov/site/dfta/services/transportation.page"
+   ],
+   [
+    "NYC Aging: Health Insurance Assistance (HIICAP)",
+    "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page"
+   ],
+   [
+    "NYC HRA: Contact HRA",
+    "https://www.nyc.gov/site/hra/about/contact.page"
+   ],
+   [
+    "NYPL: Hours and locations",
+    "https://www.nypl.org/hours/"
+   ]
+  ],
+  "updated": "2026-12-22",
+  "checked": "2026-12-22"
  },
  {
   "slug": "florida-ny",
@@ -3841,7 +4073,7 @@
    "address": "89 Hudson Ave, Haverstraw, NY",
    "phone": "845-947-8005",
    "url": "https://mowrockland.org/services/senior-activity-centers/haverstraw-senior-activity-center/",
-   "notes": "Free to join for Rockland residents 60 and older. Open Monday to Friday, 10 am to 2 pm, and closed on holidays and bad weather days. Lunch is made daily, with kosher, therapeutic and mechanically altered choices. The suggested donation is $4 for lunch and $2 for a ride, and no one is refused service for not giving. Call or fill out the center's online form to join."
+   "notes": "Free to join for Rockland residents 60 and older. Open Monday to Friday, 10 am to 2 pm, and closed on holidays and bad weather days. Lunch is made daily, with kosher, therapeutic and mechanically altered choices. Contributions are voluntary and confidential, and no one is denied service for not giving; people who report income at or above 185% of the federal poverty level are asked to pay the full cost of the service. Call or fill out the center's online form to join."
   },
   "transport": {
    "name": "TRIPS Paratransit (Rockland County)",
@@ -3905,7 +4137,7 @@
    ]
   ],
   "checked": "2026-11-25",
-  "updated": "2026-11-25"
+  "updated": "2026-12-22"
  },
  {
   "slug": "haverstraw-village-ny",
@@ -3918,7 +4150,7 @@
    "address": "89 Hudson Ave, Haverstraw, NY",
    "phone": "845-947-8005",
    "url": "https://mowrockland.org/services/senior-activity-centers/haverstraw-senior-activity-center/",
-   "notes": "Free to join for Rockland residents 60 and older. Open Monday to Friday, 10 am to 2 pm, and closed on holidays and bad weather days. Lunch is made daily, with kosher, therapeutic and mechanically altered choices. The suggested donation is $4 for lunch and $2 for a ride, and no one is refused service for not giving. Call or fill out the center's online form to join."
+   "notes": "Free to join for Rockland residents 60 and older. Open Monday to Friday, 10 am to 2 pm, and closed on holidays and bad weather days. Lunch is made daily, with kosher, therapeutic and mechanically altered choices. Contributions are voluntary and confidential, and no one is denied service for not giving; people who report income at or above 185% of the federal poverty level are asked to pay the full cost of the service. Call or fill out the center's online form to join."
   },
   "transport": {
    "name": "TRIPS Paratransit (Rockland County)",
@@ -3982,7 +4214,7 @@
    ]
   ],
   "checked": "2026-11-25",
-  "updated": "2026-11-25"
+  "updated": "2026-12-22"
  },
  {
   "slug": "highbridge-bronx-ny",
@@ -4330,6 +4562,119 @@
   ],
   "updated": "2026-11-25",
   "checked": "2026-11-25"
+ },
+ {
+  "slug": "hunts-point-bronx-ny",
+  "name": "Hunts Point",
+  "county": "bronx",
+  "countyName": "The Bronx (Bronx County)",
+  "intro": "Hunts Point is a peninsula in the Bronx that juts into the East River. West of the peninsula, the PSS Davidson Center on Union Avenue at East 163rd Street serves breakfast and lunch to older adults on weekdays, and the landmark Hunts Point Library is on Southern Boulevard.",
+  "seniorCenter": {
+   "name": "PSS Davidson Center (Presbyterian Senior Services)",
+   "address": "950 Union Avenue, ground floor, Bronx, NY 10459",
+   "phone": "718-328-2810",
+   "url": "https://pssusa.org/davidson",
+   "notes": "At the corner of East 163rd Street and Union Avenue. Open Monday to Friday, 8 am to 4 pm, and serves two meals a day, breakfast and lunch. Programs include Walk with Ease, Tai Chi for Arthritis, blood pressure screening, diabetes workshops, exercise classes, a computer lab and the Aging Mastery Program. Call the center to ask about joining."
+  },
+  "transport": {
+   "name": "Access-A-Ride (MTA paratransit)",
+   "phone": "877-337-2017",
+   "url": "https://www.mta.info/accessibility/paratransit",
+   "notes": "Paratransit service for people whose disabilities keep them from using buses or the subway. It runs 24 hours a day, seven days a week, including holidays, in all five boroughs. The fare is the same as the full subway and bus fare, paid to the driver in exact change. A personal care attendant rides free when PCA is noted on the rider's Access-A-Ride ID card. Press 2 to book a trip one to two days ahead (agents 7 am to 5 pm, every day), or press 4 for eligibility and applications (9 am to 5 pm, Monday to Friday). Anyone 65 or older can also get the MTA Reduced Fare, $1.50 a ride on the subway and local buses, and can usually get the Reduced-Fare OMNY card the same day by signing up in person."
+  },
+  "library": {
+   "name": "Hunts Point Library",
+   "address": "877 Southern Boulevard, Bronx, NY 10459",
+   "phone": "718-617-0338",
+   "url": "https://www.nypl.org/locations/hunts-point",
+   "notes": "Opened July 1, 1929, the last Carnegie branch library built in New York City, and a city landmark since 2009. Fully accessible to people who use wheelchairs, and air-conditioned. The building has been through a long renovation, so call the branch or check its page before you go to confirm it is open and for this week's hours."
+  },
+  "more": [
+   {
+    "name": "NY Connects Bronx (Neighborhood SHOPP)",
+    "phone": "347-862-5200",
+    "url": "https://www.nyc.gov/site/dfta/services/ny-connects.page",
+    "note": "Free, unbiased help finding long-term care and support, including home care referrals, caregiver support groups and help applying for benefits. Neighborhood SHOPP runs NY Connects in the Bronx for NYC Aging. Open Monday to Friday, 9 am to 5 pm, and until 7 pm on Wednesdays."
+   },
+   {
+    "name": "Aging Connect (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/transportation.page",
+    "note": "NYC Aging's main line (212-AGING-NYC). Ask about rides to essential medical and social service appointments for residents 60 and older who cannot use public transit, and about other older adult centers near your parent."
+   },
+   {
+    "name": "HIICAP Medicare counseling (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page",
+    "note": "Free, confidential help with Medicare Parts A, B, C and D, Medigap, EPIC, the Medicare Savings Program and Extra Help. Call Aging Connect to reach a counselor."
+   },
+   {
+    "name": "DSS OneNumber (NYC Human Resources Administration)",
+    "phone": "718-557-1399",
+    "url": "https://www.nyc.gov/site/hra/about/contact.page",
+    "note": "One number for HRA programs. Press 2 for SNAP only, press 3 for Medicaid, press 4 for housing or rent help, or press 5 for help because of a disability."
+   }
+  ],
+  "sources": [
+   [
+    "PSS: Davidson Center",
+    "https://pssusa.org/davidson"
+   ],
+   [
+    "NYC Aging: Farmers Market Nutrition Program 2025 Bronx site list",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/about/fmnp/FMNP_2025_Masterlist_Webpage_Bronx.pdf"
+   ],
+   [
+    "NYPL: Hunts Point Library",
+    "https://www.nypl.org/locations/hunts-point"
+   ],
+   [
+    "Bronx Community Board 2: Libraries",
+    "https://www.nyc.gov/site/bronxcb2/resources/libraries.page"
+   ],
+   [
+    "NYC Landmarks Preservation Commission: Hunts Point Branch designation report (2009)",
+    "https://s-media.nyc.gov/agencies/lpc/lp/2323.pdf"
+   ],
+   [
+    "MTA: Access-A-Ride Paratransit",
+    "https://www.mta.info/accessibility/paratransit"
+   ],
+   [
+    "MTA: Contact Access-A-Ride",
+    "https://www.mta.info/accessibility/access-a-ride/contact"
+   ],
+   [
+    "MTA: Access-A-Ride fare policy",
+    "https://www.mta.info/accessibility/access-a-ride/policies-and-forms/fare-policy"
+   ],
+   [
+    "MTA: Reduced-Fare program",
+    "https://www.mta.info/fares-tolls/subway-bus/reduced-fare"
+   ],
+   [
+    "NYC Aging: NY Connects",
+    "https://www.nyc.gov/site/dfta/services/ny-connects.page"
+   ],
+   [
+    "NYC Aging: Transportation",
+    "https://www.nyc.gov/site/dfta/services/transportation.page"
+   ],
+   [
+    "NYC Aging: Health Insurance Assistance (HIICAP)",
+    "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page"
+   ],
+   [
+    "NYC HRA: Contact HRA",
+    "https://www.nyc.gov/site/hra/about/contact.page"
+   ],
+   [
+    "NYPL: Hours and locations",
+    "https://www.nypl.org/hours/"
+   ]
+  ],
+  "updated": "2026-12-22",
+  "checked": "2026-12-22"
  },
  {
   "slug": "inwood-manhattan-ny",
@@ -5312,6 +5657,141 @@
   "checked": "2026-11-25"
  },
  {
+  "slug": "midland-beach-staten-island-ny",
+  "name": "Midland Beach",
+  "county": "staten-island",
+  "countyName": "Staten Island (Richmond County)",
+  "intro": "Midland Beach is a waterfront neighborhood on Staten Island's East Shore. Nearby libraries include the South Beach Library on Father Capodanno Boulevard and the New Dorp Library on New Dorp Lane. Staten Island Friendship Clubs runs an NYC Aging funded older adult center on Cedar Grove Avenue in neighboring New Dorp Beach. Because the neighborhood sits on the water, families should look up their parent's hurricane evacuation zone and know how to ask for evacuation help.",
+  "seniorCenter": {
+   "name": "New Dorp Beach Older Adult Center (Staten Island Friendship Clubs)",
+   "address": "128 Cedar Grove Avenue, Staten Island, NY 10306",
+   "phone": "718-814-3457",
+   "url": "https://www.statenislandfriendshipclubs.com/new-dorp-beach-center.html",
+   "notes": "Run by Staten Island Friendship Clubs under contract with NYC Aging. Open Monday to Friday, 8 am to 4 pm. Breakfast is served at 8:30 am and lunch at noon, cooked fresh on site, with grab-and-go meals for pickup. The clubs offer door-to-door transportation and welcome members at any of their five locations. NYC Aging older adult center membership is free for New Yorkers 60 and older. Call for the current activity schedule."
+  },
+  "transport": {
+   "name": "Access-A-Ride (MTA paratransit)",
+   "phone": "877-337-2017",
+   "url": "https://www.mta.info/accessibility/access-a-ride",
+   "notes": "Shared-ride service for people whose disabilities keep them from using buses or the subway. It runs 24 hours a day, seven days a week, including holidays, in all five boroughs. The fare is the same as the full bus and subway fare, paid in exact change, and an authorized personal care attendant rides free. Press 2 to book, change or cancel a trip one to two days ahead (agents 7 am to 5 pm, every day), or press 4 for eligibility, applications and appeals (9 am to 5 pm, Monday to Friday). Anyone 65 or older can also get the MTA Reduced Fare: $1.50 a ride on local and Select Bus Service buses, the subway and the Staten Island Railway, and $3.60 on express buses except weekday peak hours (6 to 10 am and 3 to 7 pm)."
+  },
+  "library": {
+   "name": "South Beach Library",
+   "address": "41 Father Capodanno Boulevard, Staten Island, NY 10305",
+   "phone": "718-816-5834",
+   "url": "https://www.nypl.org/locations/south-beach",
+   "notes": "Fully accessible. Open Monday to Thursday, 11 am to 7 pm, and Friday and Saturday, 10 am to 5 pm; closed Sunday. Collections in Russian, Chinese and Spanish. The New Dorp Library, 309 New Dorp Lane (718-351-2977), is another nearby branch. The New York Public Library no longer charges late fines."
+  },
+  "more": [
+   {
+    "name": "NY Connects Staten Island (Community Agency for Senior Citizens)",
+    "phone": "718-489-3954",
+    "url": "https://cascsiny.org/ny-connects-staten-island/",
+    "note": "Free help finding home care, caregiver support, respite, home delivered meals, transportation, health insurance and help applying for benefits, with interpreters through a language line. Open Monday to Friday, 9 am to 5 pm, and until 7 pm on Tuesdays. Walk-ins are welcome weekdays, 9 am to 5 pm, at 120 Stuyvesant Place, Suite 409, Staten Island, NY 10301."
+   },
+   {
+    "name": "Hurricane evacuation zones and help (NYC Emergency Management)",
+    "phone": "311",
+    "url": "https://www.nyc.gov/site/em/ready/hurricane-evacuation.page",
+    "note": "Look up your parent's address in the Hurricane Evacuation Zone Finder or call 311. The city has six zones, ranked by storm surge risk. If an evacuation is ordered and your parent has a disability or other access need and no other safe way to leave, call 311 to ask for transportation help to an accessible evacuation center or, depending on need, a hospital outside the zone."
+   },
+   {
+    "name": "Aging Connect: rides for older adults (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/transportation.page",
+    "note": "NYC Aging arranges rides to essential medical and social service appointments for residents 60 and older who lack transportation or cannot use public transit. Call Aging Connect to ask for a ride or to find an older adult center."
+   },
+   {
+    "name": "HIICAP Medicare counseling on Staten Island (CASC)",
+    "phone": "718-981-6226",
+    "url": "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page",
+    "note": "Free, confidential help with Medicare Parts A, B, C and D, Medigap, EPIC, the Medicare Savings Program and Extra Help. NYC Aging lists the Community Agency for Senior Citizens, 120 Stuyvesant Place, Suite 409, as the Staten Island HIICAP site. You can also reach a counselor through Aging Connect at 212-244-6469."
+   },
+   {
+    "name": "Senior Citizen Homeowners' Exemption (NYC Department of Finance)",
+    "phone": "311",
+    "url": "https://www.nyc.gov/site/finance/property/landlords-sche.page",
+    "note": "Cuts the assessed value of the home by 5% to 50% when all owners are 65 or older (spouses or siblings need only one) and combined income is $58,399 or less. Apply or renew by March 15 for the tax year that starts July 1, and renew every two years. Call 311 for help."
+   }
+  ],
+  "sources": [
+   [
+    "NYC Aging: Older Adult Centers",
+    "https://www.nyc.gov/site/dfta/services/older-adult-center.page"
+   ],
+   [
+    "NYC Council: Department for the Aging Air Conditioner Report (Staten Island center addresses)",
+    "https://council.nyc.gov/budget/wp-content/uploads/sites/54/2026/09/Department-for-the-Aging-Air-Conditioner-Report-1.pdf"
+   ],
+   [
+    "NYC Aging: Staten Island older adult centers list",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/about/Staten-Island-CLEAN-2.pdf"
+   ],
+   [
+    "Staten Island Friendship Clubs",
+    "https://www.statenislandfriendshipclubs.com/"
+   ],
+   [
+    "Staten Island Friendship Clubs: New Dorp Beach Center",
+    "https://www.statenislandfriendshipclubs.com/new-dorp-beach-center.html"
+   ],
+   [
+    "NYPL: South Beach Library",
+    "https://www.nypl.org/locations/south-beach"
+   ],
+   [
+    "NYPL: Library hours and locations",
+    "https://www.nypl.org/hours/"
+   ],
+   [
+    "NYPL: Location Finder",
+    "https://www.nypl.org/locations"
+   ],
+   [
+    "NYC Emergency Management: Hurricane Evacuation",
+    "https://www.nyc.gov/site/em/ready/hurricane-evacuation.page"
+   ],
+   [
+    "NYC Department of Finance: Senior Citizen Homeowners' Exemption",
+    "https://www.nyc.gov/site/finance/property/landlords-sche.page"
+   ],
+   [
+    "MTA: Access-A-Ride Paratransit Service",
+    "https://www.mta.info/accessibility/access-a-ride"
+   ],
+   [
+    "MTA: Access-A-Ride, contact us and learn more",
+    "https://www.mta.info/accessibility/access-a-ride/welcome-to-access-a-ride-paratransit-service"
+   ],
+   [
+    "MTA: Access-A-Ride fare policy",
+    "https://www.mta.info/accessibility/access-a-ride/policies-and-forms/fare-policy"
+   ],
+   [
+    "MTA: Reduced-Fare program",
+    "https://www.mta.info/fares-tolls/subway-bus/reduced-fare"
+   ],
+   [
+    "CASC: NY Connects Staten Island",
+    "https://cascsiny.org/ny-connects-staten-island/"
+   ],
+   [
+    "NYC Aging: Transportation",
+    "https://www.nyc.gov/site/dfta/services/transportation.page"
+   ],
+   [
+    "NYC Aging: Health Insurance Assistance (HIICAP)",
+    "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page"
+   ],
+   [
+    "NYC Aging: HIICAP and community sites listing",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/services/HIICAP-Resource-MIPPA-Sites.pdf"
+   ]
+  ],
+  "updated": "2026-12-22",
+  "checked": "2026-12-22"
+ },
+ {
   "slug": "midtown-hells-kitchen-manhattan-ny",
   "name": "Midtown and Hell's Kitchen",
   "county": "manhattan",
@@ -6168,7 +6648,7 @@
    "address": "121 West Nyack Road, Nanuet, NY 10954",
    "phone": "845-624-6334",
    "url": "https://mowrockland.org/services/senior-activity-centers/clarkstown-pearl-river-senior-activity-center/",
-   "notes": "Free to join for Rockland residents 60 and older. Open Monday to Friday, 10 am to 2 pm, and closed on holidays and bad weather days. Lunch is made daily, with kosher, therapeutic and mechanically altered choices. The suggested donation is $4 for lunch and $2 for a ride, and no one is refused service for not giving. Call or fill out the center's online form to join."
+   "notes": "Free to join for Rockland residents 60 and older. Open Monday to Friday, 10 am to 2 pm, and closed on holidays and bad weather days. Lunch is made daily, with kosher, therapeutic and mechanically altered choices. Contributions are voluntary and confidential, and no one is denied service for not giving; people who report income at or above 185% of the federal poverty level are asked to pay the full cost of the service. Call or fill out the center's online form to join."
   },
   "transport": {
    "name": "Clarkstown Mini Trans",
@@ -6218,7 +6698,7 @@
    ]
   ],
   "checked": "2026-11-25",
-  "updated": "2026-11-25"
+  "updated": "2026-12-22"
  },
  {
   "slug": "new-castle-ny",
@@ -6546,6 +7026,113 @@
   ],
   "updated": "2026-11-25",
   "checked": "2026-11-25"
+ },
+ {
+  "slug": "new-hempstead-ny",
+  "name": "New Hempstead",
+  "county": "rockland",
+  "countyName": "Rockland County",
+  "intro": "New Hempstead is a village in the Town of Ramapo, with Village Hall at 108 Old Schoolhouse Road. Its mailing address says New City, but town services such as the assessor and the town senior center come from Ramapo, not Clarkstown. A Meals on Wheels senior lunch center meets weekdays at New Hempstead Presbyterian Church.",
+  "seniorCenter": {
+   "name": "Ramapo Senior Activity Center (Meals on Wheels Rockland)",
+   "address": "Murchison Hall at New Hempstead Presbyterian Church, 484 New Hempstead Road, New City, NY 10956",
+   "phone": "845-356-2244",
+   "url": "https://mowrockland.org/services/senior-activity-centers/ramapo-senior-activity-center/",
+   "notes": "Open Monday to Friday, 10 am to 2 pm, with a lunch menu and activity calendar posted each month. Contributions are voluntary and confidential, and services are not denied to anyone unable or unwilling to give. Menus change with what is available and with dietary needs. To join, fill out the inquiry form on the center's page and the center will follow up. Meals on Wheels Rockland's main line is 845-624-6325."
+  },
+  "transport": {
+   "name": "TRIPS Paratransit (Rockland County)",
+   "phone": "845-364-8747",
+   "url": "https://www.rocklandcountyny.gov/departments/public-transportation/trips-paratransit",
+   "notes": "A county bus service for Rockland residents 60 and older and for residents with disabilities. Regular TRIPS runs 7 am to 7 pm Monday to Friday, with limited Saturday service from 8 am to 5 pm. Seniors apply first with the Regular TRIPS Application for Seniors, from the Office for the Aging, the Department of Public Transportation or the county website. You can also apply in person at Building T of the Dr. Robert L. Yeager Health Center in Pomona, weekdays 9 am to 5 pm. The photo ID card costs $2. For help with the application, the county lists 845-364-2065."
+  },
+  "library": {
+   "name": "Finkelstein Memorial Library",
+   "address": "24 Chestnut Street, Spring Valley, NY 10977",
+   "phone": "845-352-5700",
+   "url": "https://finkelsteinlibrary.org/",
+   "notes": "Cards are for residents and property owners in the East Ramapo Central School District. Bring a photo ID and proof of an address in the district with your name on it. Check the school district on your school tax bill before you go. The card works at all public libraries in the Ramapo Catskill Library System. For window pickup of items you were told are ready, the library takes appointment calls from 9:30 am on weekdays."
+  },
+  "more": [
+   {
+    "name": "Village of New Hempstead, Village Hall",
+    "phone": "845-354-8100",
+    "url": "https://www.rocklandcountyny.gov/home/showpublisheddocument/8858/639186051262000000",
+    "note": "108 Old Schoolhouse Road, New City, NY 10956. Open Monday to Friday, 9 am to 4 pm, per the county's town and village directory."
+   },
+   {
+    "name": "Town of Ramapo Senior Citizens Center",
+    "phone": "845-369-1802",
+    "url": "https://www.ramapoparks.org/page/senior-citizens-center-143.html",
+    "note": "A drop-in center for Ramapo senior residents at 319 Haverstraw Road, Montebello. The posted schedule has pool tables, chair fitness, ceramics, knit and crochet, and table games such as bridge, pinochle, canasta, poker and mahjongg. Game tables are first come, first served. Chair fitness and ceramics sign-ups open the Friday before, and ceramics is limited to two classes a week per person. Call to reserve an activity."
+   },
+   {
+    "name": "Town of Ramapo Assessor",
+    "phone": "845-357-5100",
+    "url": "https://www.ramapo.gov/page/senior-citizen-limited-income-94.html",
+    "note": "File with the Assessor's Office at Town Hall, 237 Route 59, Suffern, not with the state. The partial exemption for seniors with limited income is due on or before March 1. New applicants use form RP-467 and renewals use RP-467-Rnw. Forms must be printed and signed by hand, and can't be sent electronically. The phone is the Town Hall main line."
+   },
+   {
+    "name": "Rockland County NY Connects",
+    "phone": "845-364-3444",
+    "url": "https://www.rocklandcountyny.gov/departments/office-for-the-aging/ny-connects-long-term-services-and-support",
+    "note": "Free help finding home care, caregiver support, respite, home-delivered meals, transportation and health insurance information, run with the county Office for the Aging."
+   },
+   {
+    "name": "Rockland County Office for the Aging",
+    "phone": "845-364-2110",
+    "url": "https://www.rocklandcountyny.gov/departments/office-for-the-aging/information-and-assistance",
+    "note": "Information and assistance for older adults and their families. The county also lists 845-364-2100."
+   }
+  ],
+  "sources": [
+   [
+    "NY.gov: Rockland County municipalities",
+    "https://www.ny.gov/counties/rockland"
+   ],
+   [
+    "Rockland County: Town and Village Government Offices directory (updated July 2, 2026)",
+    "https://www.rocklandcountyny.gov/home/showpublisheddocument/8858/639186051262000000"
+   ],
+   [
+    "Ramapo Senior Activity Center (Meals on Wheels Rockland)",
+    "https://mowrockland.org/services/senior-activity-centers/ramapo-senior-activity-center/"
+   ],
+   [
+    "Ramapo Parks and Recreation: Senior Citizens Center",
+    "https://www.ramapoparks.org/page/senior-citizens-center-143.html"
+   ],
+   [
+    "Town of Ramapo: Senior Citizen Limited Income exemption",
+    "https://www.ramapo.gov/page/senior-citizen-limited-income-94.html"
+   ],
+   [
+    "Finkelstein Memorial Library: FAQ",
+    "https://finkelsteinlibrary.org/faq/"
+   ],
+   [
+    "Rockland County: TRIPS Paratransit",
+    "https://www.rocklandcountyny.gov/departments/public-transportation/trips-paratransit"
+   ],
+   [
+    "Rockland County: How to Apply for Regular TRIPS Service",
+    "https://www.rocklandcountyny.gov/departments/public-transportation/trips-paratransit/how-to-apply-for-regular-trips-service"
+   ],
+   [
+    "Rockland County Office for the Aging: Transportation",
+    "https://www.rocklandcountyny.gov/departments/office-for-the-aging/transportation"
+   ],
+   [
+    "Rockland County: NY Connects",
+    "https://www.rocklandcountyny.gov/departments/office-for-the-aging/ny-connects-long-term-services-and-support"
+   ],
+   [
+    "Rockland County Office for the Aging: Information and Assistance",
+    "https://www.rocklandcountyny.gov/departments/office-for-the-aging/information-and-assistance"
+   ]
+  ],
+  "updated": "2026-12-22",
+  "checked": "2026-12-22"
  },
  {
   "slug": "new-rochelle-ny",
@@ -7063,7 +7650,7 @@
    "address": "90 Depew Avenue, Nyack, NY 10960",
    "phone": "845-353-1311",
    "url": "https://mowrockland.org/services/senior-activity-centers/nyack-senior-activity-center/",
-   "notes": "Free to join for Rockland residents 60 and older. Open Monday to Friday, 10 am to 2 pm, and closed on holidays and bad weather days. Lunch is made daily, with kosher, therapeutic and mechanically altered choices. The suggested donation is $4 for lunch and $2 for a ride, and no one is refused service for not giving. Call or fill out the center's online form to join. The village says the center offers exercise classes and computer workshops with the Nyack Library."
+   "notes": "Free to join for Rockland residents 60 and older. Open Monday to Friday, 10 am to 2 pm, and closed on holidays and bad weather days. Lunch is made daily, with kosher, therapeutic and mechanically altered choices. Contributions are voluntary and confidential, and no one is denied service for not giving; people who report income at or above 185% of the federal poverty level are asked to pay the full cost of the service. Call or fill out the center's online form to join. The village says the center offers exercise classes and computer workshops with the Nyack Library."
   },
   "transport": {
    "name": "TRIPS Paratransit (Rockland County)",
@@ -7131,7 +7718,7 @@
    ]
   ],
   "checked": "2026-11-25",
-  "updated": "2026-11-25"
+  "updated": "2026-12-22"
  },
  {
   "slug": "orangeburg-ny",
@@ -7144,7 +7731,7 @@
    "address": "Tappan Reformed Church, 35 Kings Highway, Tappan, NY 10983",
    "phone": "845-580-2292",
    "url": "https://mowrockland.org/services/senior-activity-centers/orangetown-senior-activity-center/",
-   "notes": "Open Monday to Friday, 10 am to 2 pm. Free to join for any Rockland resident 60 and older who is able to take part. Lunch is made daily, with kosher, therapeutic and mechanically altered choices. The suggested donation is $4 a day for lunch and $2 a day for a ride, and no one is turned away for not giving. Centers close on holidays and bad weather days. To join, call the center to set up a visit, then fill out a registration packet."
+   "notes": "Open Monday to Friday, 10 am to 2 pm. Free to join for any Rockland resident 60 and older who is able to take part. Lunch is made daily, with kosher, therapeutic and mechanically altered choices. Contributions are voluntary and confidential, and no one is denied service for not giving; people who report income at or above 185% of the federal poverty level are asked to pay the full cost of the service. Centers close on holidays and bad weather days. To join, call the center to set up a visit, then fill out a registration packet."
   },
   "transport": {
    "name": "TRIPS Paratransit (Rockland County)",
@@ -7233,7 +7820,7 @@
     "https://rocklandcountyny.gov/departments/public-transportation/trips-paratransit/how-to-apply-for-regular-trips-service"
    ]
   ],
-  "updated": "2026-12-12",
+  "updated": "2026-12-22",
   "checked": "2026-12-12"
  },
  {
@@ -7247,7 +7834,7 @@
    "address": "Tappan Reformed Church, 35 Kings Highway, Tappan, NY 10983",
    "phone": "845-580-2292",
    "url": "https://mowrockland.org/services/senior-activity-centers/orangetown-senior-activity-center/",
-   "notes": "Free to join for Rockland residents 60 and older. Open Monday to Friday, 10 am to 2 pm, and closed on holidays and bad weather days. Lunch is made daily, with kosher, therapeutic and mechanically altered choices. The suggested donation is $4 for lunch and $2 for a ride, and no one is refused service for not giving. Call or fill out the center's online form to join."
+   "notes": "Free to join for Rockland residents 60 and older. Open Monday to Friday, 10 am to 2 pm, and closed on holidays and bad weather days. Lunch is made daily, with kosher, therapeutic and mechanically altered choices. Contributions are voluntary and confidential, and no one is denied service for not giving; people who report income at or above 185% of the federal poverty level are asked to pay the full cost of the service. Call or fill out the center's online form to join."
   },
   "transport": {
    "name": "TRIPS Paratransit (Rockland County)",
@@ -7325,7 +7912,7 @@
    ]
   ],
   "checked": "2026-11-25",
-  "updated": "2026-11-25"
+  "updated": "2026-12-22"
  },
  {
   "slug": "ossining-ny",
@@ -7574,7 +8161,7 @@
    "address": "Tappan Reformed Church, 35 Kings Highway, Tappan, NY 10983",
    "phone": "845-580-2292",
    "url": "https://mowrockland.org/services/senior-activity-centers/orangetown-senior-activity-center/",
-   "notes": "Free to join for Rockland residents 60 and older. Open Monday to Friday, 10 am to 2 pm, and closed on holidays and bad weather days. Lunch is made daily, with kosher, therapeutic and mechanically altered choices. The suggested donation is $4 for lunch and $2 for a ride, and no one is refused service for not giving. Call or fill out the center's online form to join."
+   "notes": "Free to join for Rockland residents 60 and older. Open Monday to Friday, 10 am to 2 pm, and closed on holidays and bad weather days. Lunch is made daily, with kosher, therapeutic and mechanically altered choices. Contributions are voluntary and confidential, and no one is denied service for not giving; people who report income at or above 185% of the federal poverty level are asked to pay the full cost of the service. Call or fill out the center's online form to join."
   },
   "transport": {
    "name": "TRIPS Paratransit (Rockland County)",
@@ -7627,7 +8214,7 @@
    ]
   ],
   "checked": "2026-11-25",
-  "updated": "2026-11-25"
+  "updated": "2026-12-22"
  },
  {
   "slug": "peekskill-ny",
@@ -8091,7 +8678,7 @@
    "address": "Tappan Reformed Church, 35 Kings Highway, Tappan, NY 10983",
    "phone": "845-580-2292",
    "url": "https://mowrockland.org/services/senior-activity-centers/orangetown-senior-activity-center/",
-   "notes": "Free to join for Rockland residents 60 and older. Open Monday to Friday, 10 am to 2 pm, and closed on holidays and bad weather days. Lunch is made daily, with kosher, therapeutic and mechanically altered choices. The suggested donation is $4 for lunch and $2 for a ride, and no one is refused service for not giving. Call or fill out the center's online form to join."
+   "notes": "Free to join for Rockland residents 60 and older. Open Monday to Friday, 10 am to 2 pm, and closed on holidays and bad weather days. Lunch is made daily, with kosher, therapeutic and mechanically altered choices. Contributions are voluntary and confidential, and no one is denied service for not giving; people who report income at or above 185% of the federal poverty level are asked to pay the full cost of the service. Call or fill out the center's online form to join."
   },
   "transport": {
    "name": "TRIPS Paratransit (Rockland County)",
@@ -8164,7 +8751,7 @@
    ]
   ],
   "checked": "2026-11-25",
-  "updated": "2026-11-25"
+  "updated": "2026-12-22"
  },
  {
   "slug": "pleasantville-ny",
@@ -8253,7 +8840,7 @@
    "address": "Murchison Hall at New Hempstead Presbyterian Church, 484 New Hempstead Road, New City, NY 10956",
    "phone": "845-356-2244",
    "url": "https://mowrockland.org/services/senior-activity-centers/ramapo-senior-activity-center/",
-   "notes": "Open Monday to Friday, 10 am to 2 pm. Free to join for any Rockland resident 60 and older who is able to take part. Lunch is made daily, with kosher, therapeutic and mechanically altered choices. The suggested donation is $4 a day for lunch and $2 a day for a ride, and no one is turned away for not giving. Centers close on holidays and bad weather days. To join, call the center to set up a visit, then fill out a registration packet."
+   "notes": "Open Monday to Friday, 10 am to 2 pm. Free to join for any Rockland resident 60 and older who is able to take part. Lunch is made daily, with kosher, therapeutic and mechanically altered choices. Contributions are voluntary and confidential, and no one is denied service for not giving; people who report income at or above 185% of the federal poverty level are asked to pay the full cost of the service. Centers close on holidays and bad weather days. To join, call the center to set up a visit, then fill out a registration packet."
   },
   "transport": {
    "name": "TRIPS Paratransit (Rockland County)",
@@ -8319,7 +8906,7 @@
     "https://rocklandcountyny.gov/departments/public-transportation/trips-paratransit/how-to-apply-for-regular-trips-service"
    ]
   ],
-  "updated": "2026-12-12",
+  "updated": "2026-12-22",
   "checked": "2026-12-12"
  },
  {
@@ -8392,7 +8979,7 @@
    "name": "City of Port Jervis Dial-A-Ride",
    "phone": "845-856-7999",
    "url": "https://www.ridetransitorange.com/dial-a-ride",
-   "notes": "Rides within the city limits and up to 3 miles into the Town of Deerpark. The bus runs Monday to Friday 6 am to 3:30 pm. The senior fare is $0.50. Call 8 am to 1 pm on weekdays, by noon the business day before your ride (by Friday noon for a Monday ride)."
+   "notes": "Rides within the city limits and up to 3 miles into the Town of Deerpark. The bus runs Monday to Friday 6 am to 5 pm, with no service on city holidays. The senior fare is $0.50. Call 8 am to noon on weekdays, by noon the business day before your ride (by Friday noon for a Monday ride)."
   },
   "library": {
    "name": "Port Jervis Free Library",
@@ -8427,7 +9014,7 @@
     "https://www.orangecountyny.gov/151/Aging"
    ]
   ],
-  "updated": "2026-11-25",
+  "updated": "2026-12-22",
   "checked": "2026-11-25"
  },
  {
@@ -8681,7 +9268,7 @@
     "name": "Ramapo Senior Activity Center (Meals on Wheels Rockland)",
     "phone": "845-356-2244",
     "url": "https://mowrockland.org/services/senior-activity-centers/ramapo-senior-activity-center/",
-    "note": "Weekday lunch center, 10 am to 2 pm, in Murchison Hall at New Hempstead Presbyterian Church, 484 New Hempstead Road, New City, for Rockland residents 60 and older. Suggested donation of $4 for lunch and $2 for a ride."
+    "note": "Weekday lunch center, 10 am to 2 pm, in Murchison Hall at New Hempstead Presbyterian Church, 484 New Hempstead Road, New City, for Rockland residents 60 and older. Contributions are voluntary and confidential, and no one is denied service for not giving; people who report income at or above 185% of the federal poverty level are asked to pay the full cost of the service."
    },
    {
     "name": "Town of Ramapo Assessor",
@@ -8725,7 +9312,7 @@
    ]
   ],
   "checked": "2026-11-25",
-  "updated": "2026-11-25"
+  "updated": "2026-12-22"
  },
  {
   "slug": "richmondtown-staten-island-ny",
@@ -9003,6 +9590,127 @@
   ],
   "updated": "2026-11-26",
   "checked": "2026-11-26"
+ },
+ {
+  "slug": "rosebank-staten-island-ny",
+  "name": "Rosebank",
+  "county": "staten-island",
+  "countyName": "Staten Island (Richmond County)",
+  "intro": "Rosebank is a North Shore neighborhood in Staten Island's 10305 ZIP code. The Community Agency for Senior Citizens runs the New Lane Older Adult Center at 70 New Lane, in a NYCHA housing development, and it welcomes anyone 60 or older whether they live in the development or not. The Stapleton Library on Canal Street is a nearby branch.",
+  "seniorCenter": {
+   "name": "New Lane Older Adult Center (Community Agency for Senior Citizens)",
+   "address": "70 New Lane, Staten Island, NY 10305",
+   "phone": "718-448-5936",
+   "url": "https://cascsiny.org/new-lane-neighborhood-senior-center-2/",
+   "notes": "Funded by NYC Aging and run by the Community Agency for Senior Citizens (CASC), which also runs NY Connects on Staten Island. Open Monday to Friday, 8 am to 4 pm. Breakfast and lunch are served, and there is a food pantry. Members get blood pressure screenings, health lectures, an exercise room and fitness classes, a computer class and recreational trips. Membership is free for New Yorkers 60 and older."
+  },
+  "transport": {
+   "name": "Access-A-Ride (MTA paratransit)",
+   "phone": "877-337-2017",
+   "url": "https://www.mta.info/accessibility/access-a-ride",
+   "notes": "Shared-ride service for people whose disabilities keep them from using buses or the subway. It runs 24 hours a day, seven days a week, including holidays, in all five boroughs. The fare is the same as the full bus and subway fare, paid in exact change, and an authorized personal care attendant rides free. Press 2 to book, change or cancel a trip one to two days ahead (agents 7 am to 5 pm, every day), or press 4 for eligibility, applications and appeals (9 am to 5 pm, Monday to Friday). Anyone 65 or older can also get the MTA Reduced Fare: $1.50 a ride on local and Select Bus Service buses, the subway and the Staten Island Railway, and $3.60 on express buses except weekday peak hours (6 to 10 am and 3 to 7 pm)."
+  },
+  "library": {
+   "name": "Stapleton Library",
+   "address": "132 Canal St., Staten Island, NY 10304",
+   "phone": "718-727-0427",
+   "url": "https://www.nypl.org/locations/stapleton",
+   "notes": "Fully accessible, with a ramp at the main entrance on Wright Street. Open Monday to Thursday, 11 am to 7 pm, and Friday and Saturday, 10 am to 5 pm; closed Sunday. Check the branch page before you go. The New York Public Library no longer charges late fines."
+  },
+  "more": [
+   {
+    "name": "NY Connects Staten Island (Community Agency for Senior Citizens)",
+    "phone": "718-489-3954",
+    "url": "https://cascsiny.org/ny-connects-staten-island/",
+    "note": "Free help finding home care, caregiver support, respite, home delivered meals, transportation, health insurance and help applying for benefits, with interpreters through a language line. Open Monday to Friday, 9 am to 5 pm, and until 7 pm on Tuesdays. Walk-ins are welcome weekdays, 9 am to 5 pm, at 120 Stuyvesant Place, Suite 409, Staten Island, NY 10301."
+   },
+   {
+    "name": "Stapleton Older Adult Center (JCC of Staten Island)",
+    "phone": "718-981-8828",
+    "url": "https://sijcc.org/older-adult-centers",
+    "note": "Another NYC Aging funded center nearby, at 189 Gordon Street, Staten Island, NY 10304. It is one of three JCC older adult centers, with meal programs and transportation between the three locations."
+   },
+   {
+    "name": "Aging Connect: rides for older adults (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/transportation.page",
+    "note": "NYC Aging arranges rides to essential medical and social service appointments for residents 60 and older who lack transportation or cannot use public transit. Call Aging Connect to ask for a ride or to find an older adult center."
+   },
+   {
+    "name": "HIICAP Medicare counseling on Staten Island (CASC)",
+    "phone": "718-981-6226",
+    "url": "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page",
+    "note": "Free, confidential help with Medicare Parts A, B, C and D, Medigap, EPIC, the Medicare Savings Program and Extra Help. NYC Aging lists the Community Agency for Senior Citizens, 120 Stuyvesant Place, Suite 409, as the Staten Island HIICAP site. You can also reach a counselor through Aging Connect at 212-244-6469."
+   }
+  ],
+  "sources": [
+   [
+    "NYC Aging: Older Adult Centers",
+    "https://www.nyc.gov/site/dfta/services/older-adult-center.page"
+   ],
+   [
+    "NYC Council: Department for the Aging Air Conditioner Report (Staten Island center addresses)",
+    "https://council.nyc.gov/budget/wp-content/uploads/sites/54/2026/09/Department-for-the-Aging-Air-Conditioner-Report-1.pdf"
+   ],
+   [
+    "NYC Aging: Staten Island older adult centers list",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/about/Staten-Island-CLEAN-2.pdf"
+   ],
+   [
+    "CASC: New Lane Neighborhood Older Adult Center",
+    "https://cascsiny.org/new-lane-neighborhood-senior-center-2/"
+   ],
+   [
+    "JCC of Staten Island: Older Adult Centers",
+    "https://sijcc.org/older-adult-centers"
+   ],
+   [
+    "NYPL: Stapleton Library",
+    "https://www.nypl.org/locations/stapleton"
+   ],
+   [
+    "NYPL: Library hours and locations",
+    "https://www.nypl.org/hours/"
+   ],
+   [
+    "NYPL: Location Finder",
+    "https://www.nypl.org/locations"
+   ],
+   [
+    "MTA: Access-A-Ride Paratransit Service",
+    "https://www.mta.info/accessibility/access-a-ride"
+   ],
+   [
+    "MTA: Access-A-Ride, contact us and learn more",
+    "https://www.mta.info/accessibility/access-a-ride/welcome-to-access-a-ride-paratransit-service"
+   ],
+   [
+    "MTA: Access-A-Ride fare policy",
+    "https://www.mta.info/accessibility/access-a-ride/policies-and-forms/fare-policy"
+   ],
+   [
+    "MTA: Reduced-Fare program",
+    "https://www.mta.info/fares-tolls/subway-bus/reduced-fare"
+   ],
+   [
+    "CASC: NY Connects Staten Island",
+    "https://cascsiny.org/ny-connects-staten-island/"
+   ],
+   [
+    "NYC Aging: Transportation",
+    "https://www.nyc.gov/site/dfta/services/transportation.page"
+   ],
+   [
+    "NYC Aging: Health Insurance Assistance (HIICAP)",
+    "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page"
+   ],
+   [
+    "NYC Aging: HIICAP and community sites listing",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/services/HIICAP-Resource-MIPPA-Sites.pdf"
+   ]
+  ],
+  "updated": "2026-12-22",
+  "checked": "2026-12-22"
  },
  {
   "slug": "rye-ny",
@@ -9810,7 +10518,7 @@
     "name": "Ramapo Senior Activity Center (Meals on Wheels Rockland)",
     "phone": "845-356-2244",
     "url": "https://mowrockland.org/services/senior-activity-centers/ramapo-senior-activity-center/",
-    "note": "Weekday lunch center, 10 am to 2 pm, in Murchison Hall at New Hempstead Presbyterian Church, 484 New Hempstead Road, New City, for Rockland residents 60 and older. Suggested donation of $4 for lunch and $2 for a ride."
+    "note": "Weekday lunch center, 10 am to 2 pm, in Murchison Hall at New Hempstead Presbyterian Church, 484 New Hempstead Road, New City, for Rockland residents 60 and older. Contributions are voluntary and confidential, and no one is denied service for not giving; people who report income at or above 185% of the federal poverty level are asked to pay the full cost of the service."
    }
   ],
   "sources": [
@@ -9848,7 +10556,7 @@
    ]
   ],
   "checked": "2026-11-25",
-  "updated": "2026-11-25"
+  "updated": "2026-12-22"
  },
  {
   "slug": "st-george-staten-island-ny",
@@ -10342,7 +11050,7 @@
    "address": "Tappan Reformed Church, 35 Kings Highway, Tappan, NY 10983",
    "phone": "845-580-2292",
    "url": "https://mowrockland.org/services/senior-activity-centers/orangetown-senior-activity-center/",
-   "notes": "Free to join for Rockland residents 60 and older. Open Monday to Friday, 10 am to 2 pm, and closed on holidays and bad weather days. Lunch is made daily, with kosher, therapeutic and mechanically altered choices. The suggested donation is $4 for lunch and $2 for a ride, and no one is refused service for not giving. Call or fill out the center's online form to join."
+   "notes": "Free to join for Rockland residents 60 and older. Open Monday to Friday, 10 am to 2 pm, and closed on holidays and bad weather days. Lunch is made daily, with kosher, therapeutic and mechanically altered choices. Contributions are voluntary and confidential, and no one is denied service for not giving; people who report income at or above 185% of the federal poverty level are asked to pay the full cost of the service. Call or fill out the center's online form to join."
   },
   "transport": {
    "name": "TRIPS Paratransit (Rockland County)",
@@ -10395,7 +11103,7 @@
    ]
   ],
   "checked": "2026-11-25",
-  "updated": "2026-11-25"
+  "updated": "2026-12-22"
  },
  {
   "slug": "tarrytown-ny",
@@ -10671,7 +11379,7 @@
   "name": "Todt Hill",
   "county": "staten-island",
   "countyName": "Staten Island (Richmond County)",
-  "intro": "Todt Hill is a Staten Island neighborhood. The Todt Hill Older Adult Center on Schmidts Lane is run by Staten Island Friendship Clubs under contract with NYC Aging. The Todt Hill-Westerleigh Library on Victory Boulevard is open seven days a week and has free parking.",
+  "intro": "Todt Hill is a Staten Island neighborhood. The Todt Hill Older Adult Center on Schmidts Lane is run by Staten Island Friendship Clubs under contract with NYC Aging. The Todt Hill-Westerleigh Library on Victory Boulevard is open Monday to Saturday and has free parking.",
   "seniorCenter": {
    "name": "Todt Hill Older Adult Center (Staten Island Friendship Clubs)",
    "address": "184 Schmidts Lane, Staten Island, NY 10314",
@@ -10776,7 +11484,7 @@
     "https://www.nyc.gov/site/hra/about/contact.page"
    ]
   ],
-  "updated": "2026-11-25",
+  "updated": "2026-12-22",
   "checked": "2026-11-25"
  },
  {
@@ -10915,6 +11623,115 @@
   ],
   "updated": "2026-11-25",
   "checked": "2026-11-25"
+ },
+ {
+  "slug": "tremont-bronx-ny",
+  "name": "Tremont",
+  "county": "bronx",
+  "countyName": "The Bronx (Bronx County)",
+  "intro": "Tremont is in the central Bronx, along East Tremont Avenue. BronxWorks runs the East Concourse Older Adult Center on East Tremont Avenue, and the Tremont Library, a city landmark since 2024, has served the area since 1905.",
+  "seniorCenter": {
+   "name": "BronxWorks East Concourse Older Adult Center",
+   "address": "236 East Tremont Avenue, Bronx, NY 10457",
+   "phone": "718-731-6300",
+   "url": "https://bronxworks.org/our-services/services-for-older-adults/older-adult-centers",
+   "notes": "Open to people 60 and older; a spouse under 60 and some younger people with disabilities can also join. Staff speak English and Spanish. BronxWorks centers serve breakfast and lunch and ask a $1 donation per meal, and no one is turned away for not paying. Centers offer exercise and computer classes, health screenings and trips, though not every service is at every site, so call the center to ask what it offers and its hours."
+  },
+  "transport": {
+   "name": "Access-A-Ride (MTA paratransit)",
+   "phone": "877-337-2017",
+   "url": "https://www.mta.info/accessibility/paratransit",
+   "notes": "Paratransit service for people whose disabilities keep them from using buses or the subway. It runs 24 hours a day, seven days a week, including holidays, in all five boroughs. The fare is the same as the full subway and bus fare, paid to the driver in exact change. A personal care attendant rides free when PCA is noted on the rider's Access-A-Ride ID card. Press 2 to book a trip one to two days ahead (agents 7 am to 5 pm, every day), or press 4 for eligibility and applications (9 am to 5 pm, Monday to Friday). Anyone 65 or older can also get the MTA Reduced Fare, $1.50 a ride on the subway and local buses, and can usually get the Reduced-Fare OMNY card the same day by signing up in person."
+  },
+  "library": {
+   "name": "Tremont Library",
+   "address": "1866 Washington Avenue, Bronx, NY 10457",
+   "phone": "718-299-5177",
+   "url": "https://www.nypl.org/locations/tremont",
+   "notes": "On the corner of Washington Avenue and East 176th Street, one block south of East Tremont Avenue. A red brick Carnegie branch designed by Carrère and Hastings, open since 1905 and named a city landmark in March 2024. Fully accessible to people who use wheelchairs. Check the branch page for this week's hours."
+  },
+  "more": [
+   {
+    "name": "NY Connects Bronx (Neighborhood SHOPP)",
+    "phone": "347-862-5200",
+    "url": "https://www.nyc.gov/site/dfta/services/ny-connects.page",
+    "note": "Free, unbiased help finding long-term care and support, including home care referrals, caregiver support groups and help applying for benefits. Neighborhood SHOPP runs NY Connects in the Bronx for NYC Aging. Open Monday to Friday, 9 am to 5 pm, and until 7 pm on Wednesdays."
+   },
+   {
+    "name": "Aging Connect (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/transportation.page",
+    "note": "NYC Aging's main line (212-AGING-NYC). Ask about rides to essential medical and social service appointments for residents 60 and older who cannot use public transit, and about other older adult centers near your parent."
+   },
+   {
+    "name": "HIICAP Medicare counseling (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page",
+    "note": "Free, confidential help with Medicare Parts A, B, C and D, Medigap, EPIC, the Medicare Savings Program and Extra Help. Call Aging Connect to reach a counselor."
+   },
+   {
+    "name": "DSS OneNumber (NYC Human Resources Administration)",
+    "phone": "718-557-1399",
+    "url": "https://www.nyc.gov/site/hra/about/contact.page",
+    "note": "One number for HRA programs. Press 2 for SNAP only, press 3 for Medicaid, press 4 for housing or rent help, or press 5 for help because of a disability."
+   }
+  ],
+  "sources": [
+   [
+    "BronxWorks: Older Adult Centers",
+    "https://bronxworks.org/our-services/services-for-older-adults/older-adult-centers"
+   ],
+   [
+    "NYC Aging: Farmers Market Nutrition Program 2025 Bronx site list",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/about/fmnp/FMNP_2025_Masterlist_Webpage_Bronx.pdf"
+   ],
+   [
+    "NYPL: Tremont Library",
+    "https://www.nypl.org/locations/tremont"
+   ],
+   [
+    "NYC Landmarks Preservation Commission: Tremont Branch designation (March 5, 2024)",
+    "https://www.nyc.gov/site/lpc/about/pr2024/lpc-designates-the-tremont-branch-of-the-new-york-public-library-in-the.page"
+   ],
+   [
+    "MTA: Access-A-Ride Paratransit",
+    "https://www.mta.info/accessibility/paratransit"
+   ],
+   [
+    "MTA: Contact Access-A-Ride",
+    "https://www.mta.info/accessibility/access-a-ride/contact"
+   ],
+   [
+    "MTA: Access-A-Ride fare policy",
+    "https://www.mta.info/accessibility/access-a-ride/policies-and-forms/fare-policy"
+   ],
+   [
+    "MTA: Reduced-Fare program",
+    "https://www.mta.info/fares-tolls/subway-bus/reduced-fare"
+   ],
+   [
+    "NYC Aging: NY Connects",
+    "https://www.nyc.gov/site/dfta/services/ny-connects.page"
+   ],
+   [
+    "NYC Aging: Transportation",
+    "https://www.nyc.gov/site/dfta/services/transportation.page"
+   ],
+   [
+    "NYC Aging: Health Insurance Assistance (HIICAP)",
+    "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page"
+   ],
+   [
+    "NYC HRA: Contact HRA",
+    "https://www.nyc.gov/site/hra/about/contact.page"
+   ],
+   [
+    "NYPL: Hours and locations",
+    "https://www.nypl.org/hours/"
+   ]
+  ],
+  "updated": "2026-12-22",
+  "checked": "2026-12-22"
  },
  {
   "slug": "tuckahoe-ny",
@@ -11143,6 +11960,121 @@
   "checked": "2026-11-26"
  },
  {
+  "slug": "upper-nyack-ny",
+  "name": "Upper Nyack",
+  "county": "rockland",
+  "countyName": "Rockland County",
+  "intro": "Upper Nyack is a village in the Town of Clarkstown, with Village Hall at 328 North Broadway, at the corner of Castle Heights Avenue next to the firehouse. Clarkstown runs a senior club named for Upper Nyack that meets Wednesdays in West Nyack, and the closest weekday senior lunch center is on Depew Avenue in neighboring Nyack.",
+  "seniorCenter": {
+   "name": "Nyack Senior Activity Center (Meals on Wheels Rockland)",
+   "address": "90 Depew Avenue, Nyack, NY 10960",
+   "phone": "845-353-1311",
+   "url": "https://mowrockland.org/services/senior-activity-centers/nyack-senior-activity-center/",
+   "notes": "Open Monday to Friday, 10 am to 2 pm, with a lunch menu and activity calendar posted each month. Contributions are voluntary and confidential, and services are not denied to anyone unable or unwilling to give. Menus change with what is available and with dietary needs. To join, fill out the inquiry form on the center's page, or email nyacksac@mowrockland.org."
+  },
+  "transport": {
+   "name": "TRIPS Paratransit (Rockland County)",
+   "phone": "845-364-8747",
+   "url": "https://www.rocklandcountyny.gov/departments/public-transportation/trips-paratransit",
+   "notes": "A county bus service for Rockland residents 60 and older and for residents with disabilities. Regular TRIPS runs 7 am to 7 pm Monday to Friday, with limited Saturday service from 8 am to 5 pm. Seniors apply first with the Regular TRIPS Application for Seniors, from the Office for the Aging, the Department of Public Transportation or the county website. You can also apply in person at Building T of the Dr. Robert L. Yeager Health Center in Pomona, weekdays 9 am to 5 pm. The photo ID card costs $2. For help with the application, the county lists 845-364-2065."
+  },
+  "library": {
+   "name": "Nyack Library",
+   "address": "59 South Broadway, Nyack, NY 10960",
+   "phone": "845-358-3370",
+   "url": "https://nyacklibrary.org/",
+   "notes": "Open Monday to Thursday 10 am to 8 pm, Friday 10 am to 6 pm, Saturday 10 am to 5 pm and Sunday noon to 4 pm. Residents of the Nyack School District with a 10960 ZIP code can get a card; bring a photo ID and proof of address, such as a utility bill. Free Homebound Delivery by mail is offered to residents who can't visit because of illness, disability or age."
+  },
+  "more": [
+   {
+    "name": "Clarkstown senior club (Upper Nyack)",
+    "phone": "845-639-2000",
+    "url": "https://www.clarkstown.gov/recreation/seniors/",
+    "note": "One of nine Clarkstown senior clubs, open to town residents 55 and older. It meets Wednesdays, noon to 3 pm, at St. Francis of Assisi, 128 Parrot Road, West Nyack. A free Clarkstown Senior ID card, good for five years, is needed for town community centers, pools and the Stay Fit program; bring proof of residency to get one. The phone is the town's main line."
+   },
+   {
+    "name": "Village of Upper Nyack, Village Hall",
+    "phone": "845-358-0084",
+    "url": "https://www.uppernyack-ny.us/node/26",
+    "note": "328 North Broadway, Upper Nyack, NY 10960, open Monday to Friday, 9 am to noon, per the county's town and village directory. The Village Assessor and Tax Collector use this number. Village taxes are due in June; state, county and Clarkstown taxes in January; school taxes in September."
+   },
+   {
+    "name": "Town of Clarkstown Assessor",
+    "phone": "845-639-2031",
+    "url": "https://www.clarkstown.gov/assessor/exemption-basics/",
+    "note": "10 Maple Avenue, New City. The senior citizen exemption (form RP-467) is for owners 65 and older with limited income, who have owned the home at least 12 months and live there. It must be renewed each year, and applications are due on or before March 1. Enhanced STAR no longer needs an application to the town; the state reviews eligibility each year."
+   },
+   {
+    "name": "Rockland County NY Connects",
+    "phone": "845-364-3444",
+    "url": "https://www.rocklandcountyny.gov/departments/office-for-the-aging/ny-connects-long-term-services-and-support",
+    "note": "Free help finding home care, caregiver support, respite, home-delivered meals, transportation and health insurance information, run with the county Office for the Aging."
+   },
+   {
+    "name": "Rockland County Office for the Aging",
+    "phone": "845-364-2110",
+    "url": "https://www.rocklandcountyny.gov/departments/office-for-the-aging/information-and-assistance",
+    "note": "Information and assistance for older adults and their families. The county also lists 845-364-2100."
+   }
+  ],
+  "sources": [
+   [
+    "NY.gov: Rockland County municipalities",
+    "https://www.ny.gov/counties/rockland"
+   ],
+   [
+    "Village of Upper Nyack: village information",
+    "https://www.uppernyack-ny.us/node/26"
+   ],
+   [
+    "Rockland County: Town and Village Government Offices directory (updated July 2, 2026)",
+    "https://www.rocklandcountyny.gov/home/showpublisheddocument/8858/639186051262000000"
+   ],
+   [
+    "Town of Clarkstown: Senior Citizens",
+    "https://www.clarkstown.gov/recreation/seniors/"
+   ],
+   [
+    "Town of Clarkstown: Exemption Basics",
+    "https://www.clarkstown.gov/assessor/exemption-basics/"
+   ],
+   [
+    "Nyack Senior Activity Center (Meals on Wheels Rockland)",
+    "https://mowrockland.org/services/senior-activity-centers/nyack-senior-activity-center/"
+   ],
+   [
+    "Nyack Library: Using your library",
+    "https://nyacklibrary.org/using-your-library/"
+   ],
+   [
+    "Nyack Library: Library card and borrowing rules",
+    "https://nyacklibrary.org/policies/library-card-and-borrowing-rules/"
+   ],
+   [
+    "Rockland County: TRIPS Paratransit",
+    "https://www.rocklandcountyny.gov/departments/public-transportation/trips-paratransit"
+   ],
+   [
+    "Rockland County: How to Apply for Regular TRIPS Service",
+    "https://www.rocklandcountyny.gov/departments/public-transportation/trips-paratransit/how-to-apply-for-regular-trips-service"
+   ],
+   [
+    "Rockland County Office for the Aging: Transportation",
+    "https://www.rocklandcountyny.gov/departments/office-for-the-aging/transportation"
+   ],
+   [
+    "Rockland County: NY Connects",
+    "https://www.rocklandcountyny.gov/departments/office-for-the-aging/ny-connects-long-term-services-and-support"
+   ],
+   [
+    "Rockland County Office for the Aging: Information and Assistance",
+    "https://www.rocklandcountyny.gov/departments/office-for-the-aging/information-and-assistance"
+   ]
+  ],
+  "updated": "2026-12-22",
+  "checked": "2026-12-22"
+ },
+ {
   "slug": "upper-west-side-manhattan-ny",
   "name": "Upper West Side",
   "county": "manhattan",
@@ -11335,7 +12267,7 @@
    "address": "121 West Nyack Road, Nanuet, NY 10954",
    "phone": "845-624-6334",
    "url": "https://mowrockland.org/services/senior-activity-centers/clarkstown-pearl-river-senior-activity-center/",
-   "notes": "Open Monday to Friday, 10 am to 2 pm. Free to join for any Rockland resident 60 and older who is able to take part. Lunch is made daily, with kosher, therapeutic and mechanically altered choices. The suggested donation is $4 a day for lunch and $2 a day for a ride, and no one is turned away for not giving. Centers close on holidays and bad weather days. To join, call the center to set up a visit, then fill out a registration packet. The center's page also has an online interest form."
+   "notes": "Open Monday to Friday, 10 am to 2 pm. Free to join for any Rockland resident 60 and older who is able to take part. Lunch is made daily, with kosher, therapeutic and mechanically altered choices. Contributions are voluntary and confidential, and no one is denied service for not giving; people who report income at or above 185% of the federal poverty level are asked to pay the full cost of the service. Centers close on holidays and bad weather days. To join, call the center to set up a visit, then fill out a registration packet. The center's page also has an online interest form."
   },
   "transport": {
    "name": "Clarkstown Mini Trans",
@@ -11434,7 +12366,7 @@
     "https://rocklandcountyny.gov/departments/public-transportation/trips-paratransit/how-to-apply-for-regular-trips-service"
    ]
   ],
-  "updated": "2026-12-12",
+  "updated": "2026-12-22",
   "checked": "2026-12-12"
  },
  {
@@ -12062,7 +12994,7 @@
    "address": "89 Hudson Ave, Haverstraw, NY",
    "phone": "845-947-8005",
    "url": "https://mowrockland.org/services/senior-activity-centers/haverstraw-senior-activity-center/",
-   "notes": "Free to join for Rockland residents 60 and older. Open Monday to Friday, 10 am to 2 pm, and closed on holidays and bad weather days. Lunch is made daily, with kosher, therapeutic and mechanically altered choices. The suggested donation is $4 for lunch and $2 for a ride, and no one is refused service for not giving. Call or fill out the center's online form to join."
+   "notes": "Free to join for Rockland residents 60 and older. Open Monday to Friday, 10 am to 2 pm, and closed on holidays and bad weather days. Lunch is made daily, with kosher, therapeutic and mechanically altered choices. Contributions are voluntary and confidential, and no one is denied service for not giving; people who report income at or above 185% of the federal poverty level are asked to pay the full cost of the service. Call or fill out the center's online form to join."
   },
   "transport": {
    "name": "TRIPS Paratransit (Rockland County)",
@@ -12126,7 +13058,7 @@
    ]
   ],
   "checked": "2026-11-25",
-  "updated": "2026-11-25"
+  "updated": "2026-12-22"
  },
  {
   "slug": "west-nyack-ny",

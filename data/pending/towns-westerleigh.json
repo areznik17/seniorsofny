@@ -1,0 +1,132 @@
+[
+ {
+  "slug": "westerleigh-staten-island-ny",
+  "name": "Westerleigh",
+  "county": "staten-island",
+  "countyName": "Staten Island (Richmond County)",
+  "intro": "Westerleigh is a North Shore neighborhood in Staten Island's 10314 ZIP code. Staten Island Friendship Clubs runs the Todt Hill Older Adult Center on Schmidts Lane, and the JCC of Staten Island runs the Bernikow center on Manor Road. The Todt Hill-Westerleigh Library on Victory Boulevard carries the neighborhood's name and has free parking.",
+  "seniorCenter": {
+   "name": "Todt Hill Older Adult Center (Staten Island Friendship Clubs)",
+   "address": "184 Schmidts Lane, Staten Island, NY 10314",
+   "phone": "718-698-7979",
+   "url": "https://www.statenislandfriendshipclubs.com/todt-hill-center.html",
+   "notes": "Run by Staten Island Friendship Clubs under contract with NYC Aging. Open Monday to Friday, 8 am to 4 pm. Breakfast is served at 8:30 am and lunch at noon, cooked fresh on site, with grab-and-go meals for pickup. The clubs offer door-to-door transportation and welcome members at any of their five locations. NYC Aging older adult center membership is free for New Yorkers 60 and older."
+  },
+  "transport": {
+   "name": "Access-A-Ride (MTA paratransit)",
+   "phone": "877-337-2017",
+   "url": "https://www.mta.info/accessibility/access-a-ride",
+   "notes": "Shared-ride service for people whose disabilities keep them from using buses or the subway. It runs 24 hours a day, seven days a week, including holidays, in all five boroughs. The fare is the same as the full bus and subway fare, paid in exact change, and an authorized personal care attendant rides free. Press 2 to book, change or cancel a trip one to two days ahead (agents 7 am to 5 pm, every day), or press 4 for eligibility, applications and appeals (9 am to 5 pm, Monday to Friday). Anyone 65 or older can also get the MTA Reduced Fare: $1.50 a ride on local and Select Bus Service buses, the subway and the Staten Island Railway, and $3.60 on express buses except weekday peak hours (6 to 10 am and 3 to 7 pm)."
+  },
+  "library": {
+   "name": "Todt Hill-Westerleigh Library",
+   "address": "2550 Victory Boulevard, Staten Island, NY 10314",
+   "phone": "718-494-1642",
+   "url": "https://www.nypl.org/locations/todt-hill-westerleigh",
+   "notes": "Fully accessible, with free parking. Open Monday to Thursday, 10 am to 7 pm, and Friday and Saturday, 10 am to 5 pm; closed Sunday. Near the Staten Island Expressway. Ask about Shelf Help, where librarians pick five books for a reader and send them to the branch for pickup. The New York Public Library no longer charges late fines."
+  },
+  "more": [
+   {
+    "name": "NY Connects Staten Island (Community Agency for Senior Citizens)",
+    "phone": "718-489-3954",
+    "url": "https://cascsiny.org/ny-connects-staten-island/",
+    "note": "Free help finding home care, caregiver support, respite, home delivered meals, transportation, health insurance and help applying for benefits, with interpreters through a language line. Open Monday to Friday, 9 am to 5 pm, and until 7 pm on Tuesdays. Walk-ins are welcome weekdays, 9 am to 5 pm, at 120 Stuyvesant Place, Suite 409, Staten Island, NY 10301."
+   },
+   {
+    "name": "Bernikow Older Adult Center (JCC of Staten Island)",
+    "phone": "718-517-7445",
+    "url": "https://sijcc.org/older-adult-centers",
+    "note": "An NYC Aging funded center at 1466 Manor Road, Staten Island, NY 10314, part of the JCC's three-center network with meal programs and transportation between locations."
+   },
+   {
+    "name": "Senior Citizen Homeowners' Exemption (NYC Department of Finance)",
+    "phone": "311",
+    "url": "https://www.nyc.gov/site/finance/property/landlords-sche.page",
+    "note": "Cuts the assessed value of the home by 5% to 50% when all owners are 65 or older (spouses or siblings need only one) and combined income is $58,399 or less. Apply or renew online by March 15 for the tax year that starts July 1, and renew every two years. Call 311 for help."
+   },
+   {
+    "name": "Aging Connect: rides for older adults (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/transportation.page",
+    "note": "NYC Aging arranges rides to essential medical and social service appointments for residents 60 and older who lack transportation or cannot use public transit. Call Aging Connect to ask for a ride or to find an older adult center."
+   },
+   {
+    "name": "HIICAP Medicare counseling on Staten Island (CASC)",
+    "phone": "718-981-6226",
+    "url": "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page",
+    "note": "Free, confidential help with Medicare Parts A, B, C and D, Medigap, EPIC, the Medicare Savings Program and Extra Help. NYC Aging lists the Community Agency for Senior Citizens, 120 Stuyvesant Place, Suite 409, as the Staten Island HIICAP site. You can also reach a counselor through Aging Connect at 212-244-6469."
+   }
+  ],
+  "sources": [
+   [
+    "NYC Aging: Older Adult Centers",
+    "https://www.nyc.gov/site/dfta/services/older-adult-center.page"
+   ],
+   [
+    "NYC Council: Department for the Aging Air Conditioner Report (Staten Island center addresses)",
+    "https://council.nyc.gov/budget/wp-content/uploads/sites/54/2026/09/Department-for-the-Aging-Air-Conditioner-Report-1.pdf"
+   ],
+   [
+    "NYC Aging: Staten Island older adult centers list",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/about/Staten-Island-CLEAN-2.pdf"
+   ],
+   [
+    "Staten Island Friendship Clubs",
+    "https://www.statenislandfriendshipclubs.com/"
+   ],
+   [
+    "Staten Island Friendship Clubs: Todt Hill Center",
+    "https://www.statenislandfriendshipclubs.com/todt-hill-center.html"
+   ],
+   [
+    "JCC of Staten Island: Older Adult Centers",
+    "https://sijcc.org/older-adult-centers"
+   ],
+   [
+    "NYPL: Todt Hill-Westerleigh Library",
+    "https://www.nypl.org/locations/todt-hill-westerleigh"
+   ],
+   [
+    "NYPL: Location Finder",
+    "https://www.nypl.org/locations"
+   ],
+   [
+    "NYC Department of Finance: Senior Citizen Homeowners' Exemption",
+    "https://www.nyc.gov/site/finance/property/landlords-sche.page"
+   ],
+   [
+    "MTA: Access-A-Ride Paratransit Service",
+    "https://www.mta.info/accessibility/access-a-ride"
+   ],
+   [
+    "MTA: Access-A-Ride, contact us and learn more",
+    "https://www.mta.info/accessibility/access-a-ride/welcome-to-access-a-ride-paratransit-service"
+   ],
+   [
+    "MTA: Access-A-Ride fare policy",
+    "https://www.mta.info/accessibility/access-a-ride/policies-and-forms/fare-policy"
+   ],
+   [
+    "MTA: Reduced-Fare program",
+    "https://www.mta.info/fares-tolls/subway-bus/reduced-fare"
+   ],
+   [
+    "CASC: NY Connects Staten Island",
+    "https://cascsiny.org/ny-connects-staten-island/"
+   ],
+   [
+    "NYC Aging: Transportation",
+    "https://www.nyc.gov/site/dfta/services/transportation.page"
+   ],
+   [
+    "NYC Aging: Health Insurance Assistance (HIICAP)",
+    "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page"
+   ],
+   [
+    "NYC Aging: HIICAP and community sites listing",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/services/HIICAP-Resource-MIPPA-Sites.pdf"
+   ]
+  ],
+  "updated": "2026-12-22"
+ }
+]
