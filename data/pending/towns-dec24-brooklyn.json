@@ -1,0 +1,362 @@
+[
+ {
+  "slug": "bay-ridge-brooklyn-ny",
+  "name": "Bay Ridge",
+  "county": "brooklyn",
+  "countyName": "Brooklyn (Kings County)",
+  "intro": "Bay Ridge is in southwest Brooklyn on the Narrows, where the 58-acre Shore Road Park looks out on the Verrazzano-Narrows Bridge. Bay Ridge Center runs a free center for New Yorkers 60 and older at 15 Bay Ridge Avenue, a short walk from Owl's Head Park, and the Bay Ridge Library on Ridge Boulevard at 73rd Street has served the area since 1960.",
+  "seniorCenter": {
+   "name": "Bay Ridge Center",
+   "address": "15 Bay Ridge Avenue, Brooklyn, NY 11220",
+   "phone": "718-748-0650",
+   "url": "https://www.bayridgecenter.org/",
+   "notes": "Membership is free for New York City residents 60 and older. Open Monday to Friday, 8:30 am to 4:30 pm. Lunch is served at noon, with takeaway pickup from 10:30 to 11:30 am; NYC Aging suggests a $2 contribution per meal, and all contributions are voluntary and confidential. Members can use a gym, take art and tech classes and get help from social services staff. The center also delivers meals to homebound older adults (call the main number). Members who live in 11209 or 11220 can book the center's free door-to-door van, with a suggested $2 donation, at 929-553-1935."
+  },
+  "transport": {
+   "name": "Access-A-Ride (MTA paratransit)",
+   "phone": "877-337-2017",
+   "url": "https://www.mta.info/accessibility/paratransit",
+   "notes": "Paratransit service for people whose disabilities keep them from using buses or the subway. It runs 24 hours a day, seven days a week, including holidays, in all five boroughs. The fare is the same as the full subway and bus fare, paid to the driver in exact change. A personal care attendant rides free when PCA is noted on the rider's Access-A-Ride ID card. Press 2 to book a trip one to two days ahead (agents 7 am to 5 pm, every day), or press 4 for eligibility and applications (9 am to 5 pm, Monday to Friday). Anyone 65 or older can also get the MTA Reduced Fare, $1.50 a ride on the subway and local buses, and can usually get the Reduced-Fare OMNY card the same day by signing up in person."
+  },
+  "library": {
+   "name": "Bay Ridge Library",
+   "address": "7223 Ridge Boulevard, Brooklyn, NY 11209",
+   "phone": "718-748-5709",
+   "url": "https://www.bklynlibrary.org/locations/bay-ridge",
+   "notes": "At Ridge Boulevard and 73rd Street. Open since 1960 and one of Brooklyn Public Library's 10 busiest branches for visitors, borrowing and programs. Fully accessible. Has meeting rooms, print on demand and notary service by appointment. Check the branch page for this week's hours."
+  },
+  "more": [
+   {
+    "name": "NY Connects Brooklyn (PSS)",
+    "phone": "718-671-6200",
+    "url": "https://www.nyc.gov/site/dfta/services/ny-connects.page",
+    "note": "Free, unbiased help finding long-term care and support, including home care referrals, caregiver support groups and help applying for benefits. PSS runs NY Connects in Brooklyn for NYC Aging. Open weekdays from 9 am to 5 pm, and until 7 pm on Mondays."
+   },
+   {
+    "name": "Bay Ridge Connects (Bay Ridge Center)",
+    "phone": "718-333-5782",
+    "url": "https://www.bayridgecenter.org/",
+    "note": "Bay Ridge Center's second site, at 7609 3rd Avenue. NYC Aging lists it as a program for residents of its service area only. It offers in-person programs, benefits help, to-go meals, a backyard and book borrowing."
+   },
+   {
+    "name": "Aging Connect (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/transportation.page",
+    "note": "NYC Aging's main line (212-AGING-NYC). Ask about rides to essential medical and social service appointments for residents 60 and older who cannot use public transit, and about other older adult centers near your parent."
+   },
+   {
+    "name": "HIICAP Medicare counseling (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page",
+    "note": "Free, confidential help with Medicare Parts A, B, C and D, Medigap, EPIC, the Medicare Savings Program and Extra Help. Call Aging Connect to reach a counselor."
+   },
+   {
+    "name": "DSS OneNumber (NYC Human Resources Administration)",
+    "phone": "718-557-1399",
+    "url": "https://www.nyc.gov/site/hra/about/contact.page",
+    "note": "One number for HRA programs. Press 2 for SNAP only, press 3 for Medicaid, press 4 for housing or rent help, or press 5 for help because of a disability."
+   }
+  ],
+  "sources": [
+   [
+    "Bay Ridge Center",
+    "https://www.bayridgecenter.org/"
+   ],
+   [
+    "Bay Ridge Center: Contact us",
+    "https://www.bayridgecenter.org/contact-us"
+   ],
+   [
+    "Bay Ridge Center: Nutrition and meals",
+    "https://www.bayridgecenter.org/nutrition-and-meals"
+   ],
+   [
+    "Bay Ridge Center: Transportation",
+    "https://www.bayridgecenter.org/transportation"
+   ],
+   [
+    "NYC Aging: Brooklyn older adult programs list",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/about/Brooklyn-List-CLEAN-2.pdf"
+   ],
+   [
+    "NYC Aging: Farmers Market Nutrition Program 2025 Brooklyn site list",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/about/fmnp/FMNP_2025_Masterlist_Webpage_Brooklyn.pdf"
+   ],
+   [
+    "Brooklyn Public Library: Bay Ridge Library",
+    "https://www.bklynlibrary.org/locations/bay-ridge"
+   ],
+   [
+    "NYC Parks: Shore Park and Parkway",
+    "https://www.nycgovparks.org/parks/shore-park-and-parkway/highlights"
+   ],
+   [
+    "MTA: Access-A-Ride Paratransit",
+    "https://www.mta.info/accessibility/paratransit"
+   ],
+   [
+    "MTA: Contact Access-A-Ride",
+    "https://www.mta.info/accessibility/access-a-ride/contact"
+   ],
+   [
+    "MTA: Access-A-Ride fare policy",
+    "https://www.mta.info/accessibility/access-a-ride/policies-and-forms/fare-policy"
+   ],
+   [
+    "MTA: Reduced-Fare program",
+    "https://www.mta.info/fares-tolls/subway-bus/reduced-fare"
+   ],
+   [
+    "NYC Aging: NY Connects",
+    "https://www.nyc.gov/site/dfta/services/ny-connects.page"
+   ],
+   [
+    "NYC Aging: Transportation",
+    "https://www.nyc.gov/site/dfta/services/transportation.page"
+   ],
+   [
+    "NYC Aging: Health Insurance Assistance (HIICAP)",
+    "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page"
+   ],
+   [
+    "NYC HRA: Contact HRA",
+    "https://www.nyc.gov/site/hra/about/contact.page"
+   ],
+   [
+    "PSS: PSS grows in Brooklyn with NY Connects contract",
+    "https://pssusa.org/pss-grows-in-brooklyn-with-1-5-million-contract-from-ny-connects/"
+   ]
+  ],
+  "updated": "2026-12-24"
+ },
+ {
+  "slug": "park-slope-brooklyn-ny",
+  "name": "Park Slope",
+  "county": "brooklyn",
+  "countyName": "Brooklyn (Kings County)",
+  "intro": "Park Slope runs along the western edge of Prospect Park, which is open every day from 6 am to 1 am. Heights and Hills runs the free Park Slope Center for Successful Aging on 7th Street just off 7th Avenue, and the Park Slope Library has been in its Carnegie building on 6th Avenue since 1906.",
+  "seniorCenter": {
+   "name": "Park Slope Center for Successful Aging (Heights and Hills)",
+   "address": "463A 7th Street, Brooklyn, NY 11215",
+   "phone": "718-832-3726",
+   "url": "https://www.heightsandhills.org/programs/park-slope-center-for-successful-aging/",
+   "notes": "Programs and services are free for adults 60 and older. Open Monday to Friday, 9 am to 5 pm. Lunch is served weekdays from noon to 1 pm, with a suggested donation of $1.75, and the monthly menu includes vegetarian choices. Offers fitness classes (some also on Zoom), educational and cultural programs, and games. The site is fully accessible."
+  },
+  "transport": {
+   "name": "Access-A-Ride (MTA paratransit)",
+   "phone": "877-337-2017",
+   "url": "https://www.mta.info/accessibility/paratransit",
+   "notes": "Paratransit service for people whose disabilities keep them from using buses or the subway. It runs 24 hours a day, seven days a week, including holidays, in all five boroughs. The fare is the same as the full subway and bus fare, paid to the driver in exact change. A personal care attendant rides free when PCA is noted on the rider's Access-A-Ride ID card. Press 2 to book a trip one to two days ahead (agents 7 am to 5 pm, every day), or press 4 for eligibility and applications (9 am to 5 pm, Monday to Friday). Anyone 65 or older can also get the MTA Reduced Fare, $1.50 a ride on the subway and local buses, and can usually get the Reduced-Fare OMNY card the same day by signing up in person."
+  },
+  "library": {
+   "name": "Park Slope Library",
+   "address": "431 6th Avenue, Brooklyn, NY 11215",
+   "phone": "718-832-1853",
+   "url": "https://www.bklynlibrary.org/locations/park-slope",
+   "notes": "Known as the Prospect branch until 1975. Its Carnegie-funded building opened here in 1906, with stained glass archways, a vaulted stained glass ceiling and two tiled fireplaces. Fully accessible. Check the branch page for this week's hours."
+  },
+  "more": [
+   {
+    "name": "NY Connects Brooklyn (PSS)",
+    "phone": "718-671-6200",
+    "url": "https://www.nyc.gov/site/dfta/services/ny-connects.page",
+    "note": "Free, unbiased help finding long-term care and support, including home care referrals, caregiver support groups and help applying for benefits. PSS runs NY Connects in Brooklyn for NYC Aging. Open weekdays from 9 am to 5 pm, and until 7 pm on Mondays."
+   },
+   {
+    "name": "Aging Connect (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/transportation.page",
+    "note": "NYC Aging's main line (212-AGING-NYC). Ask about rides to essential medical and social service appointments for residents 60 and older who cannot use public transit, and about other older adult centers near your parent."
+   },
+   {
+    "name": "HIICAP Medicare counseling (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page",
+    "note": "Free, confidential help with Medicare Parts A, B, C and D, Medigap, EPIC, the Medicare Savings Program and Extra Help. Call Aging Connect to reach a counselor."
+   },
+   {
+    "name": "DSS OneNumber (NYC Human Resources Administration)",
+    "phone": "718-557-1399",
+    "url": "https://www.nyc.gov/site/hra/about/contact.page",
+    "note": "One number for HRA programs. Press 2 for SNAP only, press 3 for Medicaid, press 4 for housing or rent help, or press 5 for help because of a disability."
+   }
+  ],
+  "places": [
+   {
+    "name": "Prospect Park",
+    "note": "Park Slope's front yard, open daily from 6 am to 1 am; playgrounds close at 9 pm. The Prospect Park Alliance website has a map of restroom locations."
+   }
+  ],
+  "sources": [
+   [
+    "Heights and Hills: Park Slope Center for Successful Aging",
+    "https://www.heightsandhills.org/programs/park-slope-center-for-successful-aging/"
+   ],
+   [
+    "NYC Aging: Brooklyn older adult programs list",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/about/Brooklyn-List-CLEAN-2.pdf"
+   ],
+   [
+    "NYC Aging: Farmers Market Nutrition Program 2025 Brooklyn site list",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/about/fmnp/FMNP_2025_Masterlist_Webpage_Brooklyn.pdf"
+   ],
+   [
+    "Brooklyn Public Library: Park Slope Library",
+    "https://www.bklynlibrary.org/locations/park-slope"
+   ],
+   [
+    "Prospect Park Alliance: General information",
+    "https://www.prospectpark.org/?p=6666"
+   ],
+   [
+    "MTA: Access-A-Ride Paratransit",
+    "https://www.mta.info/accessibility/paratransit"
+   ],
+   [
+    "MTA: Contact Access-A-Ride",
+    "https://www.mta.info/accessibility/access-a-ride/contact"
+   ],
+   [
+    "MTA: Access-A-Ride fare policy",
+    "https://www.mta.info/accessibility/access-a-ride/policies-and-forms/fare-policy"
+   ],
+   [
+    "MTA: Reduced-Fare program",
+    "https://www.mta.info/fares-tolls/subway-bus/reduced-fare"
+   ],
+   [
+    "NYC Aging: NY Connects",
+    "https://www.nyc.gov/site/dfta/services/ny-connects.page"
+   ],
+   [
+    "NYC Aging: Transportation",
+    "https://www.nyc.gov/site/dfta/services/transportation.page"
+   ],
+   [
+    "NYC Aging: Health Insurance Assistance (HIICAP)",
+    "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page"
+   ],
+   [
+    "NYC HRA: Contact HRA",
+    "https://www.nyc.gov/site/hra/about/contact.page"
+   ],
+   [
+    "PSS: PSS grows in Brooklyn with NY Connects contract",
+    "https://pssusa.org/pss-grows-in-brooklyn-with-1-5-million-contract-from-ny-connects/"
+   ]
+  ],
+  "updated": "2026-12-24"
+ },
+ {
+  "slug": "sheepshead-bay-brooklyn-ny",
+  "name": "Sheepshead Bay",
+  "county": "brooklyn",
+  "countyName": "Brooklyn (Kings County)",
+  "intro": "Sheepshead Bay is in southern Brooklyn, along the bay of the same name. JCCGCI runs the Jay Harama Older Adult Center on Ocean Avenue, with dance programs, ESL classes and a computer lab, and the Sheepshead Bay Library has stood at East 14th Street and Avenue Z since 1963.",
+  "seniorCenter": {
+   "name": "Jay Harama Older Adult Center (JCCGCI)",
+   "address": "2600 Ocean Avenue, Brooklyn, NY 11229",
+   "phone": "718-891-1110",
+   "url": "https://www.jccgci.org/programs/older-adult-services/older-adult-centers/",
+   "notes": "Open Monday to Thursday, 8 am to 4 pm, and Friday, 8 am to 3 pm. Known for frequent dance programs, holiday celebrations and monthly birthday parties. Offers art classes such as Chinese sketching, needlepoint, quilting and crocheting, a computer lab and English as a second language classes. JCCGCI centers also run health screenings, fall prevention training and monthly trips. Call the center to ask about lunch and how to sign up."
+  },
+  "transport": {
+   "name": "Access-A-Ride (MTA paratransit)",
+   "phone": "877-337-2017",
+   "url": "https://www.mta.info/accessibility/paratransit",
+   "notes": "Paratransit service for people whose disabilities keep them from using buses or the subway. It runs 24 hours a day, seven days a week, including holidays, in all five boroughs. The fare is the same as the full subway and bus fare, paid to the driver in exact change. A personal care attendant rides free when PCA is noted on the rider's Access-A-Ride ID card. Press 2 to book a trip one to two days ahead (agents 7 am to 5 pm, every day), or press 4 for eligibility and applications (9 am to 5 pm, Monday to Friday). Anyone 65 or older can also get the MTA Reduced Fare, $1.50 a ride on the subway and local buses, and can usually get the Reduced-Fare OMNY card the same day by signing up in person."
+  },
+  "library": {
+   "name": "Sheepshead Bay Library",
+   "address": "2636 East 14th Street, Brooklyn, NY 11235",
+   "phone": "718-368-1815",
+   "url": "https://www.bklynlibrary.org/locations/sheepshead-bay",
+   "notes": "At East 14th Street and Avenue Z. The branch first opened in 1903, and this is its fourth home, in use since 1963. Brooklyn Public Library lists this building as not accessible; for a parent who uses a wheelchair or walker, the Kings Bay Library at 3650 Nostrand Avenue near Avenue W (718-368-1709) is fully accessible. Check the branch page for this week's hours."
+  },
+  "more": [
+   {
+    "name": "NY Connects Brooklyn (PSS)",
+    "phone": "718-671-6200",
+    "url": "https://www.nyc.gov/site/dfta/services/ny-connects.page",
+    "note": "Free, unbiased help finding long-term care and support, including home care referrals, caregiver support groups and help applying for benefits. PSS runs NY Connects in Brooklyn for NYC Aging. Open weekdays from 9 am to 5 pm, and until 7 pm on Mondays."
+   },
+   {
+    "name": "Aging Connect (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/transportation.page",
+    "note": "NYC Aging's main line (212-AGING-NYC). Ask about rides to essential medical and social service appointments for residents 60 and older who cannot use public transit, and about other older adult centers near your parent."
+   },
+   {
+    "name": "HIICAP Medicare counseling (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page",
+    "note": "Free, confidential help with Medicare Parts A, B, C and D, Medigap, EPIC, the Medicare Savings Program and Extra Help. Call Aging Connect to reach a counselor."
+   },
+   {
+    "name": "DSS OneNumber (NYC Human Resources Administration)",
+    "phone": "718-557-1399",
+    "url": "https://www.nyc.gov/site/hra/about/contact.page",
+    "note": "One number for HRA programs. Press 2 for SNAP only, press 3 for Medicaid, press 4 for housing or rent help, or press 5 for help because of a disability."
+   }
+  ],
+  "sources": [
+   [
+    "JCCGCI: Older Adult Centers",
+    "https://www.jccgci.org/programs/older-adult-services/older-adult-centers/"
+   ],
+   [
+    "NYC Aging: Brooklyn older adult programs list",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/about/Brooklyn-List-CLEAN-2.pdf"
+   ],
+   [
+    "NYC Aging: Farmers Market Nutrition Program 2025 Brooklyn site list",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/about/fmnp/FMNP_2025_Masterlist_Webpage_Brooklyn.pdf"
+   ],
+   [
+    "Brooklyn Public Library: Sheepshead Bay Library",
+    "https://www.bklynlibrary.org/locations/sheepshead-bay"
+   ],
+   [
+    "Brooklyn Public Library: Kings Bay Library",
+    "https://www.bklynlibrary.org/locations/kings-bay"
+   ],
+   [
+    "MTA: Access-A-Ride Paratransit",
+    "https://www.mta.info/accessibility/paratransit"
+   ],
+   [
+    "MTA: Contact Access-A-Ride",
+    "https://www.mta.info/accessibility/access-a-ride/contact"
+   ],
+   [
+    "MTA: Access-A-Ride fare policy",
+    "https://www.mta.info/accessibility/access-a-ride/policies-and-forms/fare-policy"
+   ],
+   [
+    "MTA: Reduced-Fare program",
+    "https://www.mta.info/fares-tolls/subway-bus/reduced-fare"
+   ],
+   [
+    "NYC Aging: NY Connects",
+    "https://www.nyc.gov/site/dfta/services/ny-connects.page"
+   ],
+   [
+    "NYC Aging: Transportation",
+    "https://www.nyc.gov/site/dfta/services/transportation.page"
+   ],
+   [
+    "NYC Aging: Health Insurance Assistance (HIICAP)",
+    "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page"
+   ],
+   [
+    "NYC HRA: Contact HRA",
+    "https://www.nyc.gov/site/hra/about/contact.page"
+   ],
+   [
+    "PSS: PSS grows in Brooklyn with NY Connects contract",
+    "https://pssusa.org/pss-grows-in-brooklyn-with-1-5-million-contract-from-ny-connects/"
+   ]
+  ],
+  "updated": "2026-12-24"
+ }
+]

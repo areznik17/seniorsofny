@@ -1,0 +1,362 @@
+[
+ {
+  "slug": "astoria-queens-ny",
+  "name": "Astoria",
+  "county": "queens",
+  "countyName": "Queens (Queens County)",
+  "intro": "Astoria is in northwest Queens on the East River, where 56-acre Astoria Park runs from south of the Triborough Bridge to north of the Hell Gate Bridge. Catholic Charities runs the Peter J. DellaMonica Older Adult Center on 31st Road, and the Steinway Library on 31st Street serves the north end of the neighborhood near Ditmars Boulevard.",
+  "seniorCenter": {
+   "name": "CCNS Peter J. DellaMonica Older Adult Center (Catholic Charities Brooklyn and Queens)",
+   "address": "23-11 31st Road, Astoria, NY 11106",
+   "phone": "718-626-1500",
+   "url": "https://www.ccbq.org/older-adult-centers/dellamonica-steinway-older-adult-center/",
+   "notes": "Funded by NYC Aging and open Monday to Friday, 8 am to 4 pm. NYC Aging older adult centers are free to join for New Yorkers 60 and older. Lunch is served on weekdays at noon. The monthly calendar mixes tai chi, line dancing, dance cardio, chair stretch, watercolor and beginner painting, puzzles, leisure games and Smart Device Basics, with talks such as an elder abuse workshop and a public transportation presentation (July 2026 calendar). The schedule changes, so call or check the center page for this month's calendar and menu."
+  },
+  "transport": {
+   "name": "Access-A-Ride (MTA paratransit)",
+   "phone": "877-337-2017",
+   "url": "https://www.mta.info/accessibility/paratransit",
+   "notes": "Paratransit service for people whose disabilities keep them from using buses or the subway. It runs 24 hours a day, seven days a week, including holidays, in all five boroughs. The fare is the same as the full subway and bus fare, paid to the driver in exact change. A personal care attendant rides free when PCA is noted on the rider's Access-A-Ride ID card. Press 2 to book a trip one to two days ahead (agents 7 am to 5 pm, every day), or press 4 for eligibility and applications (9 am to 5 pm, Monday to Friday). Anyone 65 or older can also get the MTA Reduced Fare, $1.50 a ride on the subway and local buses, and can usually get the Reduced-Fare OMNY card the same day by signing up in person."
+  },
+  "library": {
+   "name": "Steinway Library",
+   "address": "21-45 31st Street, Astoria, NY 11105",
+   "phone": "718-728-1965",
+   "url": "https://www.queenslibrary.org/about-us/locations/steinway",
+   "notes": "A Queens Public Library branch on 31st Street. The Q69 bus stops at Ditmars Boulevard. Free Wi-Fi, free computers, classes and remote printing, and the branch Wi-Fi reaches up to 450 feet outside the building even when it is closed. Closed Sundays. Check the branch page for this week's hours."
+  },
+  "more": [
+   {
+    "name": "NY Connects Queens (Selfhelp Community Services)",
+    "phone": "718-559-4400",
+    "url": "https://www.nyc.gov/site/dfta/services/ny-connects.page",
+    "note": "Free, unbiased help finding long-term care and support, at home or in a nursing home or other residential setting, including home care referrals, caregiver support groups and help applying for benefits. Selfhelp Community Services runs NY Connects in Queens for NYC Aging. Open Monday to Friday, 9 am to 5 pm, and until 7 pm on Thursdays."
+   },
+   {
+    "name": "Aging Connect (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/transportation.page",
+    "note": "NYC Aging's main line (212-AGING-NYC). Ask about rides to essential medical and social service appointments for residents 60 and older who cannot use public transit, and about other older adult centers near your parent."
+   },
+   {
+    "name": "HIICAP Medicare counseling (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page",
+    "note": "Free, confidential help with Medicare Parts A, B, C and D, Medigap, EPIC, the Medicare Savings Program and Extra Help. Call Aging Connect to reach a counselor."
+   },
+   {
+    "name": "DSS OneNumber (NYC Human Resources Administration)",
+    "phone": "718-557-1399",
+    "url": "https://www.nyc.gov/site/hra/about/contact.page",
+    "note": "One number for HRA programs. Press 2 for SNAP only, press 3 for Medicaid, press 4 for housing or rent help, or press 5 for help because of a disability."
+   }
+  ],
+  "places": [
+   {
+    "name": "Astoria Park",
+    "note": "56 acres along the East River, from south of the Triborough Bridge to north of the Hell Gate Bridge, with views of the Midtown Manhattan skyline to the south. Its pool opened on July 4, 1936, and hosted the U.S. Olympic swimming and diving trials in 1936 and 1964."
+   }
+  ],
+  "sources": [
+   [
+    "Catholic Charities Brooklyn and Queens: Peter J. DellaMonica Older Adult Center",
+    "https://www.ccbq.org/older-adult-centers/dellamonica-steinway-older-adult-center/"
+   ],
+   [
+    "CCNS Peter J. DellaMonica OAC: July 2026 calendar",
+    "https://www.ccbq.org/wp-content/uploads/2026/07/July-2026-CCNS-Peter-J.-DellaMonica-OAC-Newsletter-2-compressed.pdf"
+   ],
+   [
+    "NYC Aging: Farmers Market Nutrition Program 2025 Queens site list",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/about/fmnp/FMNP_2025_Masterlist_Queens.pdf"
+   ],
+   [
+    "NYC Council: NYC Aging Older Adult Center Utilization Report (2025)",
+    "https://council.nyc.gov/budget/wp-content/uploads/sites/54/2026/06/Department-for-the-Aging-Older-Adult-Center-Utilization-Report.pdf"
+   ],
+   [
+    "Queens Public Library: Steinway",
+    "https://www.queenslibrary.org/about-us/locations/steinway"
+   ],
+   [
+    "Queens Public Library: Locations (addresses and phones)",
+    "https://queenslibrary.org/index.php/about-us/locations"
+   ],
+   [
+    "NYC Parks: Astoria Park history",
+    "https://www.nycgovparks.org/parks/astoria-park/history"
+   ],
+   [
+    "MTA: Access-A-Ride Paratransit",
+    "https://www.mta.info/accessibility/paratransit"
+   ],
+   [
+    "MTA: Contact Access-A-Ride",
+    "https://www.mta.info/accessibility/access-a-ride/contact"
+   ],
+   [
+    "MTA: Access-A-Ride fare policy",
+    "https://www.mta.info/accessibility/access-a-ride/policies-and-forms/fare-policy"
+   ],
+   [
+    "MTA: Reduced-Fare program",
+    "https://www.mta.info/fares-tolls/subway-bus/reduced-fare"
+   ],
+   [
+    "NYC Aging: NY Connects",
+    "https://www.nyc.gov/site/dfta/services/ny-connects.page"
+   ],
+   [
+    "NYC Aging: Older Adult Centers",
+    "https://www.nyc.gov/site/dfta/services/older-adult-center.page"
+   ],
+   [
+    "NYC Aging: Transportation",
+    "https://www.nyc.gov/site/dfta/services/transportation.page"
+   ],
+   [
+    "NYC Aging: Health Insurance Assistance (HIICAP)",
+    "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page"
+   ],
+   [
+    "NYC HRA: Contact HRA",
+    "https://www.nyc.gov/site/hra/about/contact.page"
+   ]
+  ],
+  "updated": "2026-12-24"
+ },
+ {
+  "slug": "flushing-queens-ny",
+  "name": "Flushing",
+  "county": "queens",
+  "countyName": "Queens (Queens County)",
+  "intro": "Flushing is in north central Queens, and its downtown library and the Queens Botanical Garden are both on Main Street. Selfhelp, which also runs NY Connects for all of Queens, operates the Benjamin Rosenthal-Prince Street Innovative Older Adult Center on Kissena Boulevard, with staff who speak English and Chinese.",
+  "seniorCenter": {
+   "name": "Benjamin Rosenthal-Prince Street Innovative Older Adult Center (Selfhelp Community Services)",
+   "address": "45-25 Kissena Boulevard, Flushing, NY 11355",
+   "phone": "718-886-5777",
+   "url": "https://selfhelp.net/older-adult-centers",
+   "notes": "Open to New Yorkers 60 and older, and NYC Aging older adult centers are free to join. Open Monday to Friday, 8:30 am to 4 pm; Selfhelp's page also lists Saturday hours, so call to confirm. Staff speak English and Chinese. The center offers arts and cultural programs, technology classes, exercise, health and nutrition programs, mental health and fire safety workshops, social services and a food pantry. Members of Selfhelp's Latimer Gardens Older Adult Center have been meeting here since May 18, 2026, while that center is temporarily relocated."
+  },
+  "transport": {
+   "name": "Access-A-Ride (MTA paratransit)",
+   "phone": "877-337-2017",
+   "url": "https://www.mta.info/accessibility/paratransit",
+   "notes": "Paratransit service for people whose disabilities keep them from using buses or the subway. It runs 24 hours a day, seven days a week, including holidays, in all five boroughs. The fare is the same as the full subway and bus fare, paid to the driver in exact change. A personal care attendant rides free when PCA is noted on the rider's Access-A-Ride ID card. Press 2 to book a trip one to two days ahead (agents 7 am to 5 pm, every day), or press 4 for eligibility and applications (9 am to 5 pm, Monday to Friday). Anyone 65 or older can also get the MTA Reduced Fare, $1.50 a ride on the subway and local buses, and can usually get the Reduced-Fare OMNY card the same day by signing up in person."
+  },
+  "library": {
+   "name": "Flushing Library",
+   "address": "41-17 Main Street, Flushing, NY 11355",
+   "phone": "718-661-1200",
+   "url": "https://www.queenslibrary.org/about-us/locations/flushing",
+   "notes": "Queens Public Library's downtown Flushing branch, on Main Street. Open seven days a week, with free Wi-Fi, free computers, classes, programs and remote printing. Check the branch page for this week's hours."
+  },
+  "more": [
+   {
+    "name": "NY Connects Queens (Selfhelp Community Services)",
+    "phone": "718-559-4400",
+    "url": "https://www.nyc.gov/site/dfta/services/ny-connects.page",
+    "note": "Free, unbiased help finding long-term care and support, at home or in a nursing home or other residential setting, including home care referrals, caregiver support groups and help applying for benefits. Selfhelp Community Services runs NY Connects in Queens for NYC Aging. Open Monday to Friday, 9 am to 5 pm, and until 7 pm on Thursdays."
+   },
+   {
+    "name": "Aging Connect (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/transportation.page",
+    "note": "NYC Aging's main line (212-AGING-NYC). Ask about rides to essential medical and social service appointments for residents 60 and older who cannot use public transit, and about other older adult centers near your parent."
+   },
+   {
+    "name": "HIICAP Medicare counseling (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page",
+    "note": "Free, confidential help with Medicare Parts A, B, C and D, Medigap, EPIC, the Medicare Savings Program and Extra Help. Call Aging Connect to reach a counselor."
+   },
+   {
+    "name": "DSS OneNumber (NYC Human Resources Administration)",
+    "phone": "718-557-1399",
+    "url": "https://www.nyc.gov/site/hra/about/contact.page",
+    "note": "One number for HRA programs. Press 2 for SNAP only, press 3 for Medicaid, press 4 for housing or rent help, or press 5 for help because of a disability."
+   }
+  ],
+  "places": [
+   {
+    "name": "Queens Botanical Garden",
+    "note": "43-50 Main Street, Flushing (718-886-3800). Open Tuesday to Sunday and closed Mondays except legal holidays; closed Thanksgiving, Christmas Day and New Year's Day. Admission is $4 for seniors 62 and older and for people with disabilities. Entry is free on Wednesday afternoons and Sunday mornings during set hours, which can be suspended on special event days, so check the garden's hours page before you go."
+   }
+  ],
+  "sources": [
+   [
+    "Selfhelp: Older Adult Centers",
+    "https://selfhelp.net/older-adult-centers"
+   ],
+   [
+    "NYC Aging: Farmers Market Nutrition Program 2025 Queens site list",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/about/fmnp/FMNP_2025_Masterlist_Queens.pdf"
+   ],
+   [
+    "Queens Public Library: Flushing",
+    "https://www.queenslibrary.org/about-us/locations/flushing"
+   ],
+   [
+    "Queens Public Library: Locations (addresses and phones)",
+    "https://queenslibrary.org/index.php/about-us/locations"
+   ],
+   [
+    "Queens Botanical Garden: Hours and Admission",
+    "https://queensbotanical.org/hours_admission/"
+   ],
+   [
+    "MTA: Access-A-Ride Paratransit",
+    "https://www.mta.info/accessibility/paratransit"
+   ],
+   [
+    "MTA: Contact Access-A-Ride",
+    "https://www.mta.info/accessibility/access-a-ride/contact"
+   ],
+   [
+    "MTA: Access-A-Ride fare policy",
+    "https://www.mta.info/accessibility/access-a-ride/policies-and-forms/fare-policy"
+   ],
+   [
+    "MTA: Reduced-Fare program",
+    "https://www.mta.info/fares-tolls/subway-bus/reduced-fare"
+   ],
+   [
+    "NYC Aging: NY Connects",
+    "https://www.nyc.gov/site/dfta/services/ny-connects.page"
+   ],
+   [
+    "NYC Aging: Older Adult Centers",
+    "https://www.nyc.gov/site/dfta/services/older-adult-center.page"
+   ],
+   [
+    "NYC Aging: Transportation",
+    "https://www.nyc.gov/site/dfta/services/transportation.page"
+   ],
+   [
+    "NYC Aging: Health Insurance Assistance (HIICAP)",
+    "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page"
+   ],
+   [
+    "NYC HRA: Contact HRA",
+    "https://www.nyc.gov/site/hra/about/contact.page"
+   ]
+  ],
+  "updated": "2026-12-24"
+ },
+ {
+  "slug": "yorkville-manhattan-ny",
+  "name": "Yorkville",
+  "county": "manhattan",
+  "countyName": "Manhattan (New York County)",
+  "intro": "Yorkville is the part of the Upper East Side east of Third Avenue, roughly from East 79th to East 96th Streets. Goddard Riverside runs the Isaacs Older Adult Center at the Stanley M. Isaacs Neighborhood Center on East 93rd Street, and the Webster Library at York Avenue and East 78th Street was built for what was then a mostly Czech immigrant neighborhood.",
+  "seniorCenter": {
+   "name": "Isaacs Older Adult Center (Stanley M. Isaacs Neighborhood Center, Goddard Riverside)",
+   "address": "415 East 93rd Street, New York, NY 10128",
+   "phone": "212-360-7620",
+   "url": "https://goddard.org/menu-and-activities-stanley-m-isaacs-older-adult-center/",
+   "notes": "Membership is free for New York City residents 60 and older; to sign up, ask the front desk for an appointment or call 212-360-7620, ext. 1101. Weekday lunch has two seatings, at 11:30 am and noon, with sign-in from 11:15. The suggested contribution is $1.50 for members 60 and older; guests under 60 must pay $3. The weekly schedule includes chair yoga, Walk with Ease, barre basics, line dancing, salsa, knitting and crocheting, sewing, Mandarin to English ESL, American Sign Language, self defense, billiards and dominoes, plus a social work walk-in clinic. Isaacs also delivers Meals on Wheels, seven meals a week, to homebound older adults on the East Side. Closed December 25, 2026 and January 1, 2027."
+  },
+  "transport": {
+   "name": "Access-A-Ride (MTA paratransit)",
+   "phone": "877-337-2017",
+   "url": "https://www.mta.info/accessibility/paratransit",
+   "notes": "Paratransit service for people whose disabilities keep them from using buses or the subway. It runs 24 hours a day, seven days a week, including holidays, in all five boroughs. The fare is the same as the full subway and bus fare, paid to the driver in exact change. A personal care attendant rides free when PCA is noted on the rider's Access-A-Ride ID card. Press 2 to book a trip one to two days ahead (agents 7 am to 5 pm, every day), or press 4 for eligibility and applications (9 am to 5 pm, Monday to Friday). Anyone 65 or older can also get the MTA Reduced Fare, $1.50 a ride on the subway and local buses, and can usually get the Reduced-Fare OMNY card the same day by signing up in person."
+  },
+  "library": {
+   "name": "Webster Library",
+   "address": "1465 York Avenue, New York, NY 10075",
+   "phone": "212-288-5049",
+   "url": "https://www.nypl.org/about/locations/webster",
+   "notes": "At York Avenue and East 78th Street, at the south edge of Yorkville. Fully accessible. Named for Charles B. Webster, who gave the branch its first building on East 76th Street. The York Avenue building, designed by Babb, Cook and Willard, was paid for with funds Andrew Carnegie donated to New York. Check the branch page for this week's hours."
+  },
+  "more": [
+   {
+    "name": "NY Connects Manhattan (Hudson Guild)",
+    "phone": "212-966-9852",
+    "url": "https://www.nyc.gov/site/dfta/services/ny-connects.page",
+    "note": "Free, unbiased help finding long-term care and support, at home or in a nursing home or other residential setting, including home care referrals, caregiver support groups and help applying for benefits. Hudson Guild runs NY Connects in Manhattan for NYC Aging. Open 9 am to 5 pm on Monday, Tuesday, Thursday and Friday, and 9 am to 7 pm on Wednesday."
+   },
+   {
+    "name": "Aging Connect (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/transportation.page",
+    "note": "NYC Aging's main line (212-AGING-NYC). Ask about rides to essential medical and social service appointments for residents 60 and older who cannot use public transit, and about other older adult centers near your parent."
+   },
+   {
+    "name": "HIICAP Medicare counseling (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page",
+    "note": "Free, confidential help with Medicare Parts A, B, C and D, Medigap, EPIC, the Medicare Savings Program and Extra Help. Call Aging Connect to reach a counselor."
+   },
+   {
+    "name": "DSS OneNumber (NYC Human Resources Administration)",
+    "phone": "718-557-1399",
+    "url": "https://www.nyc.gov/site/hra/about/contact.page",
+    "note": "One number for HRA programs. Press 2 for SNAP only, press 3 for Medicaid, press 4 for housing or rent help, or press 5 for help because of a disability."
+   }
+  ],
+  "sources": [
+   [
+    "Goddard Riverside: Stanley M. Isaacs Older Adult Center menu and activities",
+    "https://goddard.org/menu-and-activities-stanley-m-isaacs-older-adult-center/"
+   ],
+   [
+    "Isaacs Center: Older Adult Services",
+    "https://isaacscenter.org/senior-services"
+   ],
+   [
+    "NYC City Record: NYC Aging award, Older Adult Center Services, Stanley Isaacs NSC/Holmes Older Adult Center (Jan 29, 2025)",
+    "https://a856-cityrecord.nyc.gov/RequestDetail/20250123007"
+   ],
+   [
+    "NYC Council: NYC Aging Older Adult Center Utilization Report (2025)",
+    "https://council.nyc.gov/budget/wp-content/uploads/sites/54/2026/06/Department-for-the-Aging-Older-Adult-Center-Utilization-Report.pdf"
+   ],
+   [
+    "NYPL: About the Webster Library",
+    "https://www.nypl.org/about/locations/webster"
+   ],
+   [
+    "NYPL: Location finder",
+    "https://nypl.org/locations?os="
+   ],
+   [
+    "MTA: Access-A-Ride Paratransit",
+    "https://www.mta.info/accessibility/paratransit"
+   ],
+   [
+    "MTA: Contact Access-A-Ride",
+    "https://www.mta.info/accessibility/access-a-ride/contact"
+   ],
+   [
+    "MTA: Access-A-Ride fare policy",
+    "https://www.mta.info/accessibility/access-a-ride/policies-and-forms/fare-policy"
+   ],
+   [
+    "MTA: Reduced-Fare program",
+    "https://www.mta.info/fares-tolls/subway-bus/reduced-fare"
+   ],
+   [
+    "NYC Aging: NY Connects",
+    "https://www.nyc.gov/site/dfta/services/ny-connects.page"
+   ],
+   [
+    "NYC Aging: Older Adult Centers",
+    "https://www.nyc.gov/site/dfta/services/older-adult-center.page"
+   ],
+   [
+    "NYC Aging: Transportation",
+    "https://www.nyc.gov/site/dfta/services/transportation.page"
+   ],
+   [
+    "NYC Aging: Health Insurance Assistance (HIICAP)",
+    "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page"
+   ],
+   [
+    "NYC HRA: Contact HRA",
+    "https://www.nyc.gov/site/hra/about/contact.page"
+   ]
+  ],
+  "updated": "2026-12-24"
+ }
+]

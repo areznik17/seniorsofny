@@ -1,0 +1,153 @@
+[
+ {
+  "slug": "castle-hill-bronx-ny",
+  "name": "Castle Hill",
+  "county": "bronx",
+  "countyName": "The Bronx (Bronx County)",
+  "intro": "Castle Hill is in the southeast Bronx, along Castle Hill Avenue, with Pugsley Creek Park and Castle Hill Park at its southern tip. The YMCA runs the Glebe Senior Center at the Castle Hill YMCA at the top of the avenue, and while the Castle Hill Library is under a city renovation, the nearest open branch is Westchester Square Library on Glebe Avenue.",
+  "seniorCenter": {
+   "name": "YMCA Glebe Senior Center (Castle Hill YMCA)",
+   "address": "2 Castle Hill Avenue, Bronx, NY 10473",
+   "phone": "718-829-1564",
+   "url": "https://ymcanyc.org/node/4471",
+   "notes": "Listed by NYC Aging. Open Monday to Friday, 9:30 am to 3:30 pm, with hot lunches. Activities include arts and crafts, knitting, computer classes, nutrition workshops, billiards, bingo, field trips and holiday parties, and there are chances to volunteer. Farther down the avenue, the Kips Bay Boys & Girls Club runs the Castle Hill Senior Center at 625 Castle Hill Avenue, open Monday to Friday, 8 am to 4 pm. It takes members 60 and older (59 with proof of disability), registration is free, and it serves breakfast and lunch. Bring proof of age, an emergency contact and your medical history and list of medications to sign up. Its web page gives no phone number, so stop by or ask NY Connects for help reaching it."
+  },
+  "transport": {
+   "name": "Access-A-Ride (MTA paratransit)",
+   "phone": "877-337-2017",
+   "url": "https://www.mta.info/accessibility/paratransit",
+   "notes": "Paratransit service for people whose disabilities keep them from using buses or the subway. It runs 24 hours a day, seven days a week, including holidays, in all five boroughs. The fare is the same as the full subway and bus fare, paid to the driver in exact change. A personal care attendant rides free when PCA is noted on the rider's Access-A-Ride ID card. Press 2 to book a trip one to two days ahead (agents 7 am to 5 pm, every day), or press 4 for eligibility and applications (9 am to 5 pm, Monday to Friday). Anyone 65 or older can also get the MTA Reduced Fare, $1.50 a ride on the subway and local buses, and can usually get the Reduced-Fare OMNY card the same day by signing up in person."
+  },
+  "library": {
+   "name": "Westchester Square Library",
+   "address": "2521 Glebe Avenue, Bronx, NY 10461",
+   "phone": "718-863-0436",
+   "url": "https://www.nypl.org/locations/westchester-square",
+   "notes": "The nearest open NYPL branch for Castle Hill, on Glebe Avenue north of the neighborhood. NYPL has listed this older building as not accessible to wheelchairs, so call ahead if your parent uses a wheelchair or walker. The city plans a new, fully accessible Westchester Square branch at 5 Westchester Square Avenue, and NYPL and the NYC Department of Design and Construction say the current branch stays open during that work. The Castle Hill Library at 947 Castle Hill Avenue is getting a $17 million city renovation that began December 8, 2025; the city expects it to finish in summer 2027 and NYPL lists spring 2027. A Bronx Times report says the Castle Hill branch is closed during the work. Check the branch page for this week's hours."
+  },
+  "more": [
+   {
+    "name": "NY Connects Bronx (Neighborhood SHOPP)",
+    "phone": "347-862-5200",
+    "url": "https://www.nyc.gov/site/dfta/services/ny-connects.page",
+    "note": "Free, unbiased help finding long-term care and support, including home care referrals, caregiver support groups and help applying for benefits. Neighborhood SHOPP runs NY Connects in the Bronx for NYC Aging. Open Monday to Friday, 9 am to 5 pm, and until 7 pm on Wednesdays."
+   },
+   {
+    "name": "Aging Connect (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/transportation.page",
+    "note": "NYC Aging's main line (212-AGING-NYC). Ask about rides to essential medical and social service appointments for residents 60 and older who cannot use public transit, and about other older adult centers near your parent."
+   },
+   {
+    "name": "HIICAP Medicare counseling (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page",
+    "note": "Free, confidential help with Medicare Parts A, B, C and D, Medigap, EPIC, the Medicare Savings Program and Extra Help. Call Aging Connect to reach a counselor."
+   },
+   {
+    "name": "DSS OneNumber (NYC Human Resources Administration)",
+    "phone": "718-557-1399",
+    "url": "https://www.nyc.gov/site/hra/about/contact.page",
+    "note": "One number for HRA programs. Press 2 for SNAP only, press 3 for Medicaid, press 4 for housing or rent help, or press 5 for help because of a disability."
+   }
+  ],
+  "places": [
+   {
+    "name": "Pugsley Creek Park and Castle Hill Park (Wappinger Trail)",
+    "note": "A 1.2 mile trail through woods and salt marsh, with a boardwalk over Pugsley Creek and views of the Whitestone and Throgs Neck bridges. It starts at the park entrance at Stephens and O'Brien avenues. At the south end of Olmsted Avenue, about six benches sit in a semicircle under maples, and the Castle Hill Scenic Lookout at the southern tip of Castle Hill Park looks over the marsh. NYC Parks lists no restrooms on the trail page, so plan for a natural trail."
+   }
+  ],
+  "sources": [
+   [
+    "YMCA of Greater New York: Castle Hill YMCA (Glebe Senior Center)",
+    "https://ymcanyc.org/node/4471"
+   ],
+   [
+    "YMCA of Greater New York: Castle Hill YMCA location",
+    "https://ymcanyc.org/locations/castle-hill-ymca"
+   ],
+   [
+    "NYC Aging: Farmers Market Nutrition Program 2025 Bronx site list",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/about/fmnp/FMNP_2025_Masterlist_Webpage_Bronx.pdf"
+   ],
+   [
+    "NYC Aging: Bronx older adult center directory",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/about/BRONX-CLEAN-2.pdf"
+   ],
+   [
+    "Kips Bay Boys & Girls Club: Castle Hill Senior Center",
+    "https://www.kipsbay.org/castlehillcenter"
+   ],
+   [
+    "NYC Aging: Older Adult Centers",
+    "https://www.nyc.gov/site/dfta/services/older-adult-center.page"
+   ],
+   [
+    "NYPL: Westchester Square Library",
+    "https://www.nypl.org/locations/westchester-square"
+   ],
+   [
+    "Bronx Community Board 10: libraries (addresses and phones)",
+    "https://www.nyc.gov/html/bxcb10/downloads/pdf/LIBRARIES.pdf"
+   ],
+   [
+    "NYC DDC and NYPL: Westchester Square Library presentation to Bronx Community Board 10 (January 14, 2026)",
+    "https://www.nyc.gov/assets/bronxcb10/downloads/pdf/presentations/Westchester-Sq-Library-DDC-NYPL-Presentation-1.14.26.pdf"
+   ],
+   [
+    "NYPL: Capital projects",
+    "https://www.nypl.org/about/capital-projects"
+   ],
+   [
+    "NYC Department of Design and Construction: Castle Hill Library renovation groundbreaking (December 8, 2025)",
+    "https://www.nyc.gov/site/ddc/about/press-releases/2025/pr-120825-CastleHillLibrary.page"
+   ],
+   [
+    "Bronx Times: Officials break ground on $17 million renovations to Castle Hill Library (news report, used only for the closure)",
+    "https://www.bxtimes.com/renovations-castle-hill-library/"
+   ],
+   [
+    "NYC Parks: Wappinger Trail, Pugsley Creek and Castle Hill Parks",
+    "https://www.nycgovparks.org/park-features/hiking/pugsley-creek-park"
+   ],
+   [
+    "NYC Parks: Pugsley Creek Park",
+    "https://www.nycgovparks.org/parks/X088"
+   ],
+   [
+    "MTA: Access-A-Ride Paratransit",
+    "https://www.mta.info/accessibility/paratransit"
+   ],
+   [
+    "MTA: Contact Access-A-Ride",
+    "https://www.mta.info/accessibility/access-a-ride/contact"
+   ],
+   [
+    "MTA: Access-A-Ride fare policy",
+    "https://www.mta.info/accessibility/access-a-ride/policies-and-forms/fare-policy"
+   ],
+   [
+    "MTA: Reduced-Fare program",
+    "https://www.mta.info/fares-tolls/subway-bus/reduced-fare"
+   ],
+   [
+    "NYC Aging: NY Connects",
+    "https://www.nyc.gov/site/dfta/services/ny-connects.page"
+   ],
+   [
+    "NYC Aging: Transportation",
+    "https://www.nyc.gov/site/dfta/services/transportation.page"
+   ],
+   [
+    "NYC Aging: Health Insurance Assistance (HIICAP)",
+    "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page"
+   ],
+   [
+    "NYC HRA: Contact HRA",
+    "https://www.nyc.gov/site/hra/about/contact.page"
+   ]
+  ],
+  "updated": "2026-12-24",
+  "checked": "2026-12-24"
+ }
+]
