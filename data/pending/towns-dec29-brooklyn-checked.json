@@ -1,0 +1,548 @@
+[
+ {
+  "slug": "williamsburg-brooklyn-ny",
+  "name": "Williamsburg",
+  "county": "brooklyn",
+  "countyName": "Brooklyn (Kings County)",
+  "intro": "Williamsburg sits on the East River, where the seven-acre Marsha P. Johnson State Park looks across to the Manhattan skyline. Catholic Charities runs the Northside Older Adult Center at 179 North 6th Street, which marked its 50th anniversary in June 2025, and the Williamsburgh Library on Division Avenue was built in 1903 with Andrew Carnegie's money.",
+  "seniorCenter": {
+   "name": "Northside Older Adult Center (Catholic Charities Brooklyn and Queens)",
+   "address": "179 North 6th Street, Brooklyn, NY 11211",
+   "phone": "718-387-2316",
+   "url": "https://www.ccbq.org/senior-centers/northside-senior-center",
+   "notes": "Open Monday to Friday, 8 am to 4 pm. NYC Aging lists it as an older adult center. In June 2025 the center opened a new elevator, paid for with a $365,000 New York City grant, so programs on its other floors could run again. At that time Catholic Charities listed classes in painting, gardening, crocheting, photography, music and dancing, a yearly painting exhibition, and a social worker who helps with Social Security, Medicaid, Medicare, food stamps and housing. The center posts its monthly activity calendar and lunch menu on its web page. The newsletter is not online; call 718-769-3579 to ask for it. Catholic Charities says its older adult centers offer meals, exercise and healthy-aging programs, benefits counseling, computer classes, cultural events, trips and transportation for people 60 and older; call to ask which of these run at this center."
+  },
+  "transport": {
+   "name": "Access-A-Ride (MTA paratransit)",
+   "phone": "877-337-2017",
+   "url": "https://www.mta.info/accessibility/paratransit",
+   "notes": "Paratransit service for people whose disabilities keep them from using buses or the subway. It runs 24 hours a day, seven days a week, including holidays, in all five boroughs. The fare is the same as the full subway and bus fare, paid to the driver in exact change. A personal care attendant rides free when PCA is noted on the rider's Access-A-Ride ID card. Press 2 to book a trip one to two days ahead (agents 7 am to 5 pm, every day), or press 4 for eligibility and applications (9 am to 5 pm, Monday to Friday). Anyone 65 or older can also get the MTA Reduced Fare, $1.50 a ride on the subway and local buses, and can usually get the Reduced-Fare OMNY card the same day by signing up in person."
+  },
+  "library": {
+   "name": "Williamsburgh Library",
+   "address": "240 Division Avenue, Brooklyn, NY 11211",
+   "phone": "718-302-3485",
+   "url": "https://www.bklynlibrary.org/locations/williamsburgh",
+   "notes": "At Division Avenue and Marcy Avenue. Built in 1903, it is one of 21 branches the library built with money from Andrew Carnegie, and at 26,000 square feet one of the borough's largest. Its two wings spread from a center atrium like an open book, and it became a New York City landmark in 2006. Fully accessible. Has meeting rooms and notary service by appointment. Check the branch page for this week's hours."
+  },
+  "more": [
+   {
+    "name": "NY Connects Brooklyn (PSS)",
+    "phone": "718-671-6200",
+    "url": "https://www.nyc.gov/site/dfta/services/ny-connects.page",
+    "note": "Free, objective help finding long-term care and support, including home care referrals, caregiver support groups and help applying for benefits. PSS runs NY Connects in Brooklyn for NYC Aging. Call for hours."
+   },
+   {
+    "name": "JASA Williamsburg Older Adult Center",
+    "phone": "718-388-6865",
+    "url": "https://jasa.org/services/older-adult-centers",
+    "note": "A second NYC Aging older adult center in the neighborhood, at 202 Graham Avenue (11206), run by JASA for adults 60 and older. Grab-and-go meals are offered. JASA says schedules and menus vary by site, so call the center for this month's calendar."
+   },
+   {
+    "name": "Aging Connect (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/transportation.page",
+    "note": "NYC Aging's main line (212-AGING-NYC). Ask about rides to essential medical and social service appointments for residents 60 and older who cannot use public transit, and about other older adult centers near your parent."
+   },
+   {
+    "name": "HIICAP Medicare counseling (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page",
+    "note": "Free, confidential help with Medicare Parts A, B, C and D, Medigap, EPIC, the Medicare Savings Program and Extra Help. Call Aging Connect to reach a counselor."
+   },
+   {
+    "name": "DSS OneNumber (NYC Human Resources Administration)",
+    "phone": "718-557-1399",
+    "url": "https://www.nyc.gov/site/hra/about/contact.page",
+    "note": "One number for HRA programs. Press 2 for SNAP only, press 3 for Medicaid, press 4 for housing or rent help, or press 5 for help because of a disability."
+   }
+  ],
+  "places": [
+   {
+    "name": "Marsha P. Johnson State Park",
+    "note": "A seven-acre state park on the East River at 90 Kent Avenue (11249), with views of the Manhattan skyline. Open 7 am to 10 pm daily and free to enter. There is no parking inside the park, only street parking nearby. Park office 718-782-2731."
+   }
+  ],
+  "sources": [
+   [
+    "NYC Aging: Brooklyn older adult programs list",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/about/Brooklyn-List-CLEAN-2.pdf"
+   ],
+   [
+    "Catholic Charities Brooklyn and Queens: Older Adult Services 2026",
+    "https://www.ccbq.org/wp-content/uploads/2026/02/CCBQ-Older-Adult-Services-2026_v2.pdf"
+   ],
+   [
+    "Catholic Charities: Northside Older Adult Center",
+    "https://www.ccbq.org/senior-centers/northside-senior-center"
+   ],
+   [
+    "Catholic Charities: Northside Older Adult Center elevator ribbon cutting and 50th anniversary",
+    "https://www.ccbq.org/the-catholic-charities-northside-older-adult-center-in-brooklyn-celebrated-its-elevator-ribbon-cutting-ceremony-50th-anniversary/"
+   ],
+   [
+    "JASA: Older Adult Centers",
+    "https://jasa.org/services/older-adult-centers"
+   ],
+   [
+    "Brooklyn Public Library: Williamsburgh Library",
+    "https://www.bklynlibrary.org/locations/williamsburgh"
+   ],
+   [
+    "Brooklyn Public Library: The Williamsburgh Branch",
+    "https://www.bklynlibrary.org/blog/2025/03/03/potw-williamsburgh-branch"
+   ],
+   [
+    "NYS Parks: Marsha P. Johnson State Park",
+    "https://parks.ny.gov/visit/state-parks/marsha-p-johnson-state-park-east-river-state-park"
+   ],
+   [
+    "Brooklyn Public Library: Closings and branches under renovation",
+    "https://bklynlibrary.org/locations/closings"
+   ],
+   [
+    "MTA: Access-A-Ride Paratransit",
+    "https://www.mta.info/accessibility/paratransit"
+   ],
+   [
+    "MTA: Contact Access-A-Ride",
+    "https://www.mta.info/accessibility/access-a-ride/contact"
+   ],
+   [
+    "MTA: Access-A-Ride fare policy",
+    "https://www.mta.info/accessibility/access-a-ride/policies-and-forms/fare-policy"
+   ],
+   [
+    "MTA: Reduced-Fare program",
+    "https://www.mta.info/fares-tolls/subway-bus/reduced-fare"
+   ],
+   [
+    "NYC Aging: NY Connects",
+    "https://www.nyc.gov/site/dfta/services/ny-connects.page"
+   ],
+   [
+    "NYC Aging: Transportation",
+    "https://www.nyc.gov/site/dfta/services/transportation.page"
+   ],
+   [
+    "NYC Aging: Health Insurance Assistance (HIICAP)",
+    "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page"
+   ],
+   [
+    "NYC HRA: Contact HRA",
+    "https://www.nyc.gov/site/hra/about/contact.page"
+   ],
+   [
+    "PSS: PSS grows in Brooklyn with NY Connects contract",
+    "https://pssusa.org/pss-grows-in-brooklyn-with-1-5-million-contract-from-ny-connects/"
+   ]
+  ],
+  "updated": "2026-12-29",
+  "checked": "2026-12-29"
+ },
+ {
+  "slug": "greenpoint-brooklyn-ny",
+  "name": "Greenpoint",
+  "county": "brooklyn",
+  "countyName": "Brooklyn (Kings County)",
+  "intro": "In Greenpoint, Leonard Street links the Pete McGuinness Older Adult Center at number 715 with the Greenpoint Library at Norman Avenue. The library opened in a new building in October 2020 as the Greenpoint Library and Environmental Education Center, with a rooftop garden watered from a rain cistern.",
+  "seniorCenter": {
+   "name": "Pete McGuinness Older Adult Center (Catholic Charities Brooklyn and Queens)",
+   "address": "715 Leonard Street, Brooklyn, NY 11222",
+   "phone": "718-383-1940",
+   "url": "https://www.ccbq.org/older-adult-centers/pete-mcguinness-older-adult-center/",
+   "notes": "Open Monday to Friday, 8 am to 4 pm. NYC Aging lists it as an older adult center. Photos on its page show an emergency preparedness class, a Father's Day event and advisory board meetings. The center posts its monthly activity calendar and lunch menu on its web page. Catholic Charities says its older adult centers offer meals, exercise and healthy-aging programs, benefits counseling, computer classes, cultural events, trips and transportation for people 60 and older; call to ask which of these run at this center."
+  },
+  "transport": {
+   "name": "Access-A-Ride (MTA paratransit)",
+   "phone": "877-337-2017",
+   "url": "https://www.mta.info/accessibility/paratransit",
+   "notes": "Paratransit service for people whose disabilities keep them from using buses or the subway. It runs 24 hours a day, seven days a week, including holidays, in all five boroughs. The fare is the same as the full subway and bus fare, paid to the driver in exact change. A personal care attendant rides free when PCA is noted on the rider's Access-A-Ride ID card. Press 2 to book a trip one to two days ahead (agents 7 am to 5 pm, every day), or press 4 for eligibility and applications (9 am to 5 pm, Monday to Friday). Anyone 65 or older can also get the MTA Reduced Fare, $1.50 a ride on the subway and local buses, and can usually get the Reduced-Fare OMNY card the same day by signing up in person."
+  },
+  "library": {
+   "name": "Greenpoint Library and Environmental Education Center",
+   "address": "107 Norman Avenue, Brooklyn, NY 11222",
+   "phone": "718-389-4394",
+   "url": "https://www.bklynlibrary.org/locations/greenpoint",
+   "notes": "At Norman Avenue and Leonard Street, near the G train and the B24, B43, B48 and B62 buses. The new building opened in October 2020 at more than 15,000 square feet, twice the size of the old branch. It has a rooftop demonstration garden, a second-floor reading garden and windows that mark the solstices and equinoxes. Fully accessible. Offers laptop loans, meeting rooms, printing with pickup and an after-hours book drop, and you can borrow up to three tools at a time from its tool library. Check the branch page for this week's hours."
+  },
+  "more": [
+   {
+    "name": "NY Connects Brooklyn (PSS)",
+    "phone": "718-671-6200",
+    "url": "https://www.nyc.gov/site/dfta/services/ny-connects.page",
+    "note": "Free, objective help finding long-term care and support, including home care referrals, caregiver support groups and help applying for benefits. PSS runs NY Connects in Brooklyn for NYC Aging. Call for hours."
+   },
+   {
+    "name": "Aging Connect (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/transportation.page",
+    "note": "NYC Aging's main line (212-AGING-NYC). Ask about rides to essential medical and social service appointments for residents 60 and older who cannot use public transit, and about other older adult centers near your parent."
+   },
+   {
+    "name": "HIICAP Medicare counseling (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page",
+    "note": "Free, confidential help with Medicare Parts A, B, C and D, Medigap, EPIC, the Medicare Savings Program and Extra Help. Call Aging Connect to reach a counselor."
+   },
+   {
+    "name": "DSS OneNumber (NYC Human Resources Administration)",
+    "phone": "718-557-1399",
+    "url": "https://www.nyc.gov/site/hra/about/contact.page",
+    "note": "One number for HRA programs. Press 2 for SNAP only, press 3 for Medicaid, press 4 for housing or rent help, or press 5 for help because of a disability."
+   }
+  ],
+  "places": [
+   {
+    "name": "McCarren Park",
+    "note": "A city park in Greenpoint and Williamsburg, first called Greenpoint Park and renamed in 1909. Its 1936 pool reopened in 2012, and in 2013 a concrete plaza in the park became northern Brooklyn's first public ice rink. Check NYC Parks for pool and rink seasons and fees."
+   }
+  ],
+  "sources": [
+   [
+    "NYC Aging: Brooklyn older adult programs list",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/about/Brooklyn-List-CLEAN-2.pdf"
+   ],
+   [
+    "Catholic Charities Brooklyn and Queens: Older Adult Services 2026",
+    "https://www.ccbq.org/wp-content/uploads/2026/02/CCBQ-Older-Adult-Services-2026_v2.pdf"
+   ],
+   [
+    "Catholic Charities: Pete McGuinness Older Adult Center",
+    "https://www.ccbq.org/older-adult-centers/pete-mcguinness-older-adult-center/"
+   ],
+   [
+    "Brooklyn Public Library: Greenpoint Library and Environmental Education Center",
+    "https://www.bklynlibrary.org/locations/greenpoint"
+   ],
+   [
+    "Brooklyn Public Library: Greenpoint Library and Environmental Education Center opens to the public",
+    "https://www.bklynlibrary.org/media/press/greenpoint-library-and"
+   ],
+   [
+    "NYC Parks: McCarren Park history",
+    "https://www.nycgovparks.org/parks/mccarren-park/highlights/200"
+   ],
+   [
+    "Brooklyn Public Library: Closings and branches under renovation",
+    "https://bklynlibrary.org/locations/closings"
+   ],
+   [
+    "MTA: Access-A-Ride Paratransit",
+    "https://www.mta.info/accessibility/paratransit"
+   ],
+   [
+    "MTA: Contact Access-A-Ride",
+    "https://www.mta.info/accessibility/access-a-ride/contact"
+   ],
+   [
+    "MTA: Access-A-Ride fare policy",
+    "https://www.mta.info/accessibility/access-a-ride/policies-and-forms/fare-policy"
+   ],
+   [
+    "MTA: Reduced-Fare program",
+    "https://www.mta.info/fares-tolls/subway-bus/reduced-fare"
+   ],
+   [
+    "NYC Aging: NY Connects",
+    "https://www.nyc.gov/site/dfta/services/ny-connects.page"
+   ],
+   [
+    "NYC Aging: Transportation",
+    "https://www.nyc.gov/site/dfta/services/transportation.page"
+   ],
+   [
+    "NYC Aging: Health Insurance Assistance (HIICAP)",
+    "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page"
+   ],
+   [
+    "NYC HRA: Contact HRA",
+    "https://www.nyc.gov/site/hra/about/contact.page"
+   ],
+   [
+    "PSS: PSS grows in Brooklyn with NY Connects contract",
+    "https://pssusa.org/pss-grows-in-brooklyn-with-1-5-million-contract-from-ny-connects/"
+   ]
+  ],
+  "updated": "2026-12-29",
+  "checked": "2026-12-29"
+ },
+ {
+  "slug": "bedford-stuyvesant-brooklyn-ny",
+  "name": "Bedford-Stuyvesant",
+  "county": "brooklyn",
+  "countyName": "Brooklyn (Kings County)",
+  "intro": "Bedford-Stuyvesant (Bed-Stuy) is home to Herbert Von King Park, which the City of Brooklyn bought in 1857 and first named Tompkins Park. Catholic Charities runs the New Age Older Adult Center at 54 MacDonough Street, and the Macon Library on Lewis Avenue still has the fireplaces and oak paneling it opened with in 1907.",
+  "seniorCenter": {
+   "name": "New Age Older Adult Center (Catholic Charities Brooklyn and Queens)",
+   "address": "54 MacDonough Street, Brooklyn, NY 11216",
+   "phone": "929-397-2628",
+   "url": "https://www.ccbq.org/older-adult-centers/new-age-older-adult-center/",
+   "notes": "Open Monday to Friday, 8 am to 4 pm. NYC Aging lists it as an older adult center. Catholic Charities says the center serves lunches and runs activities, workshops and exercise classes, and its page shows a jewelry class. Its web page posts a calendar, lunch menu and newsletter, but on December 29, 2026 the newest ones there were from August 2026, so call for this month's. Catholic Charities says its older adult centers offer meals, exercise and healthy-aging programs, benefits counseling, computer classes, cultural events, trips and transportation for people 60 and older; call to ask which of these run at this center."
+  },
+  "transport": {
+   "name": "Access-A-Ride (MTA paratransit)",
+   "phone": "877-337-2017",
+   "url": "https://www.mta.info/accessibility/paratransit",
+   "notes": "Paratransit service for people whose disabilities keep them from using buses or the subway. It runs 24 hours a day, seven days a week, including holidays, in all five boroughs. The fare is the same as the full subway and bus fare, paid to the driver in exact change. A personal care attendant rides free when PCA is noted on the rider's Access-A-Ride ID card. Press 2 to book a trip one to two days ahead (agents 7 am to 5 pm, every day), or press 4 for eligibility and applications (9 am to 5 pm, Monday to Friday). Anyone 65 or older can also get the MTA Reduced Fare, $1.50 a ride on the subway and local buses, and can usually get the Reduced-Fare OMNY card the same day by signing up in person."
+  },
+  "library": {
+   "name": "Macon Library",
+   "address": "361 Lewis Avenue, Brooklyn, NY 11233",
+   "phone": "718-573-5606",
+   "url": "https://www.bklynlibrary.org/locations/macon",
+   "notes": "At Lewis Avenue and Macon Street. Opened in 1907, this two-story Carnegie branch keeps its original fireplaces, oak paneling, alcoves and wooden benches. It houses the library's African American Heritage Center, with books and materials on African American history and culture. Fully accessible. Offers laptop loans, meeting rooms, printing with pickup and an after-hours book drop. Check the branch page for this week's hours."
+  },
+  "more": [
+   {
+    "name": "NY Connects Brooklyn (PSS)",
+    "phone": "718-671-6200",
+    "url": "https://www.nyc.gov/site/dfta/services/ny-connects.page",
+    "note": "Free, objective help finding long-term care and support, including home care referrals, caregiver support groups and help applying for benefits. PSS runs NY Connects in Brooklyn for NYC Aging. Call for hours."
+   },
+   {
+    "name": "Stuyvesant Heights Older Adult Club (Fort Greene Council)",
+    "phone": "718-230-0824",
+    "url": "https://fortgreenecouncil.org/senior-centers/stuyvesant-heights-older-adult-club",
+    "note": "A second NYC Aging older adult center in the neighborhood, on the lower level of Cornerstone Baptist Church at 562-574 Madison Street (11221), between Lewis and Stuyvesant Avenues. Open Monday to Friday, 9 am to 5 pm. Call for this month's calendar."
+   },
+   {
+    "name": "Aging Connect (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/transportation.page",
+    "note": "NYC Aging's main line (212-AGING-NYC). Ask about rides to essential medical and social service appointments for residents 60 and older who cannot use public transit, and about other older adult centers near your parent."
+   },
+   {
+    "name": "HIICAP Medicare counseling (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page",
+    "note": "Free, confidential help with Medicare Parts A, B, C and D, Medigap, EPIC, the Medicare Savings Program and Extra Help. Call Aging Connect to reach a counselor."
+   },
+   {
+    "name": "DSS OneNumber (NYC Human Resources Administration)",
+    "phone": "718-557-1399",
+    "url": "https://www.nyc.gov/site/hra/about/contact.page",
+    "note": "One number for HRA programs. Press 2 for SNAP only, press 3 for Medicaid, press 4 for housing or rent help, or press 5 for help because of a disability."
+   }
+  ],
+  "places": [
+   {
+    "name": "Herbert Von King Park",
+    "note": "Between Marcy and Tompkins Avenues and Greene and Lafayette Avenues. It has fitness equipment, a baseball field and an outdoor amphitheater with free concerts. Park information 718-965-6567."
+   }
+  ],
+  "sources": [
+   [
+    "NYC Aging: Brooklyn older adult programs list",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/about/Brooklyn-List-CLEAN-2.pdf"
+   ],
+   [
+    "Catholic Charities Brooklyn and Queens: Older Adult Services 2026",
+    "https://www.ccbq.org/wp-content/uploads/2026/02/CCBQ-Older-Adult-Services-2026_v2.pdf"
+   ],
+   [
+    "Catholic Charities: New Age Older Adult Center",
+    "https://www.ccbq.org/older-adult-centers/new-age-older-adult-center/"
+   ],
+   [
+    "Fort Greene Council: Stuyvesant Heights Older Adult Club",
+    "https://fortgreenecouncil.org/senior-centers/stuyvesant-heights-older-adult-club"
+   ],
+   [
+    "Brooklyn Public Library: Macon Library",
+    "https://www.bklynlibrary.org/locations/macon"
+   ],
+   [
+    "NYC Parks: Herbert Von King Park",
+    "https://www.nycgovparks.org/parks/herbert-von-king-park"
+   ],
+   [
+    "NYC Parks: Herbert Von King Park history",
+    "https://www.nycgovparks.org/parks/herbert-von-king-park/history"
+   ],
+   [
+    "Brooklyn Public Library: Closings and branches under renovation",
+    "https://bklynlibrary.org/locations/closings"
+   ],
+   [
+    "MTA: Access-A-Ride Paratransit",
+    "https://www.mta.info/accessibility/paratransit"
+   ],
+   [
+    "MTA: Contact Access-A-Ride",
+    "https://www.mta.info/accessibility/access-a-ride/contact"
+   ],
+   [
+    "MTA: Access-A-Ride fare policy",
+    "https://www.mta.info/accessibility/access-a-ride/policies-and-forms/fare-policy"
+   ],
+   [
+    "MTA: Reduced-Fare program",
+    "https://www.mta.info/fares-tolls/subway-bus/reduced-fare"
+   ],
+   [
+    "NYC Aging: NY Connects",
+    "https://www.nyc.gov/site/dfta/services/ny-connects.page"
+   ],
+   [
+    "NYC Aging: Transportation",
+    "https://www.nyc.gov/site/dfta/services/transportation.page"
+   ],
+   [
+    "NYC Aging: Health Insurance Assistance (HIICAP)",
+    "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page"
+   ],
+   [
+    "NYC HRA: Contact HRA",
+    "https://www.nyc.gov/site/hra/about/contact.page"
+   ],
+   [
+    "PSS: PSS grows in Brooklyn with NY Connects contract",
+    "https://pssusa.org/pss-grows-in-brooklyn-with-1-5-million-contract-from-ny-connects/"
+   ]
+  ],
+  "updated": "2026-12-29",
+  "checked": "2026-12-29"
+ },
+ {
+  "slug": "crown-heights-brooklyn-ny",
+  "name": "Crown Heights",
+  "county": "brooklyn",
+  "countyName": "Brooklyn (Kings County)",
+  "intro": "In Crown Heights, the St. Louis Older Adult Center sits at 230 Kingston Avenue, the avenue that forms the east edge of Brower Park. The Brower Park Library moved into the museum's ground floor in July 2023, with its own entrance on Brooklyn Avenue and an outdoor reading terrace.",
+  "seniorCenter": {
+   "name": "St. Louis Older Adult Center (Catholic Charities Brooklyn and Queens)",
+   "address": "230 Kingston Avenue, Brooklyn, NY 11213",
+   "phone": "718-771-7945",
+   "url": "https://www.ccbq.org/senior-centers/st-louis-senior-center/",
+   "notes": "Open Monday to Friday, 8 am to 4 pm. NYC Aging lists it as an older adult center. The center posts a monthly activity calendar, newsletter and lunch menu on its web page. Catholic Charities says its older adult centers offer meals, exercise and healthy-aging programs, benefits counseling, computer classes, cultural events, trips and transportation for people 60 and older; call to ask which of these run at this center."
+  },
+  "transport": {
+   "name": "Access-A-Ride (MTA paratransit)",
+   "phone": "877-337-2017",
+   "url": "https://www.mta.info/accessibility/paratransit",
+   "notes": "Paratransit service for people whose disabilities keep them from using buses or the subway. It runs 24 hours a day, seven days a week, including holidays, in all five boroughs. The fare is the same as the full subway and bus fare, paid to the driver in exact change. A personal care attendant rides free when PCA is noted on the rider's Access-A-Ride ID card. Press 2 to book a trip one to two days ahead (agents 7 am to 5 pm, every day), or press 4 for eligibility and applications (9 am to 5 pm, Monday to Friday). Anyone 65 or older can also get the MTA Reduced Fare, $1.50 a ride on the subway and local buses, and can usually get the Reduced-Fare OMNY card the same day by signing up in person."
+  },
+  "library": {
+   "name": "Brower Park Library",
+   "address": "155 Brooklyn Avenue, Brooklyn, NY 11213",
+   "phone": "718-230-2227",
+   "url": "https://www.bklynlibrary.org/locations/brower-park",
+   "notes": "On the ground floor of the Brooklyn Children's Museum, with a separate entrance on Brooklyn Avenue. It opened here on July 20, 2023, replacing the old branch a block and a half away. The main reading room has 14-foot ceilings and seats for 24 adults, and there is a 50-person community room and an outdoor reading terrace. Near the 3, A and C trains and the B43, B44, B45 and B65 buses. Fully accessible. Offers laptop loans, meeting rooms and an after-hours book drop. Check the branch page for this week's hours."
+  },
+  "more": [
+   {
+    "name": "NY Connects Brooklyn (PSS)",
+    "phone": "718-671-6200",
+    "url": "https://www.nyc.gov/site/dfta/services/ny-connects.page",
+    "note": "Free, objective help finding long-term care and support, including home care referrals, caregiver support groups and help applying for benefits. PSS runs NY Connects in Brooklyn for NYC Aging. Call for hours."
+   },
+   {
+    "name": "Albany Older Adult Club (Fort Greene Council)",
+    "phone": "718-773-2600",
+    "url": "https://fortgreenecouncil.org/senior-centers/albany-older-adult-club-",
+    "note": "A second NYC Aging older adult center in the neighborhood, at 196 Albany Avenue (11213), between Prospect Place and St. Marks Avenue. Open Monday to Friday, 9 am to 5 pm, with a caseworker on site. Call for this month's calendar."
+   },
+   {
+    "name": "Aging Connect (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/transportation.page",
+    "note": "NYC Aging's main line (212-AGING-NYC). Ask about rides to essential medical and social service appointments for residents 60 and older who cannot use public transit, and about other older adult centers near your parent."
+   },
+   {
+    "name": "HIICAP Medicare counseling (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page",
+    "note": "Free, confidential help with Medicare Parts A, B, C and D, Medigap, EPIC, the Medicare Savings Program and Extra Help. Call Aging Connect to reach a counselor."
+   },
+   {
+    "name": "DSS OneNumber (NYC Human Resources Administration)",
+    "phone": "718-557-1399",
+    "url": "https://www.nyc.gov/site/hra/about/contact.page",
+    "note": "One number for HRA programs. Press 2 for SNAP only, press 3 for Medicaid, press 4 for housing or rent help, or press 5 for help because of a disability."
+   }
+  ],
+  "places": [
+   {
+    "name": "Brower Park",
+    "note": "Between Brooklyn and Kingston Avenues and St. Marks Avenue and Park Place. It has a grassy picnic lawn, a monarch butterfly garden and Shirley Chisholm Circle, dedicated in 2016 to U.S. Congresswoman Shirley Chisholm."
+   }
+  ],
+  "sources": [
+   [
+    "NYC Aging: Brooklyn older adult programs list",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/about/Brooklyn-List-CLEAN-2.pdf"
+   ],
+   [
+    "Catholic Charities Brooklyn and Queens: Older Adult Services 2026",
+    "https://www.ccbq.org/wp-content/uploads/2026/02/CCBQ-Older-Adult-Services-2026_v2.pdf"
+   ],
+   [
+    "Catholic Charities: St. Louis Older Adult Center",
+    "https://www.ccbq.org/senior-centers/st-louis-senior-center/"
+   ],
+   [
+    "Fort Greene Council: Albany Older Adult Club",
+    "https://fortgreenecouncil.org/senior-centers/albany-older-adult-club-"
+   ],
+   [
+    "Brooklyn Public Library: Brower Park Library",
+    "https://www.bklynlibrary.org/locations/brower-park"
+   ],
+   [
+    "Brooklyn Public Library: The new Brower Park Library",
+    "https://www.bklynlibrary.org/locations/brower-park/reconstruct"
+   ],
+   [
+    "NYC Parks: Brower Park",
+    "https://www.nycgovparks.org/parks/brower-park"
+   ],
+   [
+    "NYS Senate: St. Louis Senior Center in Crown Heights",
+    "https://www.nysenate.gov/newsroom/press-releases/2010/eric-adams/nys-senator-eric-adams-visits-project-he-supported"
+   ],
+   [
+    "Brooklyn Public Library: Closings and branches under renovation",
+    "https://bklynlibrary.org/locations/closings"
+   ],
+   [
+    "MTA: Access-A-Ride Paratransit",
+    "https://www.mta.info/accessibility/paratransit"
+   ],
+   [
+    "MTA: Contact Access-A-Ride",
+    "https://www.mta.info/accessibility/access-a-ride/contact"
+   ],
+   [
+    "MTA: Access-A-Ride fare policy",
+    "https://www.mta.info/accessibility/access-a-ride/policies-and-forms/fare-policy"
+   ],
+   [
+    "MTA: Reduced-Fare program",
+    "https://www.mta.info/fares-tolls/subway-bus/reduced-fare"
+   ],
+   [
+    "NYC Aging: NY Connects",
+    "https://www.nyc.gov/site/dfta/services/ny-connects.page"
+   ],
+   [
+    "NYC Aging: Transportation",
+    "https://www.nyc.gov/site/dfta/services/transportation.page"
+   ],
+   [
+    "NYC Aging: Health Insurance Assistance (HIICAP)",
+    "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page"
+   ],
+   [
+    "NYC HRA: Contact HRA",
+    "https://www.nyc.gov/site/hra/about/contact.page"
+   ],
+   [
+    "PSS: PSS grows in Brooklyn with NY Connects contract",
+    "https://pssusa.org/pss-grows-in-brooklyn-with-1-5-million-contract-from-ny-connects/"
+   ]
+  ],
+  "updated": "2026-12-29",
+  "checked": "2026-12-29"
+ }
+]

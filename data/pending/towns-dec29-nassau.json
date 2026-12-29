@@ -1,0 +1,458 @@
+[
+ {
+  "slug": "long-beach-ny",
+  "name": "Long Beach",
+  "intro": "The City of Long Beach runs its own senior program, Long Beach Senior Services, out of the Magnolia Community Center on Magnolia Boulevard, with about fifty wellness, cultural and recreational classes for residents 60 and older. Sign-ups open every Tuesday at 8 am for the following week, and the county lists the Point Lookout Senior Center as the lunch site that serves Long Beach.",
+  "seniorCenter": {
+   "name": "Long Beach Senior Services (Magnolia Community Center)",
+   "address": "650 Magnolia Boulevard, Long Beach, NY 11561",
+   "phone": "516-431-3510",
+   "url": "https://www.longbeachny.gov/seniors",
+   "notes": "Run by the City of Long Beach for residents age 60 and over. Bring proof of Long Beach residency and a photo ID to join classes; register in person on the 2nd floor, back office. Call 516-431-3510 for reservations, class sign-ups and cancellations, or 516-431-3890 for general information. The office is open Monday to Friday, 9 am to 4 pm. Class registration opens every Tuesday at 8 am for the next week, and pickleball registration opens Wednesdays at 1 pm. The monthly calendar is on the city's senior calendar page."
+  },
+  "transport": {
+   "name": "NICE Able-Ride (Nassau County paratransit)",
+   "phone": "516-228-4000",
+   "url": "https://nicebus.com/Able-Ride/How-to-Ride",
+   "notes": "Shared-ride service for people with disabilities who cannot use NICE buses. Trips must start and end within 3/4 mile of a NICE bus route while that route is running, including weekends and holidays. NICE lists Long Beach as only partly served, so call to check your parent's exact address before applying. The one-way fare is $4.00, paid in full and exact (the driver cannot make change) or with a ticket from a 20-trip book. One personal care attendant listed on the rider's ID card rides free; guests pay the fare. The How to Ride page says calls are taken 8:30 am to 5 pm, and trips can be booked up to seven days ahead by phone or online. Pickups are scheduled in a 30-minute window. Apply first: Part A is filled out by the rider or a representative and Part B by a licensed health care professional (call and press 4 for an application). Processing can take up to 21 days."
+  },
+  "library": {
+   "name": "Long Beach Public Library",
+   "address": "111 West Park Avenue, Long Beach, NY 11561",
+   "phone": "516-432-7201",
+   "url": "https://longbeachlibrary.org/?p=7310",
+   "notes": "The main library has a homebound service link on its site. Branches are at 903 West Beech Street in the West End (516-432-2704) and 79 Lido Boulevard in Point Lookout (516-432-3409), with shorter hours. The main library closes on Sundays in summer through Labor Day weekend; check the library's site for this week's hours."
+  },
+  "more": [
+   {
+    "name": "Long Beach Transportation (city buses)",
+    "phone": "516-705-7395",
+    "url": "https://www.longbeachny.gov/transportation",
+    "note": "The city runs all bus service within Long Beach and Point Lookout, plus a trolley and an ADA paratransit service. All buses are wheelchair accessible. Call Monday to Friday, 9 am to 4 pm, for fares, reduced-fare ID and paratransit rules."
+   },
+   {
+    "name": "Point Lookout Senior Center (county lunch site serving Long Beach)",
+    "phone": "516-432-5555",
+    "url": "https://www.nassaucountyny.gov/5425/Senior-Centers",
+    "note": "15 Parkside Drive, Point Lookout. The county lists it as the senior center for Atlantic Beach, Lido Beach, Long Beach and Point Lookout, open Monday to Friday, 8:30 am to 4 pm. Reserve meals ahead; there is no fee, and a voluntary contribution is encouraged."
+   },
+   {
+    "name": "Nassau County Office for the Aging and NY Connects",
+    "phone": "516-227-8900",
+    "url": "https://www.nassaucountyny.gov/DocumentCenter/View/54271",
+    "note": "Part of the Department of Human Services at 60 Charles Lindbergh Boulevard in Uniondale. Call NY Connects at this number for in-home help, home delivered meals, caregiver support and other county aging programs."
+   },
+   {
+    "name": "HIICAP for Nassau (Family & Children's Association)",
+    "phone": "516-485-3754",
+    "url": "https://www.nassaucountyny.gov/5508/Supportive-Services",
+    "note": "Free counseling on Medicare, drug plans and other health insurance. The county lists Family & Children's Association as the Nassau HIICAP provider."
+   },
+   {
+    "name": "Nassau County Department of Social Services",
+    "phone": "516-227-8519",
+    "url": "https://www.nassaucountyny.gov/2672/DSS-Home",
+    "note": "General information line for Medicaid, SNAP and adult services. 60 Charles Lindbergh Boulevard, Uniondale. Open Monday to Friday, 8 am to 3 pm."
+   }
+  ],
+  "places": [
+   {
+    "name": "Long Beach boardwalk and Ocean Beach Park",
+    "note": "Public restrooms sit along the boardwalk, and skateboards and e-bikes are not allowed on it at any time of year. In beach season the city lays Mobi Mats at many beaches and lends all-terrain beach chairs free on request (call 516-431-1810, 9 am to 3:30 pm, first come, first served)."
+   }
+  ],
+  "sources": [
+   [
+    "City of Long Beach: Senior Services",
+    "https://www.longbeachny.gov/seniors"
+   ],
+   [
+    "City of Long Beach: Senior calendar",
+    "https://www.longbeachny.gov/seniorcalendar"
+   ],
+   [
+    "City of Long Beach: Transportation",
+    "https://www.longbeachny.gov/transportation"
+   ],
+   [
+    "City of Long Beach: Beach FAQ",
+    "https://www.longbeachny.gov/beachfaq"
+   ],
+   [
+    "Long Beach Public Library: Locations and hours",
+    "https://longbeachlibrary.org/?p=7310"
+   ],
+   [
+    "NICE: Able-Ride, How to Ride",
+    "https://nicebus.com/Able-Ride/How-to-Ride"
+   ],
+   [
+    "NICE: Able-Ride Ticket Books and Fares",
+    "https://nicebus.com/Able-Ride/Fares-Ticket-Books"
+   ],
+   [
+    "NICE: Able-Ride Rider's Guide (July 2026)",
+    "https://www.nicebus.com/NICE/media/assets/img/FTA_Flipped_Combined_English_Spanish_Riders-Guide_July_2026.pdf"
+   ],
+   [
+    "Nassau County OFA: Programs flyer",
+    "https://www.nassaucountyny.gov/DocumentCenter/View/54271"
+   ],
+   [
+    "Nassau County OFA: Supportive Services",
+    "https://www.nassaucountyny.gov/5508/Supportive-Services"
+   ],
+   [
+    "Nassau County DSS",
+    "https://www.nassaucountyny.gov/2672/DSS-Home"
+   ],
+   [
+    "Nassau County OFA: Senior Centers",
+    "https://www.nassaucountyny.gov/5425/Senior-Centers"
+   ],
+   [
+    "Nassau County OFA: Nutrition Programs",
+    "https://www.nassaucountyny.gov/1485/Nutrition-Programs"
+   ]
+  ],
+  "county": "nassau",
+  "countyName": "Nassau County",
+  "updated": "2026-12-29"
+ },
+ {
+  "slug": "glen-cove-ny",
+  "name": "Glen Cove",
+  "intro": "The Glen Cove Senior Center at 130 Glen Street serves people 60 and older with lunch, exercise, card games, trips and an adult day program for people living with cognitive and physical frailties. It also runs curb-to-curb transportation, and Garvies Point Preserve, with about five miles of marked trails, is on Barry Drive in Glen Cove.",
+  "seniorCenter": {
+   "name": "Glen Cove Senior Center",
+   "address": "130 Glen Street, Glen Cove, NY 11542",
+   "phone": "516-759-9610",
+   "url": "https://www.nassaucountyny.gov/DocumentCenter/View/53137/Glen-Cove-Senior-Center",
+   "notes": "Funded by the City of Glen Cove, the Nassau County and New York State Offices for the Aging and the Older Americans Act, for people 60 and older living in Nassau County. The county lists it as a lunch site open Monday to Friday, 9 am to 5 pm. Reserve lunch and the bus at 516-676-6182 by noon at least two business days ahead. The monthly newsletter lists classes such as tai chi, Zumba and yoga, bingo, bridge and mahjong, plus health talks and SNAP help by appointment."
+  },
+  "transport": {
+   "name": "NICE Able-Ride (Nassau County paratransit)",
+   "phone": "516-228-4000",
+   "url": "https://nicebus.com/Able-Ride/How-to-Ride",
+   "notes": "Shared-ride service for people with disabilities who cannot use NICE buses. Trips must start and end within 3/4 mile of a NICE bus route while that route is running, including weekends and holidays. NICE lists Glen Cove as only partly served, so call to check your parent's exact address before applying. The one-way fare is $4.00, paid in full and exact (the driver cannot make change) or with a ticket from a 20-trip book. One personal care attendant listed on the rider's ID card rides free; guests pay the fare. The How to Ride page says calls are taken 8:30 am to 5 pm, and trips can be booked up to seven days ahead by phone or online. Pickups are scheduled in a 30-minute window. Apply first: Part A is filled out by the rider or a representative and Part B by a licensed health care professional (call and press 4 for an application). Processing can take up to 21 days."
+  },
+  "library": {
+   "name": "Glen Cove Public Library",
+   "address": "4 Glen Cove Avenue, Glen Cove, NY 11542",
+   "phone": "516-676-2130",
+   "url": "https://www.glencovelibrary.org",
+   "notes": "The library offers home delivery of books, movies and magazines, and an agency card for assisted living residences and nursing homes. Check the library's site for this week's hours."
+  },
+  "more": [
+   {
+    "name": "Glen Cove Senior Center bus and lunch line",
+    "phone": "516-676-6182",
+    "url": "https://www.nassaucountyny.gov/1499/Transportation",
+    "note": "The center offers curb-to-curb transportation, and the county lists food shopping rides for seniors through the center. Call this line to book rides and lunch."
+   },
+   {
+    "name": "Nassau County Office for the Aging and NY Connects",
+    "phone": "516-227-8900",
+    "url": "https://www.nassaucountyny.gov/DocumentCenter/View/54271",
+    "note": "Part of the Department of Human Services at 60 Charles Lindbergh Boulevard in Uniondale. Call NY Connects at this number for in-home help, home delivered meals, caregiver support and other county aging programs."
+   },
+   {
+    "name": "HIICAP for Nassau (Family & Children's Association)",
+    "phone": "516-485-3754",
+    "url": "https://www.nassaucountyny.gov/5508/Supportive-Services",
+    "note": "Free counseling on Medicare, drug plans and other health insurance. The county lists Family & Children's Association as the Nassau HIICAP provider."
+   },
+   {
+    "name": "Nassau County Department of Social Services",
+    "phone": "516-227-8519",
+    "url": "https://www.nassaucountyny.gov/2672/DSS-Home",
+    "note": "General information line for Medicaid, SNAP and adult services. 60 Charles Lindbergh Boulevard, Uniondale. Open Monday to Friday, 8 am to 3 pm."
+   }
+  ],
+  "places": [
+   {
+    "name": "Garvies Point Museum and Preserve",
+    "note": "A 62-acre county preserve on Barry Drive with about five miles of marked nature trails, including trails designed for blind visitors. The preserve stays open when the museum is closed. Call 516-571-8010 for museum hours and admission before you go."
+   }
+  ],
+  "sources": [
+   [
+    "Glen Cove Senior Center: June 2026 newsletter (center's own site)",
+    "https://cdn.townweb.com/glencoveseniorcenter.com/wp-content/uploads/2026/06/June-Newsletter_2026.pdf"
+   ],
+   [
+    "Nassau County OFA: Glen Cove Senior Center calendar",
+    "https://www.nassaucountyny.gov/DocumentCenter/View/53137/Glen-Cove-Senior-Center"
+   ],
+   [
+    "Nassau County OFA: Transportation",
+    "https://www.nassaucountyny.gov/1499/Transportation"
+   ],
+   [
+    "Glen Cove Public Library",
+    "https://www.glencovelibrary.org"
+   ],
+   [
+    "Nassau County: Garvies Point Museum",
+    "https://www.nassaucountyny.gov/4475/Garvies-Point-Museum"
+   ],
+   [
+    "NICE: Able-Ride, How to Ride",
+    "https://nicebus.com/Able-Ride/How-to-Ride"
+   ],
+   [
+    "NICE: Able-Ride Ticket Books and Fares",
+    "https://nicebus.com/Able-Ride/Fares-Ticket-Books"
+   ],
+   [
+    "NICE: Able-Ride Rider's Guide (July 2026)",
+    "https://www.nicebus.com/NICE/media/assets/img/FTA_Flipped_Combined_English_Spanish_Riders-Guide_July_2026.pdf"
+   ],
+   [
+    "Nassau County OFA: Programs flyer",
+    "https://www.nassaucountyny.gov/DocumentCenter/View/54271"
+   ],
+   [
+    "Nassau County OFA: Supportive Services",
+    "https://www.nassaucountyny.gov/5508/Supportive-Services"
+   ],
+   [
+    "Nassau County DSS",
+    "https://www.nassaucountyny.gov/2672/DSS-Home"
+   ],
+   [
+    "Nassau County OFA: Senior Centers",
+    "https://www.nassaucountyny.gov/5425/Senior-Centers"
+   ],
+   [
+    "Nassau County OFA: Nutrition Programs",
+    "https://www.nassaucountyny.gov/1485/Nutrition-Programs"
+   ]
+  ],
+  "county": "nassau",
+  "countyName": "Nassau County",
+  "updated": "2026-12-29"
+ },
+ {
+  "slug": "freeport-ny",
+  "name": "Freeport",
+  "intro": "The Village of Freeport runs a Senior Center inside the Freeport Recreation Center on East Merrick Road, with a lounge, computers, billiards, card tables and a small library for people 60 and older. Across town, the county's Freeport Senior Center at The Salvation Army on Church Street serves weekday breakfast and lunch.",
+  "seniorCenter": {
+   "name": "Freeport Senior Center (Freeport Recreation Center)",
+   "address": "130 East Merrick Road, Freeport, NY 11520",
+   "phone": "516-771-4194",
+   "url": "https://freeportny.gov/297/Senior-Center",
+   "notes": "Run by the Village of Freeport for seniors age 60 and older. Everyone needs an annual activity card or an annual membership plan to use the center. The village's 2025-26 Fall/Winter brochure listed a 12-month senior card at $180 for residents and $245 for non-residents, so call for the current rate. The Recreation Center's main line is 516-377-2314. The village also lists a Thursday morning chair yoga class at the Recreation Center."
+  },
+  "transport": {
+   "name": "NICE Able-Ride (Nassau County paratransit)",
+   "phone": "516-228-4000",
+   "url": "https://nicebus.com/Able-Ride/How-to-Ride",
+   "notes": "Shared-ride service for people with disabilities who cannot use NICE buses. Trips must start and end within 3/4 mile of a NICE bus route while that route is running, including weekends and holidays. The one-way fare is $4.00, paid in full and exact (the driver cannot make change) or with a ticket from a 20-trip book. One personal care attendant listed on the rider's ID card rides free; guests pay the fare. The How to Ride page says calls are taken 8:30 am to 5 pm, and trips can be booked up to seven days ahead by phone or online. Pickups are scheduled in a 30-minute window. Apply first: Part A is filled out by the rider or a representative and Part B by a licensed health care professional (call and press 4 for an application). Processing can take up to 21 days."
+  },
+  "library": {
+   "name": "Freeport Memorial Library",
+   "address": "144 West Merrick Road, Freeport, NY 11520",
+   "phone": "516-379-3274",
+   "url": "https://freeportlibrary.info/",
+   "notes": "Call or check the library's site for this week's hours and programs."
+  },
+  "more": [
+   {
+    "name": "Freeport Senior Center at The Salvation Army (county meal site)",
+    "phone": "516-623-2008",
+    "url": "https://www.nassaucountyny.gov/DocumentCenter/View/53136/Freeport-Senior-Center",
+    "note": "66 Church Street. The county's June 2026 calendar lists weekday breakfast and lunch (suggested contributions $2 and $3; people under 60 pay full cost), program hours of 8:30 am to 3 pm, and rides for $1 a trip for clients within a 3-mile radius, with registration required. Reserve meals by 11:30 am two days ahead."
+   },
+   {
+    "name": "Nassau County Office for the Aging and NY Connects",
+    "phone": "516-227-8900",
+    "url": "https://www.nassaucountyny.gov/DocumentCenter/View/54271",
+    "note": "Part of the Department of Human Services at 60 Charles Lindbergh Boulevard in Uniondale. Call NY Connects at this number for in-home help, home delivered meals, caregiver support and other county aging programs."
+   },
+   {
+    "name": "HIICAP for Nassau (Family & Children's Association)",
+    "phone": "516-485-3754",
+    "url": "https://www.nassaucountyny.gov/5508/Supportive-Services",
+    "note": "Free counseling on Medicare, drug plans and other health insurance. The county lists Family & Children's Association as the Nassau HIICAP provider."
+   },
+   {
+    "name": "Nassau County Department of Social Services",
+    "phone": "516-227-8519",
+    "url": "https://www.nassaucountyny.gov/2672/DSS-Home",
+    "note": "General information line for Medicaid, SNAP and adult services. 60 Charles Lindbergh Boulevard, Uniondale. Open Monday to Friday, 8 am to 3 pm."
+   }
+  ],
+  "places": [
+   {
+    "name": "Sea Breeze Park",
+    "note": "Five acres at the foot of the Nautical Mile on Richmond Street, with a boardwalk and benches along the water's edge and restrooms. Free movie nights run on Friday nights in July and August."
+   },
+   {
+    "name": "Water Front Park",
+    "note": "At 957 South Long Beach Avenue, with waterfront walking paths, a fishing area, a gazebo at the water's edge, picnic pavilions and restrooms."
+   }
+  ],
+  "sources": [
+   [
+    "Village of Freeport: Senior Center",
+    "https://freeportny.gov/297/Senior-Center"
+   ],
+   [
+    "Village of Freeport: Recreation Center Fall/Winter brochure 2025-26",
+    "https://www.freeportny.gov/DocumentCenter/View/14402/Rec-Center-Fall-Winter-brochure-2526"
+   ],
+   [
+    "Village of Freeport: Parks",
+    "https://freeportny.gov/38/Parks"
+   ],
+   [
+    "Nassau County OFA: Freeport Senior Center calendar (June 2026)",
+    "https://www.nassaucountyny.gov/DocumentCenter/View/53136/Freeport-Senior-Center"
+   ],
+   [
+    "The Salvation Army: Freeport Corps Community Center",
+    "https://www.salvationarmyusa.org/ny/freeport/church-street-corps/"
+   ],
+   [
+    "Freeport Memorial Library",
+    "https://freeportlibrary.info/"
+   ],
+   [
+    "NICE: Able-Ride, How to Ride",
+    "https://nicebus.com/Able-Ride/How-to-Ride"
+   ],
+   [
+    "NICE: Able-Ride Ticket Books and Fares",
+    "https://nicebus.com/Able-Ride/Fares-Ticket-Books"
+   ],
+   [
+    "NICE: Able-Ride Rider's Guide (July 2026)",
+    "https://www.nicebus.com/NICE/media/assets/img/FTA_Flipped_Combined_English_Spanish_Riders-Guide_July_2026.pdf"
+   ],
+   [
+    "Nassau County OFA: Programs flyer",
+    "https://www.nassaucountyny.gov/DocumentCenter/View/54271"
+   ],
+   [
+    "Nassau County OFA: Supportive Services",
+    "https://www.nassaucountyny.gov/5508/Supportive-Services"
+   ],
+   [
+    "Nassau County DSS",
+    "https://www.nassaucountyny.gov/2672/DSS-Home"
+   ],
+   [
+    "Nassau County OFA: Senior Centers",
+    "https://www.nassaucountyny.gov/5425/Senior-Centers"
+   ],
+   [
+    "Nassau County OFA: Nutrition Programs",
+    "https://www.nassaucountyny.gov/1485/Nutrition-Programs"
+   ]
+  ],
+  "county": "nassau",
+  "countyName": "Nassau County",
+  "updated": "2026-12-29"
+ },
+ {
+  "slug": "garden-city-ny",
+  "name": "Garden City",
+  "intro": "Garden City Recreation and Parks runs a Senior Center at 6 Golf Club Lane, behind the old Lord and Taylor parking lot off 11th Street, for village residents 60 and older. It offers chair exercise, tai chi, meditation, yoga, game days, speakers and lunches.",
+  "seniorCenter": {
+   "name": "Garden City Senior Center (Recreation and Parks)",
+   "address": "6 Golf Club Lane, Garden City, NY 11530",
+   "phone": "516-465-4075",
+   "url": "https://gardencityrecreation.org/home-4",
+   "notes": "Open 9 am to 4:30 pm. Participants must be 60 or older and live in the Incorporated Village of Garden City. Call for this month's schedule and lunch dates. The county does not list a meal site inside Garden City; its nearby sites include the West Hempstead Senior Center at St. Thomas Church (516-481-3322)."
+  },
+  "transport": {
+   "name": "NICE Able-Ride (Nassau County paratransit)",
+   "phone": "516-228-4000",
+   "url": "https://nicebus.com/Able-Ride/How-to-Ride",
+   "notes": "Shared-ride service for people with disabilities who cannot use NICE buses. Trips must start and end within 3/4 mile of a NICE bus route while that route is running, including weekends and holidays. The one-way fare is $4.00, paid in full and exact (the driver cannot make change) or with a ticket from a 20-trip book. One personal care attendant listed on the rider's ID card rides free; guests pay the fare. The How to Ride page says calls are taken 8:30 am to 5 pm, and trips can be booked up to seven days ahead by phone or online. Pickups are scheduled in a 30-minute window. Apply first: Part A is filled out by the rider or a representative and Part B by a licensed health care professional (call and press 4 for an application). Processing can take up to 21 days."
+  },
+  "library": {
+   "name": "Garden City Public Library",
+   "address": "60 Seventh Street, Garden City, NY 11530",
+   "phone": "516-742-8405",
+   "url": "https://gardencityny.net/197",
+   "notes": "The village's library page notes the library will be closed on Sundays in summer 2027, starting June 20, 2027. Check the library's site for this week's hours."
+  },
+  "more": [
+   {
+    "name": "Village of Garden City Recreation and Parks",
+    "phone": "516-465-4078",
+    "url": "https://gardencityny.net/211/Recreation-Parks",
+    "note": "Administrative office at 108 Rockaway Avenue. The village main line is 516-465-4000."
+   },
+   {
+    "name": "Nassau County Office for the Aging and NY Connects",
+    "phone": "516-227-8900",
+    "url": "https://www.nassaucountyny.gov/DocumentCenter/View/54271",
+    "note": "Part of the Department of Human Services at 60 Charles Lindbergh Boulevard in Uniondale. Call NY Connects at this number for in-home help, home delivered meals, caregiver support and other county aging programs."
+   },
+   {
+    "name": "HIICAP for Nassau (Family & Children's Association)",
+    "phone": "516-485-3754",
+    "url": "https://www.nassaucountyny.gov/5508/Supportive-Services",
+    "note": "Free counseling on Medicare, drug plans and other health insurance. The county lists Family & Children's Association as the Nassau HIICAP provider."
+   },
+   {
+    "name": "Nassau County Department of Social Services",
+    "phone": "516-227-8519",
+    "url": "https://www.nassaucountyny.gov/2672/DSS-Home",
+    "note": "General information line for Medicaid, SNAP and adult services. 60 Charles Lindbergh Boulevard, Uniondale. Open Monday to Friday, 8 am to 3 pm."
+   }
+  ],
+  "sources": [
+   [
+    "Garden City Recreation and Parks: Senior Center",
+    "https://gardencityrecreation.org/home-4"
+   ],
+   [
+    "Village of Garden City: Recreation and Parks",
+    "https://gardencityny.net/211/Recreation-Parks"
+   ],
+   [
+    "Village of Garden City: Public Library",
+    "https://gardencityny.net/197"
+   ],
+   [
+    "NICE: Able-Ride, How to Ride",
+    "https://nicebus.com/Able-Ride/How-to-Ride"
+   ],
+   [
+    "NICE: Able-Ride Ticket Books and Fares",
+    "https://nicebus.com/Able-Ride/Fares-Ticket-Books"
+   ],
+   [
+    "NICE: Able-Ride Rider's Guide (July 2026)",
+    "https://www.nicebus.com/NICE/media/assets/img/FTA_Flipped_Combined_English_Spanish_Riders-Guide_July_2026.pdf"
+   ],
+   [
+    "Nassau County OFA: Programs flyer",
+    "https://www.nassaucountyny.gov/DocumentCenter/View/54271"
+   ],
+   [
+    "Nassau County OFA: Supportive Services",
+    "https://www.nassaucountyny.gov/5508/Supportive-Services"
+   ],
+   [
+    "Nassau County DSS",
+    "https://www.nassaucountyny.gov/2672/DSS-Home"
+   ],
+   [
+    "Nassau County OFA: Senior Centers",
+    "https://www.nassaucountyny.gov/5425/Senior-Centers"
+   ],
+   [
+    "Nassau County OFA: Nutrition Programs",
+    "https://www.nassaucountyny.gov/1485/Nutrition-Programs"
+   ]
+  ],
+  "county": "nassau",
+  "countyName": "Nassau County",
+  "updated": "2026-12-29"
+ }
+]

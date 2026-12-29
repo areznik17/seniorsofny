@@ -742,6 +742,143 @@
   "checked": "2026-11-25"
  },
  {
+  "slug": "bedford-stuyvesant-brooklyn-ny",
+  "name": "Bedford-Stuyvesant",
+  "county": "brooklyn",
+  "countyName": "Brooklyn (Kings County)",
+  "intro": "Bedford-Stuyvesant (Bed-Stuy) is home to Herbert Von King Park, which the City of Brooklyn bought in 1857 and first named Tompkins Park. Catholic Charities runs the New Age Older Adult Center at 54 MacDonough Street, and the Macon Library on Lewis Avenue still has the fireplaces and oak paneling it opened with in 1907.",
+  "seniorCenter": {
+   "name": "New Age Older Adult Center (Catholic Charities Brooklyn and Queens)",
+   "address": "54 MacDonough Street, Brooklyn, NY 11216",
+   "phone": "929-397-2628",
+   "url": "https://www.ccbq.org/older-adult-centers/new-age-older-adult-center/",
+   "notes": "Open Monday to Friday, 8 am to 4 pm. NYC Aging lists it as an older adult center. Catholic Charities says the center serves lunches and runs activities, workshops and exercise classes, and its page shows a jewelry class. Its web page posts a calendar, lunch menu and newsletter, but on December 29, 2026 the newest ones there were from August 2026, so call for this month's. Catholic Charities says its older adult centers offer meals, exercise and healthy-aging programs, benefits counseling, computer classes, cultural events, trips and transportation for people 60 and older; call to ask which of these run at this center."
+  },
+  "transport": {
+   "name": "Access-A-Ride (MTA paratransit)",
+   "phone": "877-337-2017",
+   "url": "https://www.mta.info/accessibility/paratransit",
+   "notes": "Paratransit service for people whose disabilities keep them from using buses or the subway. It runs 24 hours a day, seven days a week, including holidays, in all five boroughs. The fare is the same as the full subway and bus fare, paid to the driver in exact change. A personal care attendant rides free when PCA is noted on the rider's Access-A-Ride ID card. Press 2 to book a trip one to two days ahead (agents 7 am to 5 pm, every day), or press 4 for eligibility and applications (9 am to 5 pm, Monday to Friday). Anyone 65 or older can also get the MTA Reduced Fare, $1.50 a ride on the subway and local buses, and can usually get the Reduced-Fare OMNY card the same day by signing up in person."
+  },
+  "library": {
+   "name": "Macon Library",
+   "address": "361 Lewis Avenue, Brooklyn, NY 11233",
+   "phone": "718-573-5606",
+   "url": "https://www.bklynlibrary.org/locations/macon",
+   "notes": "At Lewis Avenue and Macon Street. Opened in 1907, this two-story Carnegie branch keeps its original fireplaces, oak paneling, alcoves and wooden benches. It houses the library's African American Heritage Center, with books and materials on African American history and culture. Fully accessible. Offers laptop loans, meeting rooms, printing with pickup and an after-hours book drop. Check the branch page for this week's hours."
+  },
+  "more": [
+   {
+    "name": "NY Connects Brooklyn (PSS)",
+    "phone": "718-671-6200",
+    "url": "https://www.nyc.gov/site/dfta/services/ny-connects.page",
+    "note": "Free, objective help finding long-term care and support, including home care referrals, caregiver support groups and help applying for benefits. PSS runs NY Connects in Brooklyn for NYC Aging. Call for hours."
+   },
+   {
+    "name": "Stuyvesant Heights Older Adult Club (Fort Greene Council)",
+    "phone": "718-230-0824",
+    "url": "https://fortgreenecouncil.org/senior-centers/stuyvesant-heights-older-adult-club",
+    "note": "A second NYC Aging older adult center in the neighborhood, on the lower level of Cornerstone Baptist Church at 562-574 Madison Street (11221), between Lewis and Stuyvesant Avenues. Open Monday to Friday, 9 am to 5 pm. Call for this month's calendar."
+   },
+   {
+    "name": "Aging Connect (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/transportation.page",
+    "note": "NYC Aging's main line (212-AGING-NYC). Ask about rides to essential medical and social service appointments for residents 60 and older who cannot use public transit, and about other older adult centers near your parent."
+   },
+   {
+    "name": "HIICAP Medicare counseling (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page",
+    "note": "Free, confidential help with Medicare Parts A, B, C and D, Medigap, EPIC, the Medicare Savings Program and Extra Help. Call Aging Connect to reach a counselor."
+   },
+   {
+    "name": "DSS OneNumber (NYC Human Resources Administration)",
+    "phone": "718-557-1399",
+    "url": "https://www.nyc.gov/site/hra/about/contact.page",
+    "note": "One number for HRA programs. Press 2 for SNAP only, press 3 for Medicaid, press 4 for housing or rent help, or press 5 for help because of a disability."
+   }
+  ],
+  "places": [
+   {
+    "name": "Herbert Von King Park",
+    "note": "Between Marcy and Tompkins Avenues and Greene and Lafayette Avenues. It has fitness equipment, a baseball field and an outdoor amphitheater with free concerts. Park information 718-965-6567."
+   }
+  ],
+  "sources": [
+   [
+    "NYC Aging: Brooklyn older adult programs list",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/about/Brooklyn-List-CLEAN-2.pdf"
+   ],
+   [
+    "Catholic Charities Brooklyn and Queens: Older Adult Services 2026",
+    "https://www.ccbq.org/wp-content/uploads/2026/02/CCBQ-Older-Adult-Services-2026_v2.pdf"
+   ],
+   [
+    "Catholic Charities: New Age Older Adult Center",
+    "https://www.ccbq.org/older-adult-centers/new-age-older-adult-center/"
+   ],
+   [
+    "Fort Greene Council: Stuyvesant Heights Older Adult Club",
+    "https://fortgreenecouncil.org/senior-centers/stuyvesant-heights-older-adult-club"
+   ],
+   [
+    "Brooklyn Public Library: Macon Library",
+    "https://www.bklynlibrary.org/locations/macon"
+   ],
+   [
+    "NYC Parks: Herbert Von King Park",
+    "https://www.nycgovparks.org/parks/herbert-von-king-park"
+   ],
+   [
+    "NYC Parks: Herbert Von King Park history",
+    "https://www.nycgovparks.org/parks/herbert-von-king-park/history"
+   ],
+   [
+    "Brooklyn Public Library: Closings and branches under renovation",
+    "https://bklynlibrary.org/locations/closings"
+   ],
+   [
+    "MTA: Access-A-Ride Paratransit",
+    "https://www.mta.info/accessibility/paratransit"
+   ],
+   [
+    "MTA: Contact Access-A-Ride",
+    "https://www.mta.info/accessibility/access-a-ride/contact"
+   ],
+   [
+    "MTA: Access-A-Ride fare policy",
+    "https://www.mta.info/accessibility/access-a-ride/policies-and-forms/fare-policy"
+   ],
+   [
+    "MTA: Reduced-Fare program",
+    "https://www.mta.info/fares-tolls/subway-bus/reduced-fare"
+   ],
+   [
+    "NYC Aging: NY Connects",
+    "https://www.nyc.gov/site/dfta/services/ny-connects.page"
+   ],
+   [
+    "NYC Aging: Transportation",
+    "https://www.nyc.gov/site/dfta/services/transportation.page"
+   ],
+   [
+    "NYC Aging: Health Insurance Assistance (HIICAP)",
+    "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page"
+   ],
+   [
+    "NYC HRA: Contact HRA",
+    "https://www.nyc.gov/site/hra/about/contact.page"
+   ],
+   [
+    "PSS: PSS grows in Brooklyn with NY Connects contract",
+    "https://pssusa.org/pss-grows-in-brooklyn-with-1-5-million-contract-from-ny-connects/"
+   ]
+  ],
+  "updated": "2026-12-29",
+  "checked": "2026-12-29"
+ },
+ {
   "slug": "belmont-bronx-ny",
   "name": "Belmont",
   "county": "bronx",
@@ -3224,6 +3361,147 @@
   "checked": "2026-11-25"
  },
  {
+  "slug": "crown-heights-brooklyn-ny",
+  "name": "Crown Heights",
+  "county": "brooklyn",
+  "countyName": "Brooklyn (Kings County)",
+  "intro": "In Crown Heights, the St. Louis Older Adult Center sits at 230 Kingston Avenue, the avenue that forms the east edge of Brower Park. The Brower Park Library moved into the museum's ground floor in July 2023, with its own entrance on Brooklyn Avenue and an outdoor reading terrace.",
+  "seniorCenter": {
+   "name": "St. Louis Older Adult Center (Catholic Charities Brooklyn and Queens)",
+   "address": "230 Kingston Avenue, Brooklyn, NY 11213",
+   "phone": "718-771-7945",
+   "url": "https://www.ccbq.org/senior-centers/st-louis-senior-center/",
+   "notes": "Open Monday to Friday, 8 am to 4 pm. NYC Aging lists it as an older adult center. The center posts a monthly activity calendar, newsletter and lunch menu on its web page. Catholic Charities says its older adult centers offer meals, exercise and healthy-aging programs, benefits counseling, computer classes, cultural events, trips and transportation for people 60 and older; call to ask which of these run at this center."
+  },
+  "transport": {
+   "name": "Access-A-Ride (MTA paratransit)",
+   "phone": "877-337-2017",
+   "url": "https://www.mta.info/accessibility/paratransit",
+   "notes": "Paratransit service for people whose disabilities keep them from using buses or the subway. It runs 24 hours a day, seven days a week, including holidays, in all five boroughs. The fare is the same as the full subway and bus fare, paid to the driver in exact change. A personal care attendant rides free when PCA is noted on the rider's Access-A-Ride ID card. Press 2 to book a trip one to two days ahead (agents 7 am to 5 pm, every day), or press 4 for eligibility and applications (9 am to 5 pm, Monday to Friday). Anyone 65 or older can also get the MTA Reduced Fare, $1.50 a ride on the subway and local buses, and can usually get the Reduced-Fare OMNY card the same day by signing up in person."
+  },
+  "library": {
+   "name": "Brower Park Library",
+   "address": "155 Brooklyn Avenue, Brooklyn, NY 11213",
+   "phone": "718-230-2227",
+   "url": "https://www.bklynlibrary.org/locations/brower-park",
+   "notes": "On the ground floor of the Brooklyn Children's Museum, with a separate entrance on Brooklyn Avenue. It opened here on July 20, 2023, replacing the old branch a block and a half away. The main reading room has 14-foot ceilings and seats for 24 adults, and there is a 50-person community room and an outdoor reading terrace. Near the 3, A and C trains and the B43, B44, B45 and B65 buses. Fully accessible. Offers laptop loans, meeting rooms and an after-hours book drop. Check the branch page for this week's hours."
+  },
+  "more": [
+   {
+    "name": "NY Connects Brooklyn (PSS)",
+    "phone": "718-671-6200",
+    "url": "https://www.nyc.gov/site/dfta/services/ny-connects.page",
+    "note": "Free, objective help finding long-term care and support, including home care referrals, caregiver support groups and help applying for benefits. PSS runs NY Connects in Brooklyn for NYC Aging. Call for hours."
+   },
+   {
+    "name": "Albany Older Adult Club (Fort Greene Council)",
+    "phone": "718-773-2600",
+    "url": "https://fortgreenecouncil.org/senior-centers/albany-older-adult-club-",
+    "note": "A second NYC Aging older adult center in the neighborhood, at 196 Albany Avenue (11213), between Prospect Place and St. Marks Avenue. Open Monday to Friday, 9 am to 5 pm, with a caseworker on site. Call for this month's calendar."
+   },
+   {
+    "name": "Aging Connect (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/transportation.page",
+    "note": "NYC Aging's main line (212-AGING-NYC). Ask about rides to essential medical and social service appointments for residents 60 and older who cannot use public transit, and about other older adult centers near your parent."
+   },
+   {
+    "name": "HIICAP Medicare counseling (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page",
+    "note": "Free, confidential help with Medicare Parts A, B, C and D, Medigap, EPIC, the Medicare Savings Program and Extra Help. Call Aging Connect to reach a counselor."
+   },
+   {
+    "name": "DSS OneNumber (NYC Human Resources Administration)",
+    "phone": "718-557-1399",
+    "url": "https://www.nyc.gov/site/hra/about/contact.page",
+    "note": "One number for HRA programs. Press 2 for SNAP only, press 3 for Medicaid, press 4 for housing or rent help, or press 5 for help because of a disability."
+   }
+  ],
+  "places": [
+   {
+    "name": "Brower Park",
+    "note": "Between Brooklyn and Kingston Avenues and St. Marks Avenue and Park Place. It has a grassy picnic lawn, a monarch butterfly garden and Shirley Chisholm Circle, dedicated in 2016 to U.S. Congresswoman Shirley Chisholm."
+   }
+  ],
+  "sources": [
+   [
+    "NYC Aging: Brooklyn older adult programs list",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/about/Brooklyn-List-CLEAN-2.pdf"
+   ],
+   [
+    "Catholic Charities Brooklyn and Queens: Older Adult Services 2026",
+    "https://www.ccbq.org/wp-content/uploads/2026/02/CCBQ-Older-Adult-Services-2026_v2.pdf"
+   ],
+   [
+    "Catholic Charities: St. Louis Older Adult Center",
+    "https://www.ccbq.org/senior-centers/st-louis-senior-center/"
+   ],
+   [
+    "Fort Greene Council: Albany Older Adult Club",
+    "https://fortgreenecouncil.org/senior-centers/albany-older-adult-club-"
+   ],
+   [
+    "Brooklyn Public Library: Brower Park Library",
+    "https://www.bklynlibrary.org/locations/brower-park"
+   ],
+   [
+    "Brooklyn Public Library: The new Brower Park Library",
+    "https://www.bklynlibrary.org/locations/brower-park/reconstruct"
+   ],
+   [
+    "NYC Parks: Brower Park",
+    "https://www.nycgovparks.org/parks/brower-park"
+   ],
+   [
+    "NYS Senate: St. Louis Senior Center in Crown Heights",
+    "https://www.nysenate.gov/newsroom/press-releases/2010/eric-adams/nys-senator-eric-adams-visits-project-he-supported"
+   ],
+   [
+    "Brooklyn Public Library: Closings and branches under renovation",
+    "https://bklynlibrary.org/locations/closings"
+   ],
+   [
+    "MTA: Access-A-Ride Paratransit",
+    "https://www.mta.info/accessibility/paratransit"
+   ],
+   [
+    "MTA: Contact Access-A-Ride",
+    "https://www.mta.info/accessibility/access-a-ride/contact"
+   ],
+   [
+    "MTA: Access-A-Ride fare policy",
+    "https://www.mta.info/accessibility/access-a-ride/policies-and-forms/fare-policy"
+   ],
+   [
+    "MTA: Reduced-Fare program",
+    "https://www.mta.info/fares-tolls/subway-bus/reduced-fare"
+   ],
+   [
+    "NYC Aging: NY Connects",
+    "https://www.nyc.gov/site/dfta/services/ny-connects.page"
+   ],
+   [
+    "NYC Aging: Transportation",
+    "https://www.nyc.gov/site/dfta/services/transportation.page"
+   ],
+   [
+    "NYC Aging: Health Insurance Assistance (HIICAP)",
+    "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page"
+   ],
+   [
+    "NYC HRA: Contact HRA",
+    "https://www.nyc.gov/site/hra/about/contact.page"
+   ],
+   [
+    "PSS: PSS grows in Brooklyn with NY Connects contract",
+    "https://pssusa.org/pss-grows-in-brooklyn-with-1-5-million-contract-from-ny-connects/"
+   ]
+  ],
+  "updated": "2026-12-29",
+  "checked": "2026-12-29"
+ },
+ {
   "slug": "deerpark-ny",
   "name": "Deerpark",
   "county": "orange",
@@ -3963,6 +4241,133 @@
   "checked": "2026-12-19"
  },
  {
+  "slug": "far-rockaway-queens-ny",
+  "name": "Far Rockaway",
+  "county": "queens",
+  "countyName": "Queens (Queens County)",
+  "intro": "Far Rockaway is at the eastern end of the Rockaway peninsula, where the Far Rockaway Library reopened in 2024 in a new two-story, 18,000-square-foot building at Central and Mott Avenues. JASA runs the Brookdale Village Older Adult Center on Beach 19th Street, with a hot kosher lunch every weekday.",
+  "seniorCenter": {
+   "name": "Brookdale Village Older Adult Center (JASA)",
+   "address": "131 Beach 19th Street, Far Rockaway, NY 11691",
+   "phone": "718-471-3200",
+   "url": "https://jasa.org/services/older-adult-centers",
+   "notes": "Open Monday to Friday, 8:30 am to 4:30 pm, and closed on federal and Jewish holidays. A hot kosher lunch is served on weekdays from 11 am to 1 pm. NYC Aging older adult center membership is free for New Yorkers 60 and older. The center takes part in an NYC Aging initiative that brings mental health professionals into older adult centers; ask the center what is offered. The August 2026 calendar included English as a Second Language, Spanish-language technology talks, chair yoga, Zumba Gold, a Friday computer lab, a pop-up produce distribution Tuesday to Friday mornings and shopping and outing trips. The schedule changes, so check the JASA page for this month's calendar and menu."
+  },
+  "transport": {
+   "name": "Access-A-Ride (MTA paratransit)",
+   "phone": "877-337-2017",
+   "url": "https://www.mta.info/accessibility/paratransit",
+   "notes": "Paratransit service for people whose disabilities keep them from using buses or the subway. It runs 24 hours a day, seven days a week, including holidays, in all five boroughs. The fare is the same as the full subway and bus fare, paid to the driver in exact change. A personal care attendant rides free when PCA is noted on the rider's Access-A-Ride ID card. Press 2 to book a trip one to two days ahead (agents 7 am to 5 pm, every day), or press 4 for eligibility and applications (9 am to 5 pm, Monday to Friday). Anyone 65 or older can also get the MTA Reduced Fare, $1.50 a ride on the subway and local buses, and can usually get the Reduced-Fare OMNY card the same day by signing up in person."
+  },
+  "library": {
+   "name": "Far Rockaway Library",
+   "address": "1637 Central Avenue, Far Rockaway, NY 11691",
+   "phone": "718-327-2549",
+   "url": "https://www.queenslibrary.org/about-us/locations/far-rockaway",
+   "notes": "A Queens Public Library branch in a two-story building designed by Snohetta, with an elevator to the second floor, restrooms on both floors, separate adult and children's reading areas and 32 public computers. Free Wi-Fi reaches about 450 feet outside the building, even when it is closed, and remote printing is available. It is near the Far Rockaway-Mott Avenue subway stop, and the N31, N32, N33, Q22, Q113 and Q114 buses serve it. A municipal lot on Beach 21st Street, between Mott and Cornaga Avenues, has 82 spaces (4 accessible) with a free two-hour limit. The branch page lists Sunday afternoon hours and no Monday hours; check it for this week's schedule."
+  },
+  "more": [
+   {
+    "name": "NY Connects Queens (Selfhelp Community Services)",
+    "phone": "718-559-4400",
+    "url": "https://www.nyc.gov/site/dfta/services/ny-connects.page",
+    "note": "Free, unbiased help finding long-term care and support, at home or in a nursing home or other residential setting, including home care referrals, caregiver support groups and help applying for benefits. Selfhelp Community Services runs NY Connects in Queens for NYC Aging. Open Monday to Friday, 9 am to 5 pm, and until 7 pm on Thursdays."
+   },
+   {
+    "name": "Aging Connect (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/transportation.page",
+    "note": "NYC Aging's main line (212-AGING-NYC). Ask about rides to essential medical and social service appointments for residents 60 and older who cannot use public transit, and about other older adult centers near your parent."
+   },
+   {
+    "name": "HIICAP Medicare counseling (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page",
+    "note": "Free, confidential help with Medicare Parts A, B, C and D, Medigap, EPIC, the Medicare Savings Program and Extra Help. Call Aging Connect to reach a counselor."
+   },
+   {
+    "name": "DSS OneNumber (NYC Human Resources Administration)",
+    "phone": "718-557-1399",
+    "url": "https://www.nyc.gov/site/hra/about/contact.page",
+    "note": "One number for HRA programs. Press 2 for SNAP only, press 3 for Medicaid, press 4 for housing or rent help, or press 5 for help because of a disability."
+   }
+  ],
+  "places": [
+   {
+    "name": "Bayswater Point State Park",
+    "note": "A free 12-acre state park at 1479 Point Breeze Place, open every day of the year from 8 am to sunset, with trails, picnicking, bird watching and fishing."
+   }
+  ],
+  "sources": [
+   [
+    "JASA: Older Adult Centers",
+    "https://jasa.org/services/older-adult-centers"
+   ],
+   [
+    "JASA Brookdale Village OAC: August 2026 calendar and menu",
+    "https://www.jasa.org/sites/default/files/inline-files/JASA%20Brookdale%20Village%20OAC%20August%202026%20Calendar%20-%20Activities%20%26%20Menu.pdf"
+   ],
+   [
+    "NYC Aging: Queens older adult centers and NORCs (addresses, phones, hours)",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/about/QUEENS-CLEAN-2.pdf"
+   ],
+   [
+    "Queens Public Library: Far Rockaway",
+    "https://www.queenslibrary.org/about-us/locations/far-rockaway"
+   ],
+   [
+    "Queens Public Library: Locations (addresses and phones)",
+    "https://queenslibrary.org/index.php/about-us/locations"
+   ],
+   [
+    "NYC Design and Construction: New Far Rockaway Library opens (July 30, 2024)",
+    "https://www.nyc.gov/site/ddc/about/press-releases/2024/pr-073024-FarRockawayLibrary.page"
+   ],
+   [
+    "NY State Parks: Bayswater Point State Park",
+    "https://parks.ny.gov/visit/state-parks/bayswater-point-state-park"
+   ],
+   [
+    "MTA: Access-A-Ride Paratransit",
+    "https://www.mta.info/accessibility/paratransit"
+   ],
+   [
+    "MTA: Contact Access-A-Ride",
+    "https://www.mta.info/accessibility/access-a-ride/contact"
+   ],
+   [
+    "MTA: Access-A-Ride fare policy",
+    "https://www.mta.info/accessibility/access-a-ride/policies-and-forms/fare-policy"
+   ],
+   [
+    "MTA: Reduced-Fare program",
+    "https://www.mta.info/fares-tolls/subway-bus/reduced-fare"
+   ],
+   [
+    "NYC Aging: NY Connects",
+    "https://www.nyc.gov/site/dfta/services/ny-connects.page"
+   ],
+   [
+    "NYC Aging: Older Adult Centers",
+    "https://www.nyc.gov/site/dfta/services/older-adult-center.page"
+   ],
+   [
+    "NYC Aging: Transportation",
+    "https://www.nyc.gov/site/dfta/services/transportation.page"
+   ],
+   [
+    "NYC Aging: Health Insurance Assistance (HIICAP)",
+    "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page"
+   ],
+   [
+    "NYC HRA: Contact HRA",
+    "https://www.nyc.gov/site/hra/about/contact.page"
+   ]
+  ],
+  "updated": "2026-12-29",
+  "checked": "2026-12-29"
+ },
+ {
   "slug": "financial-district-manhattan-ny",
   "name": "Financial District and Battery Park City",
   "county": "manhattan",
@@ -4629,6 +5034,212 @@
   "checked": "2026-12-26"
  },
  {
+  "slug": "freeport-ny",
+  "name": "Freeport",
+  "intro": "The Village of Freeport runs a Senior Center inside the Freeport Recreation Center on East Merrick Road, with a lounge, computers, billiards, card tables and a small library for people 60 and older. Sea Breeze Park at the foot of the Nautical Mile has a waterside boardwalk with benches.",
+  "seniorCenter": {
+   "name": "Freeport Senior Center (Freeport Recreation Center)",
+   "address": "130 East Merrick Road, Freeport, NY 11520",
+   "phone": "516-771-4194",
+   "url": "https://freeportny.gov/297/Senior-Center",
+   "notes": "Run by the Village of Freeport for seniors age 60 and older. Everyone needs an annual activity card or an annual membership plan to use the center. The village's 2025-26 Fall/Winter Recreation Center brochure listed a 12-month senior membership at $180 for residents and $245 for non-residents. That was that season's rate, so call to confirm the current price. The Recreation Center's main line is 516-377-2314. The same brochure listed a Thursday 10 am chair yoga class with its own fee."
+  },
+  "transport": {
+   "name": "NICE Able-Ride (Nassau County paratransit)",
+   "phone": "516-228-4000",
+   "url": "https://nicebus.com/Able-Ride/How-to-Ride",
+   "notes": "Shared-ride service for people with disabilities who cannot use NICE buses. Trips must start and end within 3/4 mile of a NICE bus route while that route is running, including weekends and holidays. The one-way fare is $4.00, paid in exact cash (the driver cannot make change) or with a ticket from a 20-trip book. One personal care attendant listed on the rider's ID card rides free; guests pay the fare. Reservations are taken seven days a week (weekdays, Saturday and Sunday), 8:30 am to 5 pm, and trips can be booked up to seven days ahead. NICE also offers Able-Ride web booking. Pickups are scheduled in a 30-minute window. Apply first: Part A is filled out by the rider or a representative and Part B by a licensed health care professional (call and press 4 for an application). Processing can take up to 21 days."
+  },
+  "library": {
+   "name": "Freeport Memorial Library",
+   "address": "144 West Merrick Road, Freeport, NY 11520",
+   "phone": "516-379-3274",
+   "url": "https://freeportlibrary.info/",
+   "notes": "Call or check the library's site for this week's hours and programs."
+  },
+  "more": [
+   {
+    "name": "Nassau County Office for the Aging and NY Connects",
+    "phone": "516-227-8900",
+    "url": "https://www.nassaucountyny.gov/DocumentCenter/View/54271",
+    "note": "Part of the Department of Human Services at 60 Charles Lindbergh Boulevard in Uniondale. Call NY Connects at this number for in-home help, home delivered meals, caregiver support and other county aging programs."
+   },
+   {
+    "name": "HIICAP for Nassau (Family & Children's Association)",
+    "phone": "516-485-3754",
+    "url": "https://www.nassaucountyny.gov/5508/Supportive-Services",
+    "note": "Free counseling on Medicare, drug plans and other health insurance. The county lists Family & Children's Association as the Nassau HIICAP provider."
+   },
+   {
+    "name": "Nassau County Department of Social Services",
+    "phone": "516-227-8519",
+    "url": "https://www.nassaucountyny.gov/2672/DSS-Home",
+    "note": "General information line for Medicaid, SNAP (food stamps) and home energy assistance. 60 Charles Lindbergh Boulevard, Uniondale. Open Monday to Friday, 8 am to 3 pm."
+   }
+  ],
+  "places": [
+   {
+    "name": "Sea Breeze Park",
+    "note": "Five acres at the foot of the Nautical Mile, overlooking Freeport Bay, with a boardwalk and benches along the water's edge and a building with restrooms. Free movie nights run on Friday nights in July and August."
+   },
+   {
+    "name": "Water Front Park",
+    "note": "At 957 South Long Beach Avenue, with waterfront walking paths, a fishing area, a gazebo at the water's edge, picnic pavilions and restrooms."
+   }
+  ],
+  "sources": [
+   [
+    "Village of Freeport: Senior Center",
+    "https://freeportny.gov/297/Senior-Center"
+   ],
+   [
+    "Village of Freeport: Recreation Center Fall/Winter brochure 2025-26",
+    "https://www.freeportny.gov/DocumentCenter/View/14402/Rec-Center-Fall-Winter-brochure-2526"
+   ],
+   [
+    "Village of Freeport: Parks",
+    "https://freeportny.gov/38/Parks"
+   ],
+   [
+    "Freeport Memorial Library",
+    "https://freeportlibrary.info/"
+   ],
+   [
+    "NICE: Able-Ride, How to Ride",
+    "https://nicebus.com/Able-Ride/How-to-Ride"
+   ],
+   [
+    "NICE: Able-Ride Ticket Books and Fares",
+    "https://nicebus.com/Able-Ride/Fares-Ticket-Books"
+   ],
+   [
+    "NICE: Able-Ride Rider's Guide (July 2026)",
+    "https://www.nicebus.com/NICE/media/assets/img/FTA_Flipped_Combined_English_Spanish_Riders-Guide_July_2026.pdf"
+   ],
+   [
+    "Nassau County OFA: Programs flyer",
+    "https://www.nassaucountyny.gov/DocumentCenter/View/54271"
+   ],
+   [
+    "Nassau County OFA: Supportive Services",
+    "https://www.nassaucountyny.gov/5508/Supportive-Services"
+   ],
+   [
+    "Nassau County DSS",
+    "https://www.nassaucountyny.gov/2672/DSS-Home"
+   ],
+   [
+    "Nassau County OFA: Senior Centers",
+    "https://www.nassaucountyny.gov/5425/Senior-Centers"
+   ]
+  ],
+  "county": "nassau",
+  "countyName": "Nassau County",
+  "updated": "2026-12-29",
+  "checked": "2026-12-29"
+ },
+ {
+  "slug": "garden-city-ny",
+  "name": "Garden City",
+  "intro": "Garden City Recreation and Parks runs a Senior Center at 6 Golf Club Lane, behind the old Lord and Taylor parking lot off 11th Street, for village residents 60 and older. It offers chair exercise, tai chi, meditation, yoga, game days, speakers and lunches.",
+  "seniorCenter": {
+   "name": "Garden City Senior Center (Recreation and Parks)",
+   "address": "6 Golf Club Lane, Garden City, NY 11530",
+   "phone": "516-465-4075",
+   "url": "https://gardencityrecreation.org/home-4",
+   "notes": "Open 9 am to 4:30 pm. Participants must be 60 or older and live in the Incorporated Village of Garden City. The village lists bocce, card rooms, a pool room and a picnic area. Call for this month's schedule and lunch dates. The county lists no Office for the Aging meal site inside Garden City; call NY Connects (516-227-8900) to find the nearest one."
+  },
+  "transport": {
+   "name": "NICE Able-Ride (Nassau County paratransit)",
+   "phone": "516-228-4000",
+   "url": "https://nicebus.com/Able-Ride/How-to-Ride",
+   "notes": "Shared-ride service for people with disabilities who cannot use NICE buses. Trips must start and end within 3/4 mile of a NICE bus route while that route is running, including weekends and holidays. The one-way fare is $4.00, paid in exact cash (the driver cannot make change) or with a ticket from a 20-trip book. One personal care attendant listed on the rider's ID card rides free; guests pay the fare. Reservations are taken seven days a week (weekdays, Saturday and Sunday), 8:30 am to 5 pm, and trips can be booked up to seven days ahead. NICE also offers Able-Ride web booking. Pickups are scheduled in a 30-minute window. Apply first: Part A is filled out by the rider or a representative and Part B by a licensed health care professional (call and press 4 for an application). Processing can take up to 21 days."
+  },
+  "library": {
+   "name": "Garden City Public Library",
+   "address": "60 Seventh Street, Garden City, NY 11530",
+   "phone": "516-742-8405",
+   "url": "https://gardencityny.net/197",
+   "notes": "The village's library page says the library will be closed on Sundays for the summer of 2027, starting Sunday, June 20, 2027. Check the library's page for this week's hours."
+  },
+  "more": [
+   {
+    "name": "Village of Garden City Recreation and Parks",
+    "phone": "516-465-4000",
+    "url": "https://gardencityny.net/211/Recreation-Parks",
+    "note": "Recreation and Parks administrative office at 108 Rockaway Avenue. Call the village main line, 516-465-4000, or the Senior Center at 516-465-4075."
+   },
+   {
+    "name": "Nassau County Office for the Aging and NY Connects",
+    "phone": "516-227-8900",
+    "url": "https://www.nassaucountyny.gov/DocumentCenter/View/54271",
+    "note": "Part of the Department of Human Services at 60 Charles Lindbergh Boulevard in Uniondale. Call NY Connects at this number for in-home help, home delivered meals, caregiver support and other county aging programs."
+   },
+   {
+    "name": "HIICAP for Nassau (Family & Children's Association)",
+    "phone": "516-485-3754",
+    "url": "https://www.nassaucountyny.gov/5508/Supportive-Services",
+    "note": "Free counseling on Medicare, drug plans and other health insurance. The county lists Family & Children's Association as the Nassau HIICAP provider."
+   },
+   {
+    "name": "Nassau County Department of Social Services",
+    "phone": "516-227-8519",
+    "url": "https://www.nassaucountyny.gov/2672/DSS-Home",
+    "note": "General information line for Medicaid, SNAP (food stamps) and home energy assistance. 60 Charles Lindbergh Boulevard, Uniondale. Open Monday to Friday, 8 am to 3 pm."
+   }
+  ],
+  "sources": [
+   [
+    "Garden City Recreation and Parks: Senior Center",
+    "https://gardencityrecreation.org/home-4"
+   ],
+   [
+    "Village of Garden City: Recreation and Parks",
+    "https://gardencityny.net/211/Recreation-Parks"
+   ],
+   [
+    "Village of Garden City: The Senior Center",
+    "https://gardencityny.net/221/The-Senior-Center---A-Community-Resource"
+   ],
+   [
+    "Village of Garden City: Public Library",
+    "https://gardencityny.net/197"
+   ],
+   [
+    "NICE: Able-Ride, How to Ride",
+    "https://nicebus.com/Able-Ride/How-to-Ride"
+   ],
+   [
+    "NICE: Able-Ride Ticket Books and Fares",
+    "https://nicebus.com/Able-Ride/Fares-Ticket-Books"
+   ],
+   [
+    "NICE: Able-Ride Rider's Guide (July 2026)",
+    "https://www.nicebus.com/NICE/media/assets/img/FTA_Flipped_Combined_English_Spanish_Riders-Guide_July_2026.pdf"
+   ],
+   [
+    "Nassau County OFA: Programs flyer",
+    "https://www.nassaucountyny.gov/DocumentCenter/View/54271"
+   ],
+   [
+    "Nassau County OFA: Supportive Services",
+    "https://www.nassaucountyny.gov/5508/Supportive-Services"
+   ],
+   [
+    "Nassau County DSS",
+    "https://www.nassaucountyny.gov/2672/DSS-Home"
+   ],
+   [
+    "Nassau County OFA: Senior Centers",
+    "https://www.nassaucountyny.gov/5425/Senior-Centers"
+   ]
+  ],
+  "county": "nassau",
+  "countyName": "Nassau County",
+  "updated": "2026-12-29",
+  "checked": "2026-12-29"
+ },
+ {
   "slug": "garrison-ny",
   "name": "Garrison",
   "county": "putnam",
@@ -4683,6 +5294,117 @@
   ],
   "updated": "2026-11-25",
   "checked": "2026-11-25"
+ },
+ {
+  "slug": "glen-cove-ny",
+  "name": "Glen Cove",
+  "intro": "The Glen Cove Senior Center at 130 Glen Street serves people 60 and older with lunch, exercise, card games, trips and an adult day program for people living with cognitive and physical frailties. It also runs curb-to-curb transportation, and Garvies Point Preserve, with about five miles of marked trails, is on Barry Drive in Glen Cove.",
+  "seniorCenter": {
+   "name": "Glen Cove Senior Center",
+   "address": "130 Glen Street, Glen Cove, NY 11542",
+   "phone": "516-759-9610",
+   "url": "https://www.nassaucountyny.gov/5425/Senior-Centers",
+   "notes": "Funded by the City of Glen Cove, the Nassau County and New York State Offices for the Aging and the Older Americans Act, for people 60 and older living in Nassau County. The county lists it as a lunch site open Monday to Friday, 9 am to 5 pm, serving Glen Cove, Glen Head, Glenwood Landing and Sea Cliff. Reserve lunch and the bus at 516-676-6182 by noon at least two business days ahead. The monthly newsletter lists classes such as tai chi, Zumba and yoga, bingo, bridge and mahjong, plus SNAP help by appointment."
+  },
+  "transport": {
+   "name": "NICE Able-Ride (Nassau County paratransit)",
+   "phone": "516-228-4000",
+   "url": "https://nicebus.com/Able-Ride/How-to-Ride",
+   "notes": "Shared-ride service for people with disabilities who cannot use NICE buses. Trips must start and end within 3/4 mile of a NICE bus route while that route is running, including weekends and holidays. NICE lists Glen Cove as only partly served, so call to check your parent's exact address before applying. The one-way fare is $4.00, paid in exact cash (the driver cannot make change) or with a ticket from a 20-trip book. One personal care attendant listed on the rider's ID card rides free; guests pay the fare. Reservations are taken seven days a week (weekdays, Saturday and Sunday), 8:30 am to 5 pm, and trips can be booked up to seven days ahead. NICE also offers Able-Ride web booking. Pickups are scheduled in a 30-minute window. Apply first: Part A is filled out by the rider or a representative and Part B by a licensed health care professional (call and press 4 for an application). Processing can take up to 21 days."
+  },
+  "library": {
+   "name": "Glen Cove Public Library",
+   "address": "4 Glen Cove Avenue, Glen Cove, NY 11542",
+   "phone": "516-676-2130",
+   "url": "https://www.glencovelibrary.org/?p=1822",
+   "notes": "The library offers home delivery of books, movies and magazines to Glen Cove families, and an agency card for assisted living residences and nursing homes. Check the library's site for this week's hours."
+  },
+  "more": [
+   {
+    "name": "Glen Cove Senior Center bus and lunch line",
+    "phone": "516-676-6182",
+    "url": "https://www.nassaucountyny.gov/5425/Senior-Centers",
+    "note": "The center offers curb-to-curb transportation, and the county lists food shopping and transportation among its services. Call this line to book rides and lunch."
+   },
+   {
+    "name": "Nassau County Office for the Aging and NY Connects",
+    "phone": "516-227-8900",
+    "url": "https://www.nassaucountyny.gov/DocumentCenter/View/54271",
+    "note": "Part of the Department of Human Services at 60 Charles Lindbergh Boulevard in Uniondale. Call NY Connects at this number for in-home help, home delivered meals, caregiver support and other county aging programs."
+   },
+   {
+    "name": "HIICAP for Nassau (Family & Children's Association)",
+    "phone": "516-485-3754",
+    "url": "https://www.nassaucountyny.gov/5508/Supportive-Services",
+    "note": "Free counseling on Medicare, drug plans and other health insurance. The county lists Family & Children's Association as the Nassau HIICAP provider."
+   },
+   {
+    "name": "Nassau County Department of Social Services",
+    "phone": "516-227-8519",
+    "url": "https://www.nassaucountyny.gov/2672/DSS-Home",
+    "note": "General information line for Medicaid, SNAP (food stamps) and home energy assistance. 60 Charles Lindbergh Boulevard, Uniondale. Open Monday to Friday, 8 am to 3 pm."
+   }
+  ],
+  "places": [
+   {
+    "name": "Garvies Point Museum and Preserve",
+    "note": "A 62-acre county preserve on Barry Drive with about five miles of marked nature trails, including trails for the blind. The museum is open Tuesday to Saturday, 10 am to 4 pm, and adult admission is $5. Call 516-571-8010 before you go."
+   }
+  ],
+  "sources": [
+   [
+    "Glen Cove Senior Center: June 2026 newsletter (center's own site)",
+    "https://cdn.townweb.com/glencoveseniorcenter.com/wp-content/uploads/2026/06/June-Newsletter_2026.pdf"
+   ],
+   [
+    "Glen Cove Public Library: services and contact",
+    "https://www.glencovelibrary.org/?p=1822"
+   ],
+   [
+    "Nassau County: Garvies Point Museum",
+    "https://www.nassaucountyny.gov/4475/Garvies-Point-Museum"
+   ],
+   [
+    "Nassau County: Garvies Point Museum and Preserve",
+    "https://www.nassaucountyny.gov/2821/Garvies-Point-Museum-and-Preserve"
+   ],
+   [
+    "NICE: Able-Ride, How to Ride",
+    "https://nicebus.com/Able-Ride/How-to-Ride"
+   ],
+   [
+    "NICE: Able-Ride Ticket Books and Fares",
+    "https://nicebus.com/Able-Ride/Fares-Ticket-Books"
+   ],
+   [
+    "NICE: Able-Ride Rider's Guide (July 2026)",
+    "https://www.nicebus.com/NICE/media/assets/img/FTA_Flipped_Combined_English_Spanish_Riders-Guide_July_2026.pdf"
+   ],
+   [
+    "Nassau County OFA: Programs flyer",
+    "https://www.nassaucountyny.gov/DocumentCenter/View/54271"
+   ],
+   [
+    "Nassau County OFA: Supportive Services",
+    "https://www.nassaucountyny.gov/5508/Supportive-Services"
+   ],
+   [
+    "Nassau County DSS",
+    "https://www.nassaucountyny.gov/2672/DSS-Home"
+   ],
+   [
+    "Nassau County OFA: Senior Centers",
+    "https://www.nassaucountyny.gov/5425/Senior-Centers"
+   ],
+   [
+    "Nassau County OFA: Nutrition Programs",
+    "https://www.nassaucountyny.gov/1485/Nutrition-Programs"
+   ]
+  ],
+  "county": "nassau",
+  "countyName": "Nassau County",
+  "updated": "2026-12-29",
+  "checked": "2026-12-29"
  },
  {
   "slug": "goshen-ny",
@@ -4939,6 +5661,133 @@
   "countyName": "Westchester County",
   "updated": "2026-11-25",
   "checked": "2026-11-25"
+ },
+ {
+  "slug": "greenpoint-brooklyn-ny",
+  "name": "Greenpoint",
+  "county": "brooklyn",
+  "countyName": "Brooklyn (Kings County)",
+  "intro": "In Greenpoint, Leonard Street links the Pete McGuinness Older Adult Center at number 715 with the Greenpoint Library at Norman Avenue. The library opened in a new building in October 2020 as the Greenpoint Library and Environmental Education Center, with a rooftop garden watered from a rain cistern.",
+  "seniorCenter": {
+   "name": "Pete McGuinness Older Adult Center (Catholic Charities Brooklyn and Queens)",
+   "address": "715 Leonard Street, Brooklyn, NY 11222",
+   "phone": "718-383-1940",
+   "url": "https://www.ccbq.org/older-adult-centers/pete-mcguinness-older-adult-center/",
+   "notes": "Open Monday to Friday, 8 am to 4 pm. NYC Aging lists it as an older adult center. Photos on its page show an emergency preparedness class, a Father's Day event and advisory board meetings. The center posts its monthly activity calendar and lunch menu on its web page. Catholic Charities says its older adult centers offer meals, exercise and healthy-aging programs, benefits counseling, computer classes, cultural events, trips and transportation for people 60 and older; call to ask which of these run at this center."
+  },
+  "transport": {
+   "name": "Access-A-Ride (MTA paratransit)",
+   "phone": "877-337-2017",
+   "url": "https://www.mta.info/accessibility/paratransit",
+   "notes": "Paratransit service for people whose disabilities keep them from using buses or the subway. It runs 24 hours a day, seven days a week, including holidays, in all five boroughs. The fare is the same as the full subway and bus fare, paid to the driver in exact change. A personal care attendant rides free when PCA is noted on the rider's Access-A-Ride ID card. Press 2 to book a trip one to two days ahead (agents 7 am to 5 pm, every day), or press 4 for eligibility and applications (9 am to 5 pm, Monday to Friday). Anyone 65 or older can also get the MTA Reduced Fare, $1.50 a ride on the subway and local buses, and can usually get the Reduced-Fare OMNY card the same day by signing up in person."
+  },
+  "library": {
+   "name": "Greenpoint Library and Environmental Education Center",
+   "address": "107 Norman Avenue, Brooklyn, NY 11222",
+   "phone": "718-389-4394",
+   "url": "https://www.bklynlibrary.org/locations/greenpoint",
+   "notes": "At Norman Avenue and Leonard Street, near the G train and the B24, B43, B48 and B62 buses. The new building opened in October 2020 at more than 15,000 square feet, twice the size of the old branch. It has a rooftop demonstration garden, a second-floor reading garden and windows that mark the solstices and equinoxes. Fully accessible. Offers laptop loans, meeting rooms, printing with pickup and an after-hours book drop, and you can borrow up to three tools at a time from its tool library. Check the branch page for this week's hours."
+  },
+  "more": [
+   {
+    "name": "NY Connects Brooklyn (PSS)",
+    "phone": "718-671-6200",
+    "url": "https://www.nyc.gov/site/dfta/services/ny-connects.page",
+    "note": "Free, objective help finding long-term care and support, including home care referrals, caregiver support groups and help applying for benefits. PSS runs NY Connects in Brooklyn for NYC Aging. Call for hours."
+   },
+   {
+    "name": "Aging Connect (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/transportation.page",
+    "note": "NYC Aging's main line (212-AGING-NYC). Ask about rides to essential medical and social service appointments for residents 60 and older who cannot use public transit, and about other older adult centers near your parent."
+   },
+   {
+    "name": "HIICAP Medicare counseling (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page",
+    "note": "Free, confidential help with Medicare Parts A, B, C and D, Medigap, EPIC, the Medicare Savings Program and Extra Help. Call Aging Connect to reach a counselor."
+   },
+   {
+    "name": "DSS OneNumber (NYC Human Resources Administration)",
+    "phone": "718-557-1399",
+    "url": "https://www.nyc.gov/site/hra/about/contact.page",
+    "note": "One number for HRA programs. Press 2 for SNAP only, press 3 for Medicaid, press 4 for housing or rent help, or press 5 for help because of a disability."
+   }
+  ],
+  "places": [
+   {
+    "name": "McCarren Park",
+    "note": "A city park in Greenpoint and Williamsburg, first called Greenpoint Park and renamed in 1909. Its 1936 pool reopened in 2012, and in 2013 a concrete plaza in the park became northern Brooklyn's first public ice rink. Check NYC Parks for pool and rink seasons and fees."
+   }
+  ],
+  "sources": [
+   [
+    "NYC Aging: Brooklyn older adult programs list",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/about/Brooklyn-List-CLEAN-2.pdf"
+   ],
+   [
+    "Catholic Charities Brooklyn and Queens: Older Adult Services 2026",
+    "https://www.ccbq.org/wp-content/uploads/2026/02/CCBQ-Older-Adult-Services-2026_v2.pdf"
+   ],
+   [
+    "Catholic Charities: Pete McGuinness Older Adult Center",
+    "https://www.ccbq.org/older-adult-centers/pete-mcguinness-older-adult-center/"
+   ],
+   [
+    "Brooklyn Public Library: Greenpoint Library and Environmental Education Center",
+    "https://www.bklynlibrary.org/locations/greenpoint"
+   ],
+   [
+    "Brooklyn Public Library: Greenpoint Library and Environmental Education Center opens to the public",
+    "https://www.bklynlibrary.org/media/press/greenpoint-library-and"
+   ],
+   [
+    "NYC Parks: McCarren Park history",
+    "https://www.nycgovparks.org/parks/mccarren-park/highlights/200"
+   ],
+   [
+    "Brooklyn Public Library: Closings and branches under renovation",
+    "https://bklynlibrary.org/locations/closings"
+   ],
+   [
+    "MTA: Access-A-Ride Paratransit",
+    "https://www.mta.info/accessibility/paratransit"
+   ],
+   [
+    "MTA: Contact Access-A-Ride",
+    "https://www.mta.info/accessibility/access-a-ride/contact"
+   ],
+   [
+    "MTA: Access-A-Ride fare policy",
+    "https://www.mta.info/accessibility/access-a-ride/policies-and-forms/fare-policy"
+   ],
+   [
+    "MTA: Reduced-Fare program",
+    "https://www.mta.info/fares-tolls/subway-bus/reduced-fare"
+   ],
+   [
+    "NYC Aging: NY Connects",
+    "https://www.nyc.gov/site/dfta/services/ny-connects.page"
+   ],
+   [
+    "NYC Aging: Transportation",
+    "https://www.nyc.gov/site/dfta/services/transportation.page"
+   ],
+   [
+    "NYC Aging: Health Insurance Assistance (HIICAP)",
+    "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page"
+   ],
+   [
+    "NYC HRA: Contact HRA",
+    "https://www.nyc.gov/site/hra/about/contact.page"
+   ],
+   [
+    "PSS: PSS grows in Brooklyn with NY Connects contract",
+    "https://pssusa.org/pss-grows-in-brooklyn-with-1-5-million-contract-from-ny-connects/"
+   ]
+  ],
+  "updated": "2026-12-29",
+  "checked": "2026-12-29"
  },
  {
   "slug": "greenwich-village-manhattan-ny",
@@ -5915,6 +6764,129 @@
   ],
   "updated": "2026-12-17",
   "checked": "2026-12-17"
+ },
+ {
+  "slug": "howard-beach-queens-ny",
+  "name": "Howard Beach",
+  "county": "queens",
+  "countyName": "Queens (Queens County)",
+  "intro": "Howard Beach is in southern Queens on Jamaica Bay, where the 20-acre Frank Charles Park, part of Gateway National Recreation Area, looks across the water toward JFK Airport. Catholic Charities runs the Howard Beach Older Adult Center on Cross Bay Boulevard, and the Howard Beach Library is on 156th Avenue.",
+  "seniorCenter": {
+   "name": "Howard Beach Older Adult Center (Catholic Charities Brooklyn and Queens)",
+   "address": "155-55 Cross Bay Boulevard, Howard Beach, NY 11414",
+   "phone": "718-738-8100",
+   "url": "https://www.ccbq.org/older-adult-centers/howard-beach-older-adult-center/",
+   "notes": "A Catholic Charities Neighborhood Services program, open Monday to Friday. The center page lists 8 am to 4 pm, its December 2026 newsletter lists 8:30 am to 4:30 pm and the NYC Aging list gives other hours, so call before a first visit. NYC Aging older adult center membership is free for New Yorkers 60 and older. The December 2026 calendar mixed brain teasers, a heart and muscles exercise class, tai chi, IntenSati, yoga, embroidery, crochet, rock painting, sign language, mahjong and card games, a smartphone photography lab and Friday dance parties with a DJ, plus talks on scam prevention and on Medicare for people with dementia. A case manager is on staff. The schedule changes, so check the center page for this month's newsletter and menu."
+  },
+  "transport": {
+   "name": "Access-A-Ride (MTA paratransit)",
+   "phone": "877-337-2017",
+   "url": "https://www.mta.info/accessibility/paratransit",
+   "notes": "Paratransit service for people whose disabilities keep them from using buses or the subway. It runs 24 hours a day, seven days a week, including holidays, in all five boroughs. The fare is the same as the full subway and bus fare, paid to the driver in exact change. A personal care attendant rides free when PCA is noted on the rider's Access-A-Ride ID card. Press 2 to book a trip one to two days ahead (agents 7 am to 5 pm, every day), or press 4 for eligibility and applications (9 am to 5 pm, Monday to Friday). Anyone 65 or older can also get the MTA Reduced Fare, $1.50 a ride on the subway and local buses, and can usually get the Reduced-Fare OMNY card the same day by signing up in person."
+  },
+  "library": {
+   "name": "Howard Beach Library",
+   "address": "92-06 156th Avenue, Howard Beach, NY 11414",
+   "phone": "718-641-7086",
+   "url": "https://www.queenslibrary.org/about-us/locations/howard-beach",
+   "notes": "A Queens Public Library branch with free Wi-Fi, free computers, classes and remote printing. The branch Wi-Fi reaches about 450 feet outside the building, even when it is closed. The Q11, Q21, Q41, Q52 and Q53 buses serve the branch, and there is free and metered parking in front and on nearby streets. Check the branch page for this week's hours."
+  },
+  "more": [
+   {
+    "name": "NY Connects Queens (Selfhelp Community Services)",
+    "phone": "718-559-4400",
+    "url": "https://www.nyc.gov/site/dfta/services/ny-connects.page",
+    "note": "Free, unbiased help finding long-term care and support, at home or in a nursing home or other residential setting, including home care referrals, caregiver support groups and help applying for benefits. Selfhelp Community Services runs NY Connects in Queens for NYC Aging. Open Monday to Friday, 9 am to 5 pm, and until 7 pm on Thursdays."
+   },
+   {
+    "name": "Aging Connect (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/transportation.page",
+    "note": "NYC Aging's main line (212-AGING-NYC). Ask about rides to essential medical and social service appointments for residents 60 and older who cannot use public transit, and about other older adult centers near your parent."
+   },
+   {
+    "name": "HIICAP Medicare counseling (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page",
+    "note": "Free, confidential help with Medicare Parts A, B, C and D, Medigap, EPIC, the Medicare Savings Program and Extra Help. Call Aging Connect to reach a counselor."
+   },
+   {
+    "name": "DSS OneNumber (NYC Human Resources Administration)",
+    "phone": "718-557-1399",
+    "url": "https://www.nyc.gov/site/hra/about/contact.page",
+    "note": "One number for HRA programs. Press 2 for SNAP only, press 3 for Medicaid, press 4 for housing or rent help, or press 5 for help because of a disability."
+   }
+  ],
+  "places": [
+   {
+    "name": "Frank Charles Park (Gateway National Recreation Area)",
+    "note": "About 20 acres on the edge of Jamaica Bay with a view of JFK Airport, run by the National Park Service since 1972. It has a picnic area, restrooms, parking, a playground and sports courts and fields, and people fish and kayak in the bay. Horseshoe crabs breed here in late spring and early summer."
+   }
+  ],
+  "sources": [
+   [
+    "Catholic Charities Brooklyn and Queens: Howard Beach Older Adult Center",
+    "https://www.ccbq.org/older-adult-centers/howard-beach-older-adult-center/"
+   ],
+   [
+    "Howard Beach OAC: December 2026 newsletter",
+    "https://www.ccbq.org/wp-content/uploads/2026/12/The-Howard-Beach-Gazette-OAC-Chronicle-December-2026.pdf"
+   ],
+   [
+    "NYC Aging: Queens older adult centers and NORCs (addresses, phones, hours)",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/about/QUEENS-CLEAN-2.pdf"
+   ],
+   [
+    "Queens Public Library: Howard Beach",
+    "https://www.queenslibrary.org/about-us/locations/howard-beach"
+   ],
+   [
+    "Queens Public Library: Locations (addresses and phones)",
+    "https://queenslibrary.org/index.php/about-us/locations"
+   ],
+   [
+    "National Park Service: Frank Charles Park",
+    "https://www.nps.gov/places/000/frank-charles-park.htm"
+   ],
+   [
+    "MTA: Access-A-Ride Paratransit",
+    "https://www.mta.info/accessibility/paratransit"
+   ],
+   [
+    "MTA: Contact Access-A-Ride",
+    "https://www.mta.info/accessibility/access-a-ride/contact"
+   ],
+   [
+    "MTA: Access-A-Ride fare policy",
+    "https://www.mta.info/accessibility/access-a-ride/policies-and-forms/fare-policy"
+   ],
+   [
+    "MTA: Reduced-Fare program",
+    "https://www.mta.info/fares-tolls/subway-bus/reduced-fare"
+   ],
+   [
+    "NYC Aging: NY Connects",
+    "https://www.nyc.gov/site/dfta/services/ny-connects.page"
+   ],
+   [
+    "NYC Aging: Older Adult Centers",
+    "https://www.nyc.gov/site/dfta/services/older-adult-center.page"
+   ],
+   [
+    "NYC Aging: Transportation",
+    "https://www.nyc.gov/site/dfta/services/transportation.page"
+   ],
+   [
+    "NYC Aging: Health Insurance Assistance (HIICAP)",
+    "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page"
+   ],
+   [
+    "NYC HRA: Contact HRA",
+    "https://www.nyc.gov/site/hra/about/contact.page"
+   ]
+  ],
+  "updated": "2026-12-29",
+  "checked": "2026-12-29"
  },
  {
   "slug": "huguenot-staten-island-ny",
@@ -6919,6 +7891,135 @@
   "countyName": "Westchester County",
   "updated": "2026-11-25",
   "checked": "2026-11-25"
+ },
+ {
+  "slug": "long-beach-ny",
+  "name": "Long Beach",
+  "intro": "The City of Long Beach runs its own senior program, Long Beach Senior Services, out of the Magnolia Community Center on Magnolia Boulevard, with about fifty wellness, cultural and recreational programs for residents 60 and older. Sign-ups open every Tuesday at 8 am for the following week, and the county lists the Point Lookout Senior Community Service Center, run by EAC Network, as the lunch site that serves Long Beach.",
+  "seniorCenter": {
+   "name": "Long Beach Senior Services (Magnolia Community Center)",
+   "address": "650 Magnolia Boulevard, Long Beach, NY 11561",
+   "phone": "516-431-3510",
+   "url": "https://www.longbeachny.gov/seniors",
+   "notes": "Run by the City of Long Beach for residents age 60 and over. Bring proof of Long Beach residency and a photo ID to join classes; register in person on the 2nd floor, back office. Call 516-431-3510 for reservations, class sign-ups and cancellations, or 516-431-3890 for general information. The office is open Monday to Friday, 9 am to 4 pm. Class registration opens every Tuesday at 8 am for the next week, and pickleball registration opens Wednesdays at 1 pm. You cannot leave a phone message to register for a class. The monthly calendar is on the city's senior calendar page."
+  },
+  "transport": {
+   "name": "NICE Able-Ride (Nassau County paratransit)",
+   "phone": "516-228-4000",
+   "url": "https://nicebus.com/Able-Ride/How-to-Ride",
+   "notes": "Shared-ride service for people with disabilities who cannot use NICE buses. Trips must start and end within 3/4 mile of a NICE bus route while that route is running, including weekends and holidays. NICE lists Long Beach as only partly served, so call to check your parent's exact address before applying. The one-way fare is $4.00, paid in exact cash (the driver cannot make change) or with a ticket from a 20-trip book. One personal care attendant listed on the rider's ID card rides free; guests pay the fare. Reservations are taken seven days a week (weekdays, Saturday and Sunday), 8:30 am to 5 pm, and trips can be booked up to seven days ahead. NICE also offers Able-Ride web booking. Pickups are scheduled in a 30-minute window. Apply first: Part A is filled out by the rider or a representative and Part B by a licensed health care professional (call and press 4 for an application). Processing can take up to 21 days."
+  },
+  "library": {
+   "name": "Long Beach Public Library",
+   "address": "111 West Park Avenue, Long Beach, NY 11561",
+   "phone": "516-432-7201",
+   "url": "https://longbeachlibrary.org/?p=7310",
+   "notes": "The main library's site links to a homebound service. Branches are at 903 West Beech Street in the West End (516-432-2704) and 79 Lido Boulevard in Point Lookout (516-432-3409). The library closes on Sundays in summer, through Labor Day weekend; check the library's site for this week's hours."
+  },
+  "more": [
+   {
+    "name": "Long Beach Transportation (city buses)",
+    "phone": "516-705-7395",
+    "url": "https://www.longbeachny.gov/transportation",
+    "note": "The city runs all bus service within Long Beach and Point Lookout, plus a trolley and a paratransit service. All buses are wheelchair accessible. The county says Long Beach residents 60 and over ride local buses at half fare outside rush hours and all day on weekends, with an ID card from the City Hall Transportation Director's Office (516-431-4445). The transportation line answers Monday to Friday, 9 am to 4 pm, except holidays."
+   },
+   {
+    "name": "Point Lookout Senior Community Service Center (EAC Network)",
+    "phone": "516-432-5555",
+    "url": "https://eac-network.org/senior-community-service-centers",
+    "note": "15 Parkside Drive, Point Lookout. Run by EAC Network. The county lists it as the senior center for Atlantic Beach, Lido Beach, Long Beach and Point Lookout, open Monday to Friday, 8:30 am to 4 pm, with lunch, a lending library and transportation. Make a meal reservation ahead; there is no fee, and a voluntary contribution is encouraged."
+   },
+   {
+    "name": "Nassau County Office for the Aging and NY Connects",
+    "phone": "516-227-8900",
+    "url": "https://www.nassaucountyny.gov/DocumentCenter/View/54271",
+    "note": "Part of the Department of Human Services at 60 Charles Lindbergh Boulevard in Uniondale. Call NY Connects at this number for in-home help, home delivered meals, caregiver support and other county aging programs."
+   },
+   {
+    "name": "HIICAP for Nassau (Family & Children's Association)",
+    "phone": "516-485-3754",
+    "url": "https://www.nassaucountyny.gov/5508/Supportive-Services",
+    "note": "Free counseling on Medicare, drug plans and other health insurance. The county lists Family & Children's Association as the Nassau HIICAP provider."
+   },
+   {
+    "name": "Nassau County Department of Social Services",
+    "phone": "516-227-8519",
+    "url": "https://www.nassaucountyny.gov/2672/DSS-Home",
+    "note": "General information line for Medicaid, SNAP (food stamps) and home energy assistance. 60 Charles Lindbergh Boulevard, Uniondale. Open Monday to Friday, 8 am to 3 pm."
+   }
+  ],
+  "places": [
+   {
+    "name": "Long Beach boardwalk and beaches",
+    "note": "Public restrooms sit along the boardwalk at several boulevards, and skateboards and e-bikes are not allowed on it at any time of year. In beach season the city lays Mobi Mats at many beaches and lends all-terrain beach chairs free on request at all beaches (call the Beach Patrol at 516-431-1810, 9 am to 3:30 pm, first come, first served)."
+   }
+  ],
+  "sources": [
+   [
+    "City of Long Beach: Senior Services",
+    "https://www.longbeachny.gov/seniors"
+   ],
+   [
+    "City of Long Beach: Senior calendar",
+    "https://www.longbeachny.gov/seniorcalendar"
+   ],
+   [
+    "City of Long Beach: Transportation",
+    "https://www.longbeachny.gov/transportation"
+   ],
+   [
+    "City of Long Beach: Beach FAQ",
+    "https://www.longbeachny.gov/beachfaq"
+   ],
+   [
+    "Long Beach Public Library: Locations and hours",
+    "https://longbeachlibrary.org/?p=7310"
+   ],
+   [
+    "NICE: Able-Ride, How to Ride",
+    "https://nicebus.com/Able-Ride/How-to-Ride"
+   ],
+   [
+    "NICE: Able-Ride Ticket Books and Fares",
+    "https://nicebus.com/Able-Ride/Fares-Ticket-Books"
+   ],
+   [
+    "NICE: Able-Ride Rider's Guide (July 2026)",
+    "https://www.nicebus.com/NICE/media/assets/img/FTA_Flipped_Combined_English_Spanish_Riders-Guide_July_2026.pdf"
+   ],
+   [
+    "Nassau County OFA: Programs flyer",
+    "https://www.nassaucountyny.gov/DocumentCenter/View/54271"
+   ],
+   [
+    "Nassau County OFA: Supportive Services",
+    "https://www.nassaucountyny.gov/5508/Supportive-Services"
+   ],
+   [
+    "Nassau County DSS",
+    "https://www.nassaucountyny.gov/2672/DSS-Home"
+   ],
+   [
+    "Nassau County OFA: Senior Centers",
+    "https://www.nassaucountyny.gov/5425/Senior-Centers"
+   ],
+   [
+    "EAC Network: Senior Community Service Centers",
+    "https://eac-network.org/senior-community-service-centers"
+   ],
+   [
+    "Nassau County OFA: Nutrition Programs",
+    "https://www.nassaucountyny.gov/1485/Nutrition-Programs"
+   ],
+   [
+    "Nassau County OFA: Transportation",
+    "https://www.nassaucountyny.gov/1499/Transportation"
+   ]
+  ],
+  "county": "nassau",
+  "countyName": "Nassau County",
+  "updated": "2026-12-29",
+  "checked": "2026-12-29"
  },
  {
   "slug": "long-island-city-queens-ny",
@@ -15402,6 +16503,147 @@
   "checked": "2026-11-25"
  },
  {
+  "slug": "williamsburg-brooklyn-ny",
+  "name": "Williamsburg",
+  "county": "brooklyn",
+  "countyName": "Brooklyn (Kings County)",
+  "intro": "Williamsburg sits on the East River, where the seven-acre Marsha P. Johnson State Park looks across to the Manhattan skyline. Catholic Charities runs the Northside Older Adult Center at 179 North 6th Street, which marked its 50th anniversary in June 2025, and the Williamsburgh Library on Division Avenue was built in 1903 with Andrew Carnegie's money.",
+  "seniorCenter": {
+   "name": "Northside Older Adult Center (Catholic Charities Brooklyn and Queens)",
+   "address": "179 North 6th Street, Brooklyn, NY 11211",
+   "phone": "718-387-2316",
+   "url": "https://www.ccbq.org/senior-centers/northside-senior-center",
+   "notes": "Open Monday to Friday, 8 am to 4 pm. NYC Aging lists it as an older adult center. In June 2025 the center opened a new elevator, paid for with a $365,000 New York City grant, so programs on its other floors could run again. At that time Catholic Charities listed classes in painting, gardening, crocheting, photography, music and dancing, a yearly painting exhibition, and a social worker who helps with Social Security, Medicaid, Medicare, food stamps and housing. The center posts its monthly activity calendar and lunch menu on its web page. The newsletter is not online; call 718-769-3579 to ask for it. Catholic Charities says its older adult centers offer meals, exercise and healthy-aging programs, benefits counseling, computer classes, cultural events, trips and transportation for people 60 and older; call to ask which of these run at this center."
+  },
+  "transport": {
+   "name": "Access-A-Ride (MTA paratransit)",
+   "phone": "877-337-2017",
+   "url": "https://www.mta.info/accessibility/paratransit",
+   "notes": "Paratransit service for people whose disabilities keep them from using buses or the subway. It runs 24 hours a day, seven days a week, including holidays, in all five boroughs. The fare is the same as the full subway and bus fare, paid to the driver in exact change. A personal care attendant rides free when PCA is noted on the rider's Access-A-Ride ID card. Press 2 to book a trip one to two days ahead (agents 7 am to 5 pm, every day), or press 4 for eligibility and applications (9 am to 5 pm, Monday to Friday). Anyone 65 or older can also get the MTA Reduced Fare, $1.50 a ride on the subway and local buses, and can usually get the Reduced-Fare OMNY card the same day by signing up in person."
+  },
+  "library": {
+   "name": "Williamsburgh Library",
+   "address": "240 Division Avenue, Brooklyn, NY 11211",
+   "phone": "718-302-3485",
+   "url": "https://www.bklynlibrary.org/locations/williamsburgh",
+   "notes": "At Division Avenue and Marcy Avenue. Built in 1903, it is one of 21 branches the library built with money from Andrew Carnegie, and at 26,000 square feet one of the borough's largest. Its two wings spread from a center atrium like an open book, and it became a New York City landmark in 2006. Fully accessible. Has meeting rooms and notary service by appointment. Check the branch page for this week's hours."
+  },
+  "more": [
+   {
+    "name": "NY Connects Brooklyn (PSS)",
+    "phone": "718-671-6200",
+    "url": "https://www.nyc.gov/site/dfta/services/ny-connects.page",
+    "note": "Free, objective help finding long-term care and support, including home care referrals, caregiver support groups and help applying for benefits. PSS runs NY Connects in Brooklyn for NYC Aging. Call for hours."
+   },
+   {
+    "name": "JASA Williamsburg Older Adult Center",
+    "phone": "718-388-6865",
+    "url": "https://jasa.org/services/older-adult-centers",
+    "note": "A second NYC Aging older adult center in the neighborhood, at 202 Graham Avenue (11206), run by JASA for adults 60 and older. Grab-and-go meals are offered. JASA says schedules and menus vary by site, so call the center for this month's calendar."
+   },
+   {
+    "name": "Aging Connect (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/transportation.page",
+    "note": "NYC Aging's main line (212-AGING-NYC). Ask about rides to essential medical and social service appointments for residents 60 and older who cannot use public transit, and about other older adult centers near your parent."
+   },
+   {
+    "name": "HIICAP Medicare counseling (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page",
+    "note": "Free, confidential help with Medicare Parts A, B, C and D, Medigap, EPIC, the Medicare Savings Program and Extra Help. Call Aging Connect to reach a counselor."
+   },
+   {
+    "name": "DSS OneNumber (NYC Human Resources Administration)",
+    "phone": "718-557-1399",
+    "url": "https://www.nyc.gov/site/hra/about/contact.page",
+    "note": "One number for HRA programs. Press 2 for SNAP only, press 3 for Medicaid, press 4 for housing or rent help, or press 5 for help because of a disability."
+   }
+  ],
+  "places": [
+   {
+    "name": "Marsha P. Johnson State Park",
+    "note": "A seven-acre state park on the East River at 90 Kent Avenue (11249), with views of the Manhattan skyline. Open 7 am to 10 pm daily and free to enter. There is no parking inside the park, only street parking nearby. Park office 718-782-2731."
+   }
+  ],
+  "sources": [
+   [
+    "NYC Aging: Brooklyn older adult programs list",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/about/Brooklyn-List-CLEAN-2.pdf"
+   ],
+   [
+    "Catholic Charities Brooklyn and Queens: Older Adult Services 2026",
+    "https://www.ccbq.org/wp-content/uploads/2026/02/CCBQ-Older-Adult-Services-2026_v2.pdf"
+   ],
+   [
+    "Catholic Charities: Northside Older Adult Center",
+    "https://www.ccbq.org/senior-centers/northside-senior-center"
+   ],
+   [
+    "Catholic Charities: Northside Older Adult Center elevator ribbon cutting and 50th anniversary",
+    "https://www.ccbq.org/the-catholic-charities-northside-older-adult-center-in-brooklyn-celebrated-its-elevator-ribbon-cutting-ceremony-50th-anniversary/"
+   ],
+   [
+    "JASA: Older Adult Centers",
+    "https://jasa.org/services/older-adult-centers"
+   ],
+   [
+    "Brooklyn Public Library: Williamsburgh Library",
+    "https://www.bklynlibrary.org/locations/williamsburgh"
+   ],
+   [
+    "Brooklyn Public Library: The Williamsburgh Branch",
+    "https://www.bklynlibrary.org/blog/2025/03/03/potw-williamsburgh-branch"
+   ],
+   [
+    "NYS Parks: Marsha P. Johnson State Park",
+    "https://parks.ny.gov/visit/state-parks/marsha-p-johnson-state-park-east-river-state-park"
+   ],
+   [
+    "Brooklyn Public Library: Closings and branches under renovation",
+    "https://bklynlibrary.org/locations/closings"
+   ],
+   [
+    "MTA: Access-A-Ride Paratransit",
+    "https://www.mta.info/accessibility/paratransit"
+   ],
+   [
+    "MTA: Contact Access-A-Ride",
+    "https://www.mta.info/accessibility/access-a-ride/contact"
+   ],
+   [
+    "MTA: Access-A-Ride fare policy",
+    "https://www.mta.info/accessibility/access-a-ride/policies-and-forms/fare-policy"
+   ],
+   [
+    "MTA: Reduced-Fare program",
+    "https://www.mta.info/fares-tolls/subway-bus/reduced-fare"
+   ],
+   [
+    "NYC Aging: NY Connects",
+    "https://www.nyc.gov/site/dfta/services/ny-connects.page"
+   ],
+   [
+    "NYC Aging: Transportation",
+    "https://www.nyc.gov/site/dfta/services/transportation.page"
+   ],
+   [
+    "NYC Aging: Health Insurance Assistance (HIICAP)",
+    "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page"
+   ],
+   [
+    "NYC HRA: Contact HRA",
+    "https://www.nyc.gov/site/hra/about/contact.page"
+   ],
+   [
+    "PSS: PSS grows in Brooklyn with NY Connects contract",
+    "https://pssusa.org/pss-grows-in-brooklyn-with-1-5-million-contract-from-ny-connects/"
+   ]
+  ],
+  "updated": "2026-12-29",
+  "checked": "2026-12-29"
+ },
+ {
   "slug": "woodbury-ny",
   "name": "Woodbury",
   "county": "orange",
@@ -15438,6 +16680,129 @@
   ],
   "updated": "2026-11-25",
   "checked": "2026-11-25"
+ },
+ {
+  "slug": "woodside-queens-ny",
+  "name": "Woodside",
+  "county": "queens",
+  "countyName": "Queens (Queens County)",
+  "intro": "Woodside is in western Queens, where the Woodside Doughboy statue has stood at Woodside and Roosevelt Avenues since Memorial Day 1923. Samaritan Daytop Village runs the Woodside Older Adult Center on Newtown Road, with breakfast and lunch on weekdays, and the Woodside Library is on Skillman Avenue.",
+  "seniorCenter": {
+   "name": "Woodside Older Adult Center (Samaritan Daytop Village)",
+   "address": "50-37 Newtown Road, Bldg. 19, Woodside, NY 11377",
+   "phone": "718-932-6916",
+   "url": "https://www.samaritanvillage.org/our-approach/for-older-adults/",
+   "notes": "Open Monday to Friday, 7:45 am to 3:45 pm, and closed on federal holidays. Members must be 60 or older (waived for people with disabilities), live in one of the five boroughs and show New York State ID. Breakfast is served from 8:30 to 9:30 am (members can contribute $1.50) and lunch from noon to 1 pm (members can contribute $2), and the meals are certified by NYC Aging. The center's brochure lists more than 30 free activities a week, including a walking club, yoga, dance and exercise, arts and crafts, bingo and ping pong, a movie club, computer labs, English as a Second Language classes, blood pressure checks twice a month and a weekly health talk. Case coordinators help with Social Security, Medicare and other benefits, mental health services and emergency assistance; call the center for an appointment. By subway, take the M or R train to 46th Street or Northern Boulevard; the Q18, Q66 and Q104 buses stop nearby. Street parking is limited, and there are meters along Northern Boulevard."
+  },
+  "transport": {
+   "name": "Access-A-Ride (MTA paratransit)",
+   "phone": "877-337-2017",
+   "url": "https://www.mta.info/accessibility/paratransit",
+   "notes": "Paratransit service for people whose disabilities keep them from using buses or the subway. It runs 24 hours a day, seven days a week, including holidays, in all five boroughs. The fare is the same as the full subway and bus fare, paid to the driver in exact change. A personal care attendant rides free when PCA is noted on the rider's Access-A-Ride ID card. Press 2 to book a trip one to two days ahead (agents 7 am to 5 pm, every day), or press 4 for eligibility and applications (9 am to 5 pm, Monday to Friday). Anyone 65 or older can also get the MTA Reduced Fare, $1.50 a ride on the subway and local buses, and can usually get the Reduced-Fare OMNY card the same day by signing up in person."
+  },
+  "library": {
+   "name": "Woodside Library",
+   "address": "54-22 Skillman Avenue, Woodside, NY 11377",
+   "phone": "718-429-4700",
+   "url": "https://www.queenslibrary.org/about-us/locations/woodside",
+   "notes": "A Queens Public Library branch with free Wi-Fi, free computers, classes and remote printing. The branch Wi-Fi reaches about 450 feet outside the building, even when it is closed. The Q18, Q32 and Q60 buses serve the branch, and there is street parking. Returns are taken only during open hours. Check the branch page for this week's hours."
+  },
+  "more": [
+   {
+    "name": "NY Connects Queens (Selfhelp Community Services)",
+    "phone": "718-559-4400",
+    "url": "https://www.nyc.gov/site/dfta/services/ny-connects.page",
+    "note": "Free, unbiased help finding long-term care and support, at home or in a nursing home or other residential setting, including home care referrals, caregiver support groups and help applying for benefits. Selfhelp Community Services runs NY Connects in Queens for NYC Aging. Open Monday to Friday, 9 am to 5 pm, and until 7 pm on Thursdays."
+   },
+   {
+    "name": "Aging Connect (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/transportation.page",
+    "note": "NYC Aging's main line (212-AGING-NYC). Ask about rides to essential medical and social service appointments for residents 60 and older who cannot use public transit, and about other older adult centers near your parent."
+   },
+   {
+    "name": "HIICAP Medicare counseling (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page",
+    "note": "Free, confidential help with Medicare Parts A, B, C and D, Medigap, EPIC, the Medicare Savings Program and Extra Help. Call Aging Connect to reach a counselor."
+   },
+   {
+    "name": "DSS OneNumber (NYC Human Resources Administration)",
+    "phone": "718-557-1399",
+    "url": "https://www.nyc.gov/site/hra/about/contact.page",
+    "note": "One number for HRA programs. Press 2 for SNAP only, press 3 for Medicaid, press 4 for housing or rent help, or press 5 for help because of a disability."
+   }
+  ],
+  "places": [
+   {
+    "name": "Doughboy Park (Woodside Doughboy)",
+    "note": "At Woodside and Roosevelt Avenues, 39th Road and 52nd Street. An over-life-size bronze soldier on a granite pedestal by sculptor Burt W. Johnson, dedicated on Memorial Day 1923 to Woodside residents who served in World War I. A 2007 marker lists 13 Woodside servicemen who died."
+   }
+  ],
+  "sources": [
+   [
+    "Samaritan Daytop Village: For Older Adults",
+    "https://www.samaritanvillage.org/our-approach/for-older-adults/"
+   ],
+   [
+    "Samaritan Daytop Village: Woodside Older Adult Center brochure",
+    "https://www.samaritanvillage.org/wp-content/uploads/2026/06/WoodsideOlder_ENGLISH_06-26.pdf"
+   ],
+   [
+    "NYC Aging: Queens older adult centers and NORCs (addresses, phones, hours)",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/about/QUEENS-CLEAN-2.pdf"
+   ],
+   [
+    "Queens Public Library: Woodside",
+    "https://www.queenslibrary.org/about-us/locations/woodside"
+   ],
+   [
+    "Queens Public Library: Locations (addresses and phones)",
+    "https://queenslibrary.org/index.php/about-us/locations"
+   ],
+   [
+    "NYC Parks: Doughboy Park, Woodside Doughboy",
+    "https://www.nycgovparks.org/parks/doughboy-plaza/monuments/1731"
+   ],
+   [
+    "MTA: Access-A-Ride Paratransit",
+    "https://www.mta.info/accessibility/paratransit"
+   ],
+   [
+    "MTA: Contact Access-A-Ride",
+    "https://www.mta.info/accessibility/access-a-ride/contact"
+   ],
+   [
+    "MTA: Access-A-Ride fare policy",
+    "https://www.mta.info/accessibility/access-a-ride/policies-and-forms/fare-policy"
+   ],
+   [
+    "MTA: Reduced-Fare program",
+    "https://www.mta.info/fares-tolls/subway-bus/reduced-fare"
+   ],
+   [
+    "NYC Aging: NY Connects",
+    "https://www.nyc.gov/site/dfta/services/ny-connects.page"
+   ],
+   [
+    "NYC Aging: Older Adult Centers",
+    "https://www.nyc.gov/site/dfta/services/older-adult-center.page"
+   ],
+   [
+    "NYC Aging: Transportation",
+    "https://www.nyc.gov/site/dfta/services/transportation.page"
+   ],
+   [
+    "NYC Aging: Health Insurance Assistance (HIICAP)",
+    "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page"
+   ],
+   [
+    "NYC HRA: Contact HRA",
+    "https://www.nyc.gov/site/hra/about/contact.page"
+   ]
+  ],
+  "updated": "2026-12-29",
+  "checked": "2026-12-29"
  },
  {
   "slug": "yonkers-ny",
