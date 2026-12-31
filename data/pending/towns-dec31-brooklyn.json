@@ -1,0 +1,414 @@
+[
+ {
+  "slug": "sunset-park-brooklyn-ny",
+  "name": "Sunset Park",
+  "county": "brooklyn",
+  "countyName": "Brooklyn (Kings County)",
+  "intro": "Sunset Park is in southwest Brooklyn, named for the hilltop park between 41st and 44th Streets where you can see the Statue of Liberty and the Manhattan skyline. NYU Langone runs a free older adult center at 4520 4th Avenue, and the Sunset Park Library stands on the same 4th Avenue corner at 51st Street where its branch first opened in 1905.",
+  "seniorCenter": {
+   "name": "Sunset Park Older Adult Center (NYU Langone Family Health Centers)",
+   "address": "4520 4th Avenue, Brooklyn, NY 11220",
+   "phone": "718-210-1050",
+   "url": "https://nyulangone.org/care-services/family-health-centers-at-nyu-langone/community-based-programs-family-health-centers-at-nyu-langone/older-adult-services-at-family-health-centers-at-nyu-langone",
+   "notes": "Open to anyone in New York City over 60. NYU Langone serves a hot lunch and runs daily recreation, education and health activities. Each month brings yoga, computer classes, field trips and arts and crafts. Staff offer supportive counseling and case assistance (help with forms, benefits and referrals). NYC Aging lists it as an older adult center. Call for hours and to join."
+  },
+  "transport": {
+   "name": "Access-A-Ride (MTA paratransit)",
+   "phone": "877-337-2017",
+   "url": "https://www.mta.info/accessibility/paratransit",
+   "notes": "Paratransit service for people whose disabilities keep them from using buses or the subway. It runs 24 hours a day, seven days a week, including holidays, in all five boroughs. The fare is the same as the full subway and bus fare, paid to the driver in exact change. A personal care attendant rides free when PCA is noted on the rider's Access-A-Ride ID card. Press 2 to book a trip one to two days ahead (agents 7 am to 5 pm, every day), or press 4 for eligibility and applications (9 am to 5 pm, Monday to Friday). Anyone 65 or older can also get the MTA Reduced Fare, $1.50 a ride on the subway and local buses, and can usually get the Reduced-Fare OMNY card the same day by signing up in person."
+  },
+  "library": {
+   "name": "Sunset Park Library",
+   "address": "5108 4th Avenue, Brooklyn, NY 11220",
+   "phone": "718-230-2255",
+   "url": "https://www.bklynlibrary.org/locations/Sunset-Park",
+   "notes": "At 4th Avenue and 51st Street. The branch opened as South Branch on December 9, 1905, in a Carnegie-funded building. Today's branch is a new building of just over 20,000 square feet with 49 affordable apartments above it, built with the Fifth Avenue Committee. Brooklyn Public Library lists it as partially accessible, so call ahead if your parent uses a wheelchair or walker. Has meeting rooms and notary service by appointment. Check the branch page for this week's hours."
+  },
+  "more": [
+   {
+    "name": "NY Connects Brooklyn (PSS)",
+    "phone": "718-671-6200",
+    "url": "https://www.nyc.gov/site/dfta/services/ny-connects.page",
+    "note": "Free, objective help finding long-term care and support, including home care referrals, caregiver support groups and help applying for benefits. PSS runs NY Connects in Brooklyn for NYC Aging. Call for hours."
+   },
+   {
+    "name": "CPC Brooklyn Older Adult Center (Chinese-American Planning Council)",
+    "phone": "347-833-1380",
+    "url": "https://cpc-nyc.org/programs/family-support/senior-services-brooklyn",
+    "note": "A second NYC Aging-funded center in Sunset Park, at 4101 8th Avenue (11232), for adults 60 and older. Open Monday to Friday, except holidays. Daily meals on site or grab-and-go, case assistance, help applying for benefits, and classes such as Tai Chi, Qigong, singing, dance, Mahjong, ESL and computers. CPC says the center has a waitlist (410 people when we checked), so call early."
+   },
+   {
+    "name": "Aging Connect (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/transportation.page",
+    "note": "NYC Aging's main line (212-AGING-NYC). Ask about rides to essential medical and social service appointments for residents 60 and older who cannot use public transit, and about other older adult centers near your parent."
+   },
+   {
+    "name": "HIICAP Medicare counseling (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page",
+    "note": "Free, confidential help with Medicare Parts A, B, C and D, Medigap, EPIC, the Medicare Savings Program and Extra Help. Call Aging Connect to reach a counselor."
+   },
+   {
+    "name": "DSS OneNumber (NYC Human Resources Administration)",
+    "phone": "718-557-1399",
+    "url": "https://www.nyc.gov/site/hra/about/contact.page",
+    "note": "One number for HRA programs. Press 2 for SNAP only, press 3 for Medicaid, press 4 for housing or rent help, or press 5 for help because of a disability."
+   }
+  ],
+  "places": [
+   {
+    "name": "Sunset Park (the park)",
+    "note": "Between 41st and 44th Streets and 5th and 7th Avenues. From the top of the hill you can see the Statue of Liberty, the Manhattan skyline and on clear days the hills of Staten Island and New Jersey. Walkways, a September 11th living memorial and a pool that opened in 1936 with adult lap swim in season. The recreation center is closed for reconstruction. Park information 718-965-6533."
+   }
+  ],
+  "sources": [
+   [
+    "NYU Langone: Older Adult Services at Family Health Centers",
+    "https://nyulangone.org/care-services/family-health-centers-at-nyu-langone/community-based-programs-family-health-centers-at-nyu-langone/older-adult-services-at-family-health-centers-at-nyu-langone"
+   ],
+   [
+    "NYU Langone: Family Health Centers older adult centers",
+    "https://nyulangone.org/fhcolderadult"
+   ],
+   [
+    "Chinese-American Planning Council: Brooklyn Older Adult Center",
+    "https://cpc-nyc.org/programs/family-support/senior-services-brooklyn"
+   ],
+   [
+    "Brooklyn Public Library: Sunset Park Library",
+    "https://www.bklynlibrary.org/locations/Sunset-Park"
+   ],
+   [
+    "Brooklyn Public Library: Sunset Park Library history",
+    "https://bklynlibrary.org/locations/sunset-park/history"
+   ],
+   [
+    "NYC Parks: Sunset Park",
+    "https://prd1.nycgovparks.org/parks/B087"
+   ],
+   [
+    "NYC Aging: Brooklyn older adult programs list",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/about/Brooklyn-List-CLEAN-2.pdf"
+   ],
+   [
+    "NYC Aging: Farmers Market Nutrition Program 2025 Brooklyn site list",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/about/fmnp/FMNP_2025_Masterlist_Webpage_Brooklyn.pdf"
+   ],
+   [
+    "MTA: Access-A-Ride Paratransit",
+    "https://www.mta.info/accessibility/paratransit"
+   ],
+   [
+    "MTA: Contact Access-A-Ride",
+    "https://www.mta.info/accessibility/access-a-ride/contact"
+   ],
+   [
+    "MTA: Access-A-Ride fare policy",
+    "https://www.mta.info/accessibility/access-a-ride/policies-and-forms/fare-policy"
+   ],
+   [
+    "MTA: Reduced-Fare program",
+    "https://www.mta.info/fares-tolls/subway-bus/reduced-fare"
+   ],
+   [
+    "NYC Aging: NY Connects",
+    "https://www.nyc.gov/site/dfta/services/ny-connects.page"
+   ],
+   [
+    "NYC Aging: Transportation",
+    "https://www.nyc.gov/site/dfta/services/transportation.page"
+   ],
+   [
+    "NYC Aging: Health Insurance Assistance (HIICAP)",
+    "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page"
+   ],
+   [
+    "NYC HRA: Contact HRA",
+    "https://www.nyc.gov/site/hra/about/contact.page"
+   ],
+   [
+    "PSS: PSS grows in Brooklyn with NY Connects contract",
+    "https://pssusa.org/pss-grows-in-brooklyn-with-1-5-million-contract-from-ny-connects/"
+   ]
+  ],
+  "updated": "2026-12-31"
+ },
+ {
+  "slug": "bushwick-brooklyn-ny",
+  "name": "Bushwick",
+  "county": "brooklyn",
+  "countyName": "Brooklyn (Kings County)",
+  "intro": "Bushwick is in north Brooklyn along the Queens line, with Knickerbocker Avenue as its main shopping street. RiseBoro runs the Ridgewood Bushwick Older Adult Center at 319 Stanhope Street, and the Washington Irving Library, the last of Brooklyn's 21 Carnegie libraries, has served the neighborhood from Irving Avenue since 1923.",
+  "seniorCenter": {
+   "name": "Ridgewood Bushwick Older Adult Center (RiseBoro Community Partnership)",
+   "address": "319 Stanhope Street, 1st Floor, Brooklyn, NY 11237",
+   "phone": "718-366-3038",
+   "url": "https://riseboro.org/program/older-adult-centers-clubs/",
+   "notes": "Open Monday to Friday, 8 am to 4 pm. RiseBoro serves hot meals at its centers and offers case assistance (information and referrals, housing help and benefits enrollment). This center also offers geriatric mental health counseling, in groups or one on one, with walk-in times. Members who need it can get daily transportation to and from the center. NYC Aging lists it as an older adult center. Call to ask about joining and this month's schedule."
+  },
+  "transport": {
+   "name": "Access-A-Ride (MTA paratransit)",
+   "phone": "877-337-2017",
+   "url": "https://www.mta.info/accessibility/paratransit",
+   "notes": "Paratransit service for people whose disabilities keep them from using buses or the subway. It runs 24 hours a day, seven days a week, including holidays, in all five boroughs. The fare is the same as the full subway and bus fare, paid to the driver in exact change. A personal care attendant rides free when PCA is noted on the rider's Access-A-Ride ID card. Press 2 to book a trip one to two days ahead (agents 7 am to 5 pm, every day), or press 4 for eligibility and applications (9 am to 5 pm, Monday to Friday). Anyone 65 or older can also get the MTA Reduced Fare, $1.50 a ride on the subway and local buses, and can usually get the Reduced-Fare OMNY card the same day by signing up in person."
+  },
+  "library": {
+   "name": "Washington Irving Library",
+   "address": "360 Irving Avenue, Brooklyn, NY 11237",
+   "phone": "718-628-8378",
+   "url": "https://www.bklynlibrary.org/locations/washington-irving",
+   "notes": "At Irving Avenue and Woodbine Street, a few blocks from the center. It was the 21st and final Carnegie library built in Brooklyn and has served Bushwick since 1923. Fully accessible. Has laptop loans, meeting rooms and printing. The Bushwick Library on Bushwick Avenue closed in June 2026 for a renovation expected to take about two years, so Washington Irving is the open branch to use. Check the branch page for this week's hours."
+  },
+  "more": [
+   {
+    "name": "NY Connects Brooklyn (PSS)",
+    "phone": "718-671-6200",
+    "url": "https://www.nyc.gov/site/dfta/services/ny-connects.page",
+    "note": "Free, objective help finding long-term care and support, including home care referrals, caregiver support groups and help applying for benefits. PSS runs NY Connects in Brooklyn for NYC Aging. Call for hours."
+   },
+   {
+    "name": "Hope Gardens Older Adult Center (RiseBoro)",
+    "phone": "718-455-1100",
+    "url": "https://riseboro.org/program/older-adult-centers-clubs/",
+    "note": "A second RiseBoro center in Bushwick, at 195 Linden Street (11221), listed by NYC Aging. Open Monday to Friday, 8 am to 4 pm, with hot meals and case assistance."
+   },
+   {
+    "name": "Aging Connect (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/transportation.page",
+    "note": "NYC Aging's main line (212-AGING-NYC). Ask about rides to essential medical and social service appointments for residents 60 and older who cannot use public transit, and about other older adult centers near your parent."
+   },
+   {
+    "name": "HIICAP Medicare counseling (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page",
+    "note": "Free, confidential help with Medicare Parts A, B, C and D, Medigap, EPIC, the Medicare Savings Program and Extra Help. Call Aging Connect to reach a counselor."
+   },
+   {
+    "name": "DSS OneNumber (NYC Human Resources Administration)",
+    "phone": "718-557-1399",
+    "url": "https://www.nyc.gov/site/hra/about/contact.page",
+    "note": "One number for HRA programs. Press 2 for SNAP only, press 3 for Medicaid, press 4 for housing or rent help, or press 5 for help because of a disability."
+   }
+  ],
+  "places": [
+   {
+    "name": "Maria Hernandez Park",
+    "note": "Between Irving and Knickerbocker Avenues, Starr and Suydam Streets, named for a Bushwick community leader. It has benches, an adult fitness area, a plaza with a performance stage and a labyrinth, and a comfort station near the Knickerbocker Avenue playground."
+   }
+  ],
+  "sources": [
+   [
+    "RiseBoro: Older Adult Centers and Clubs",
+    "https://riseboro.org/program/older-adult-centers-clubs/"
+   ],
+   [
+    "RiseBoro: Seniors",
+    "https://riseboro.org/division/seniors/"
+   ],
+   [
+    "Brooklyn Public Library: Washington Irving Library",
+    "https://www.bklynlibrary.org/locations/washington-irving"
+   ],
+   [
+    "Brooklyn Public Library: Bushwick Library",
+    "https://www.bklynlibrary.org/locations/bushwick"
+   ],
+   [
+    "NYC Parks: Maria Hernandez Park",
+    "https://php1-84.nycgovparks.org/parks/B016"
+   ],
+   [
+    "NYC Parks: Maria Hernandez Park history",
+    "https://php-cms.nycgovparks.org/parks/B016/history"
+   ],
+   [
+    "NYC Aging: Brooklyn older adult programs list",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/about/Brooklyn-List-CLEAN-2.pdf"
+   ],
+   [
+    "NYC Aging: Farmers Market Nutrition Program 2025 Brooklyn site list",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/about/fmnp/FMNP_2025_Masterlist_Webpage_Brooklyn.pdf"
+   ],
+   [
+    "MTA: Access-A-Ride Paratransit",
+    "https://www.mta.info/accessibility/paratransit"
+   ],
+   [
+    "MTA: Contact Access-A-Ride",
+    "https://www.mta.info/accessibility/access-a-ride/contact"
+   ],
+   [
+    "MTA: Access-A-Ride fare policy",
+    "https://www.mta.info/accessibility/access-a-ride/policies-and-forms/fare-policy"
+   ],
+   [
+    "MTA: Reduced-Fare program",
+    "https://www.mta.info/fares-tolls/subway-bus/reduced-fare"
+   ],
+   [
+    "NYC Aging: NY Connects",
+    "https://www.nyc.gov/site/dfta/services/ny-connects.page"
+   ],
+   [
+    "NYC Aging: Transportation",
+    "https://www.nyc.gov/site/dfta/services/transportation.page"
+   ],
+   [
+    "NYC Aging: Health Insurance Assistance (HIICAP)",
+    "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page"
+   ],
+   [
+    "NYC HRA: Contact HRA",
+    "https://www.nyc.gov/site/hra/about/contact.page"
+   ],
+   [
+    "PSS: PSS grows in Brooklyn with NY Connects contract",
+    "https://pssusa.org/pss-grows-in-brooklyn-with-1-5-million-contract-from-ny-connects/"
+   ]
+  ],
+  "updated": "2026-12-31"
+ },
+ {
+  "slug": "fort-greene-brooklyn-ny",
+  "name": "Fort Greene",
+  "county": "brooklyn",
+  "countyName": "Brooklyn (Kings County)",
+  "intro": "Fort Greene sits just east of Downtown Brooklyn around Fort Greene Park, where the Prison Ship Martyrs' Monument, designed by Stanford White, was dedicated in 1908. Fort Greene Council runs the Willoughby older adult center at 105 North Portland Avenue, and the Walt Whitman Library on Saint Edwards Street reopened in November 2026 after a $15 million renovation.",
+  "seniorCenter": {
+   "name": "Willoughby Older Adult Club (Fort Greene Council)",
+   "address": "105 North Portland Avenue, Brooklyn, NY 11205",
+   "phone": "718-875-1011",
+   "url": "https://www.fortgreenecouncil.org/willoughby",
+   "notes": "Between Myrtle and Park Avenues. Open Monday to Friday; Fort Greene Council's pages list both 8 am to 4 pm and 9 am to 5 pm, so call to confirm. Members must be 60 or older; bring proof of date of birth, a list of medications and an emergency contact to join. Breakfast is served 9 to 10 am and lunch noon to 1 pm. Activities include a choral group, crafts, Tai Chi, Stretch for Life, a walking club, nutrition talks, computer learning and trips, plus telephone reassurance calls. NYC Aging lists it as FGC Willoughby OAC."
+  },
+  "transport": {
+   "name": "Access-A-Ride (MTA paratransit)",
+   "phone": "877-337-2017",
+   "url": "https://www.mta.info/accessibility/paratransit",
+   "notes": "Paratransit service for people whose disabilities keep them from using buses or the subway. It runs 24 hours a day, seven days a week, including holidays, in all five boroughs. The fare is the same as the full subway and bus fare, paid to the driver in exact change. A personal care attendant rides free when PCA is noted on the rider's Access-A-Ride ID card. Press 2 to book a trip one to two days ahead (agents 7 am to 5 pm, every day), or press 4 for eligibility and applications (9 am to 5 pm, Monday to Friday). Anyone 65 or older can also get the MTA Reduced Fare, $1.50 a ride on the subway and local buses, and can usually get the Reduced-Fare OMNY card the same day by signing up in person."
+  },
+  "library": {
+   "name": "Walt Whitman Library",
+   "address": "93 Saint Edwards Street, Brooklyn, NY 11205",
+   "phone": "718-935-0244",
+   "url": "https://www.bklynlibrary.org/locations/walt-whitman",
+   "notes": "A Carnegie-funded branch on Saint Edwards Street, a short walk from the center. Governor Hochul's office announced on November 17, 2026 that a $15 million renovation was complete, adding 40 percent more public space inside, mezzanines and a renovated community room. Brooklyn Public Library lists it as fully accessible, with laptop loans, meeting rooms and printing. Check the branch page for this week's hours."
+  },
+  "more": [
+   {
+    "name": "NY Connects Brooklyn (PSS)",
+    "phone": "718-671-6200",
+    "url": "https://www.nyc.gov/site/dfta/services/ny-connects.page",
+    "note": "Free, objective help finding long-term care and support, including home care referrals, caregiver support groups and help applying for benefits. PSS runs NY Connects in Brooklyn for NYC Aging. Call for hours."
+   },
+   {
+    "name": "Grace Agard Harewood Older Adult Club (Fort Greene Council)",
+    "phone": "718-638-6910",
+    "url": "https://www.fortgreenecouncil.org/grace-agard-oac",
+    "note": "Another Fort Greene Council center, at 966 Fulton Street (11238) on the Clinton Hill side, listed by NYC Aging. Open Monday to Friday, 9 am to 5 pm, for people 60 and older, with lunch from 12:30 to 1:30 pm, Tai Chi for arthritis, blood pressure screening, a book club and computer classes."
+   },
+   {
+    "name": "Aging Connect (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/transportation.page",
+    "note": "NYC Aging's main line (212-AGING-NYC). Ask about rides to essential medical and social service appointments for residents 60 and older who cannot use public transit, and about other older adult centers near your parent."
+   },
+   {
+    "name": "HIICAP Medicare counseling (NYC Aging)",
+    "phone": "212-244-6469",
+    "url": "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page",
+    "note": "Free, confidential help with Medicare Parts A, B, C and D, Medigap, EPIC, the Medicare Savings Program and Extra Help. Call Aging Connect to reach a counselor."
+   },
+   {
+    "name": "DSS OneNumber (NYC Human Resources Administration)",
+    "phone": "718-557-1399",
+    "url": "https://www.nyc.gov/site/hra/about/contact.page",
+    "note": "One number for HRA programs. Press 2 for SNAP only, press 3 for Medicaid, press 4 for housing or rent help, or press 5 for help because of a disability."
+   }
+  ],
+  "places": [
+   {
+    "name": "Fort Greene Park",
+    "note": "Between Myrtle and DeKalb Avenues. Walk up the granite staircase to the Prison Ship Martyrs' Monument, dedicated on November 14, 1908, which stands on the high ground where Fort Putnam was built during the Revolution. The stairs are steep, so plan a flatter loop along the paths if walking is hard."
+   }
+  ],
+  "sources": [
+   [
+    "Fort Greene Council: Willoughby Neighborhood Senior Center",
+    "https://www.fortgreenecouncil.org/willoughby"
+   ],
+   [
+    "Fort Greene Council: Willoughby Older Adult Club",
+    "https://www.fortgreenecouncil.org/senior-centers/willoughby-older-adult-club"
+   ],
+   [
+    "Fort Greene Council: Center Directory",
+    "https://www.fortgreenecouncil.org/senior-centers"
+   ],
+   [
+    "Fort Greene Council: Grace Agard Harewood Older Adult Club",
+    "https://www.fortgreenecouncil.org/grace-agard-oac"
+   ],
+   [
+    "Brooklyn Public Library: Walt Whitman Library",
+    "https://www.bklynlibrary.org/index.php/locations/walt-whitman"
+   ],
+   [
+    "Governor Hochul: Completion of $15M renovations at Walt Whitman Library",
+    "https://www.governor.ny.gov/news/governor-hochul-announces-completion-15m-renovations-walt-whitman-library-brooklyn"
+   ],
+   [
+    "NYC Parks: Prison Ship Martyrs' Monument, Fort Greene Park",
+    "https://prd2.nycgovparks.org/parks/B032/monuments/1222"
+   ],
+   [
+    "NYC Aging: Brooklyn older adult programs list",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/about/Brooklyn-List-CLEAN-2.pdf"
+   ],
+   [
+    "NYC Aging: Farmers Market Nutrition Program 2025 Brooklyn site list",
+    "https://www.nyc.gov/assets/dfta/downloads/pdf/about/fmnp/FMNP_2025_Masterlist_Webpage_Brooklyn.pdf"
+   ],
+   [
+    "MTA: Access-A-Ride Paratransit",
+    "https://www.mta.info/accessibility/paratransit"
+   ],
+   [
+    "MTA: Contact Access-A-Ride",
+    "https://www.mta.info/accessibility/access-a-ride/contact"
+   ],
+   [
+    "MTA: Access-A-Ride fare policy",
+    "https://www.mta.info/accessibility/access-a-ride/policies-and-forms/fare-policy"
+   ],
+   [
+    "MTA: Reduced-Fare program",
+    "https://www.mta.info/fares-tolls/subway-bus/reduced-fare"
+   ],
+   [
+    "NYC Aging: NY Connects",
+    "https://www.nyc.gov/site/dfta/services/ny-connects.page"
+   ],
+   [
+    "NYC Aging: Transportation",
+    "https://www.nyc.gov/site/dfta/services/transportation.page"
+   ],
+   [
+    "NYC Aging: Health Insurance Assistance (HIICAP)",
+    "https://www.nyc.gov/site/dfta/services/health-insurance-assistance.page"
+   ],
+   [
+    "NYC HRA: Contact HRA",
+    "https://www.nyc.gov/site/hra/about/contact.page"
+   ],
+   [
+    "PSS: PSS grows in Brooklyn with NY Connects contract",
+    "https://pssusa.org/pss-grows-in-brooklyn-with-1-5-million-contract-from-ny-connects/"
+   ]
+  ],
+  "updated": "2026-12-31"
+ }
+]

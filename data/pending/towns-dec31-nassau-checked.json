@@ -1,0 +1,313 @@
+[
+ {
+  "slug": "rockville-centre-ny",
+  "name": "Rockville Centre",
+  "intro": "The Village of Rockville Centre runs its own senior center, the Sandel Senior Center at 50 South Park Avenue, open weekdays with fitness classes, lifelong learning, trips, a social work office and lunch on Wednesdays and Thursdays. The center even has its own TV show, Sandel TV, on Optimum channel 18 and Fios channel 37, and the Rockville Centre Public Library on North Village Avenue delivers library materials to people who cannot get out because of illness or disability.",
+  "seniorCenter": {
+   "name": "Sandel Senior Center (Village of Rockville Centre)",
+   "address": "50 South Park Avenue, Rockville Centre, NY 11570",
+   "phone": "516-678-9245",
+   "url": "https://www.rvcny.gov/senior-services",
+   "notes": "Run by the Village of Rockville Centre Department of Senior Services, open Monday to Friday, 9 am to 5 pm. Membership is for adults 60 and over who live in Rockville Centre and the surrounding communities. There is an annual membership fee paid to the village: $125 for Rockville Centre residents and $275 for non-residents, and the membership year runs June 1 to May 31. Low income Rockville Centre residents who find the dues a hardship can ask the Social Work office (516-536-1162) about confidential help. Lunch is served Wednesdays and Thursdays at noon for $6; reserve at the front desk or by phone. To join, come for a visit; staff give a tour and an intake form. Programs include fitness classes, lifelong learning, guest speakers, trips and volunteer work. The center lists a separate transportation line, 516-766-1266; call it to ask about rides."
+  },
+  "transport": {
+   "name": "NICE Able-Ride (Nassau County paratransit)",
+   "phone": "516-228-4000",
+   "url": "https://nicebus.com/Able-Ride/How-to-Ride",
+   "notes": "Shared-ride service for people with disabilities who cannot use NICE buses. Trips must start and end within 3/4 mile of a NICE bus route while that route is running, including weekends and holidays. Call to check that your parent's exact address is in the service area before applying. The one-way fare is $4.00, paid in exact cash (the driver cannot make change) or with a ticket from a 20-trip book. One personal care attendant listed on the rider's ID card rides free; guests pay the fare. Reservations are taken seven days a week (weekdays, Saturday and Sunday), 8:30 am to 5 pm, and trips can be booked up to seven days ahead. NICE also offers Able-Ride web booking. Pickups are scheduled in a 30-minute window. Apply first: Part A is filled out by the rider or a representative and Part B by a licensed health care professional (call and press 4 for an application). Processing can take up to 21 days. The Sandel Senior Center also lists a transportation line, 516-766-1266."
+  },
+  "library": {
+   "name": "Rockville Centre Public Library",
+   "address": "221 North Village Avenue, Rockville Centre, NY 11570",
+   "phone": "516-766-6257",
+   "url": "https://rvclibrary.org/outreach-programs/",
+   "notes": "Library to Your Door delivers library materials to people who cannot visit the library because of illness or disability. Call 516-766-6257, extension 137, to ask about it. Check the library's site for this week's hours and closings."
+  },
+  "more": [
+   {
+    "name": "Oceanside Senior Community Service Center (Catholic Charities)",
+    "phone": "516-764-9792",
+    "url": "https://catholiccharities.cc/how-we-can-help/senior-services",
+    "note": "At St. Anthony's Parish, 80 Anchor Avenue, Oceanside. Run by Catholic Charities. The county lists it as the senior center for Baldwin, East Rockaway, Island Park, Lynbrook, Oceanside, Rockville Centre and Valley Stream, with lunch for people 60 and over. Call to reserve a meal; there is no fee, and a voluntary contribution is encouraged. Catholic Charities says to call for hours."
+   },
+   {
+    "name": "Nassau County Office for the Aging and NY Connects",
+    "phone": "516-227-8900",
+    "url": "https://www.nassaucountyny.gov/DocumentCenter/View/54271",
+    "note": "Part of the Department of Human Services at 60 Charles Lindbergh Boulevard in Uniondale. Call NY Connects at this number for in-home help, home delivered meals, caregiver support and other county aging programs."
+   },
+   {
+    "name": "HIICAP for Nassau (Family & Children's Association)",
+    "phone": "516-485-3754",
+    "url": "https://www.nassaucountyny.gov/5508/Supportive-Services",
+    "note": "Free counseling on Medicare, drug plans and other health insurance. The county lists Family & Children's Association as the Nassau HIICAP provider."
+   },
+   {
+    "name": "Nassau County Department of Social Services",
+    "phone": "516-227-8519",
+    "url": "https://www.nassaucountyny.gov/2672/DSS-Home",
+    "note": "General information line for Medicaid, SNAP (food stamps) and home energy assistance. 60 Charles Lindbergh Boulevard, Uniondale. Open Monday to Friday, 8 am to 3 pm."
+   }
+  ],
+  "sources": [
+   [
+    "Village of Rockville Centre: Senior Services",
+    "https://www.rvcny.gov/senior-services"
+   ],
+   [
+    "Village of Rockville Centre: Sandel FAQ",
+    "https://www.rvcny.gov/senior-citizens/pages/frequently-asked-questions"
+   ],
+   [
+    "Village of Rockville Centre: More Things to Know",
+    "https://www.rvcny.gov/senior-services/pages/more-things-know"
+   ],
+   [
+    "Rockville Centre Public Library: Outreach Programs",
+    "https://rvclibrary.org/outreach-programs/"
+   ],
+   [
+    "Rockville Centre Public Library: Closings and Holidays",
+    "https://rvclibrary.org/closings-and-holidays/"
+   ],
+   [
+    "Catholic Charities: Senior Services",
+    "https://catholiccharities.cc/how-we-can-help/senior-services"
+   ],
+   [
+    "NICE: Able-Ride, How to Ride",
+    "https://nicebus.com/Able-Ride/How-to-Ride"
+   ],
+   [
+    "NICE: Able-Ride Ticket Books and Fares",
+    "https://nicebus.com/Able-Ride/Fares-Ticket-Books"
+   ],
+   [
+    "NICE: Able-Ride Rider's Guide (July 2026)",
+    "https://www.nicebus.com/NICE/media/assets/img/FTA_Flipped_Combined_English_Spanish_Riders-Guide_July_2026.pdf"
+   ],
+   [
+    "Nassau County OFA: Programs flyer",
+    "https://www.nassaucountyny.gov/DocumentCenter/View/54271"
+   ],
+   [
+    "Nassau County OFA: Supportive Services",
+    "https://www.nassaucountyny.gov/5508/Supportive-Services"
+   ],
+   [
+    "Nassau County DSS",
+    "https://www.nassaucountyny.gov/2672/DSS-Home"
+   ],
+   [
+    "Nassau County OFA: Senior Centers",
+    "https://www.nassaucountyny.gov/5425/Senior-Centers"
+   ],
+   [
+    "Nassau County OFA: Nutrition Programs",
+    "https://www.nassaucountyny.gov/1485/Nutrition-Programs"
+   ]
+  ],
+  "county": "nassau",
+  "countyName": "Nassau County",
+  "updated": "2026-12-31",
+  "checked": "2026-12-31"
+ },
+ {
+  "slug": "hempstead-village-ny",
+  "name": "Hempstead (village)",
+  "intro": "In the Village of Hempstead, EAC Network runs the Hempstead Senior Community Service Center at Union Baptist Church on Clinton C Boone Place, which the county lists for older adults from Garden City, Hempstead, Lakeview and Uniondale, with a daily lunch at noon, exercise classes and rides that you book by phone. The Hempstead Public Library on James A. Garner Way keeps a World Language Collection and a Spanish language section on its site.",
+  "seniorCenter": {
+   "name": "Hempstead Senior Community Service Center (EAC Network)",
+   "address": "24 Rev Clinton C Boone Place, Hempstead, NY 11550",
+   "phone": "516-565-1568",
+   "url": "https://eac-network.org/senior-community-service-centers",
+   "notes": "Run by EAC Network at Union Baptist Church. The county lists it as the senior center for Garden City, Hempstead, Lakeview and Uniondale, open Monday to Friday, 8:30 am to 4 pm, for residents 60 and over, with no dues or fees (contributions are invited). The most recent calendar for this center on the county site (August 2026) shows lunch every day at noon, a 10 am social hour with cards and coffee, exercise such as yoga, tai chi and line dancing, arts and crafts, and health screenings. Meals, transportation and exercise classes each carry a suggested contribution; call the center for the current amount. Reservations are required for meals, transportation and exercise classes, so call the center to book."
+  },
+  "transport": {
+   "name": "NICE Able-Ride (Nassau County paratransit)",
+   "phone": "516-228-4000",
+   "url": "https://nicebus.com/Able-Ride/How-to-Ride",
+   "notes": "Shared-ride service for people with disabilities who cannot use NICE buses. Trips must start and end within 3/4 mile of a NICE bus route while that route is running, including weekends and holidays. Call to check that your parent's exact address is in the service area before applying. The one-way fare is $4.00, paid in exact cash (the driver cannot make change) or with a ticket from a 20-trip book. One personal care attendant listed on the rider's ID card rides free; guests pay the fare. Reservations are taken seven days a week (weekdays, Saturday and Sunday), 8:30 am to 5 pm, and trips can be booked up to seven days ahead. NICE also offers Able-Ride web booking. Pickups are scheduled in a 30-minute window. Apply first: Part A is filled out by the rider or a representative and Part B by a licensed health care professional (call and press 4 for an application). Processing can take up to 21 days. The county lists transportation at the Hempstead Senior Community Service Center; call 516-565-1568 to reserve a ride."
+  },
+  "library": {
+   "name": "Hempstead Public Library",
+   "address": "115 James A. Garner Way, Hempstead, NY 11550",
+   "phone": "516-481-6990",
+   "url": "https://www.hempsteadlibrary.info/about/",
+   "notes": "The library lists a World Language Collection and a Spanish language section on its site. Check the library's site for this week's hours."
+  },
+  "more": [
+   {
+    "name": "Nassau County Office for the Aging and NY Connects",
+    "phone": "516-227-8900",
+    "url": "https://www.nassaucountyny.gov/DocumentCenter/View/54271",
+    "note": "Part of the Department of Human Services at 60 Charles Lindbergh Boulevard in Uniondale. Call NY Connects at this number for in-home help, home delivered meals, caregiver support and other county aging programs."
+   },
+   {
+    "name": "HIICAP for Nassau (Family & Children's Association)",
+    "phone": "516-485-3754",
+    "url": "https://www.nassaucountyny.gov/5508/Supportive-Services",
+    "note": "Free counseling on Medicare, drug plans and other health insurance. The county lists Family & Children's Association as the Nassau HIICAP provider."
+   },
+   {
+    "name": "Nassau County Department of Social Services",
+    "phone": "516-227-8519",
+    "url": "https://www.nassaucountyny.gov/2672/DSS-Home",
+    "note": "General information line for Medicaid, SNAP (food stamps) and home energy assistance. 60 Charles Lindbergh Boulevard, Uniondale. Open Monday to Friday, 8 am to 3 pm."
+   }
+  ],
+  "sources": [
+   [
+    "EAC Network: Senior Community Service Centers",
+    "https://eac-network.org/senior-community-service-centers"
+   ],
+   [
+    "Nassau County OFA: Hempstead Senior Center calendar (August 2026)",
+    "https://www.nassaucountyny.gov/DocumentCenter/View/53819/Hempstead-Senior-Center"
+   ],
+   [
+    "Nassau County OFA: Hempstead Senior Center calendar (July 2026)",
+    "https://www.nassaucountyny.gov/DocumentCenter/View/53412/Hempstead-Senior-Center"
+   ],
+   [
+    "Hempstead Public Library: About",
+    "https://www.hempsteadlibrary.info/about/"
+   ],
+   [
+    "NICE: Able-Ride, How to Ride",
+    "https://nicebus.com/Able-Ride/How-to-Ride"
+   ],
+   [
+    "NICE: Able-Ride Ticket Books and Fares",
+    "https://nicebus.com/Able-Ride/Fares-Ticket-Books"
+   ],
+   [
+    "NICE: Able-Ride Rider's Guide (July 2026)",
+    "https://www.nicebus.com/NICE/media/assets/img/FTA_Flipped_Combined_English_Spanish_Riders-Guide_July_2026.pdf"
+   ],
+   [
+    "Nassau County OFA: Programs flyer",
+    "https://www.nassaucountyny.gov/DocumentCenter/View/54271"
+   ],
+   [
+    "Nassau County OFA: Supportive Services",
+    "https://www.nassaucountyny.gov/5508/Supportive-Services"
+   ],
+   [
+    "Nassau County DSS",
+    "https://www.nassaucountyny.gov/2672/DSS-Home"
+   ],
+   [
+    "Nassau County OFA: Senior Centers",
+    "https://www.nassaucountyny.gov/5425/Senior-Centers"
+   ],
+   [
+    "Nassau County OFA: Nutrition Programs",
+    "https://www.nassaucountyny.gov/1485/Nutrition-Programs"
+   ]
+  ],
+  "county": "nassau",
+  "countyName": "Nassau County",
+  "updated": "2026-12-31",
+  "checked": "2026-12-31"
+ },
+ {
+  "slug": "oceanside-ny",
+  "name": "Oceanside",
+  "intro": "Catholic Charities runs the Oceanside Senior Community Service Center at St. Anthony's Parish on Anchor Avenue, the county lunch center for older adults from Oceanside, Baldwin, East Rockaway, Island Park, Lynbrook, Rockville Centre and Valley Stream. The Oceanside Library on Davison Avenue has a social work intern who helps people find services, with walk-ins welcome.",
+  "seniorCenter": {
+   "name": "Oceanside Senior Community Service Center (Catholic Charities)",
+   "address": "St. Anthony's Parish, 80 Anchor Avenue, Oceanside, NY 11572",
+   "phone": "516-764-9792",
+   "url": "https://catholiccharities.cc/how-we-can-help/senior-services",
+   "notes": "Run by Catholic Charities. The county lists it as the senior center for Baldwin, East Rockaway, Island Park, Lynbrook, Oceanside, Rockville Centre and Valley Stream, for residents 60 and over, with no dues or fees (contributions are invited). Catholic Charities says its senior centers offer transportation, hot meals, recreation, entertainment, education and health services. The county also lists 516-764-9815 for the lunch program; make a meal reservation ahead. Two county pages show different hours for this site (Monday to Friday, 10 am to 1:30 pm on the senior centers list and 8:30 am to 3:30 pm on the nutrition list), and Catholic Charities says to call for hours, so call before you go."
+  },
+  "transport": {
+   "name": "NICE Able-Ride (Nassau County paratransit)",
+   "phone": "516-228-4000",
+   "url": "https://nicebus.com/Able-Ride/How-to-Ride",
+   "notes": "Shared-ride service for people with disabilities who cannot use NICE buses. Trips must start and end within 3/4 mile of a NICE bus route while that route is running, including weekends and holidays. Call to check that your parent's exact address is in the service area before applying. The one-way fare is $4.00, paid in exact cash (the driver cannot make change) or with a ticket from a 20-trip book. One personal care attendant listed on the rider's ID card rides free; guests pay the fare. Reservations are taken seven days a week (weekdays, Saturday and Sunday), 8:30 am to 5 pm, and trips can be booked up to seven days ahead. NICE also offers Able-Ride web booking. Pickups are scheduled in a 30-minute window. Apply first: Part A is filled out by the rider or a representative and Part B by a licensed health care professional (call and press 4 for an application). Processing can take up to 21 days. Catholic Charities lists transportation among its senior center services; call the Oceanside center at 516-764-9792 to ask about rides."
+  },
+  "library": {
+   "name": "Oceanside Library",
+   "address": "30 Davison Avenue, Oceanside, NY 11572",
+   "phone": "516-766-2360",
+   "url": "https://oceansidelibrary.com/about/contact-us/location-direction/",
+   "notes": "A social work intern at the library helps people find resources, connects them with social service agencies and offers crisis help, with no fee listed. Book an appointment online or walk in; the library lists Wednesday, Saturday and Sunday hours for this service that can change, so check its events calendar. The library also has pages for older adults, dementia care and a bookmobile. Check the library's site for this week's hours."
+  },
+  "more": [
+   {
+    "name": "Nassau County Office for the Aging and NY Connects",
+    "phone": "516-227-8900",
+    "url": "https://www.nassaucountyny.gov/DocumentCenter/View/54271",
+    "note": "Part of the Department of Human Services at 60 Charles Lindbergh Boulevard in Uniondale. Call NY Connects at this number for in-home help, home delivered meals, caregiver support and other county aging programs."
+   },
+   {
+    "name": "HIICAP for Nassau (Family & Children's Association)",
+    "phone": "516-485-3754",
+    "url": "https://www.nassaucountyny.gov/5508/Supportive-Services",
+    "note": "Free counseling on Medicare, drug plans and other health insurance. The county lists Family & Children's Association as the Nassau HIICAP provider."
+   },
+   {
+    "name": "Nassau County Department of Social Services",
+    "phone": "516-227-8519",
+    "url": "https://www.nassaucountyny.gov/2672/DSS-Home",
+    "note": "General information line for Medicaid, SNAP (food stamps) and home energy assistance. 60 Charles Lindbergh Boulevard, Uniondale. Open Monday to Friday, 8 am to 3 pm."
+   }
+  ],
+  "sources": [
+   [
+    "Catholic Charities: Senior Services",
+    "https://catholiccharities.cc/how-we-can-help/senior-services"
+   ],
+   [
+    "Oceanside Library: Location and Directions",
+    "https://oceansidelibrary.com/about/contact-us/location-direction/"
+   ],
+   [
+    "Oceanside Library: Social Worker Contact and Hours",
+    "https://oceansidelibrary.com/resources-services/social-worker-contact-hours/"
+   ],
+   [
+    "Oceanside Library: For Older Adults",
+    "https://oceansidelibrary.com/resources-services/more/older-adults/"
+   ],
+   [
+    "NICE: Able-Ride, How to Ride",
+    "https://nicebus.com/Able-Ride/How-to-Ride"
+   ],
+   [
+    "NICE: Able-Ride Ticket Books and Fares",
+    "https://nicebus.com/Able-Ride/Fares-Ticket-Books"
+   ],
+   [
+    "NICE: Able-Ride Rider's Guide (July 2026)",
+    "https://www.nicebus.com/NICE/media/assets/img/FTA_Flipped_Combined_English_Spanish_Riders-Guide_July_2026.pdf"
+   ],
+   [
+    "Nassau County OFA: Programs flyer",
+    "https://www.nassaucountyny.gov/DocumentCenter/View/54271"
+   ],
+   [
+    "Nassau County OFA: Supportive Services",
+    "https://www.nassaucountyny.gov/5508/Supportive-Services"
+   ],
+   [
+    "Nassau County DSS",
+    "https://www.nassaucountyny.gov/2672/DSS-Home"
+   ],
+   [
+    "Nassau County OFA: Senior Centers",
+    "https://www.nassaucountyny.gov/5425/Senior-Centers"
+   ],
+   [
+    "Nassau County OFA: Nutrition Programs",
+    "https://www.nassaucountyny.gov/1485/Nutrition-Programs"
+   ]
+  ],
+  "county": "nassau",
+  "countyName": "Nassau County",
+  "updated": "2026-12-31",
+  "checked": "2026-12-31"
+ }
+]
