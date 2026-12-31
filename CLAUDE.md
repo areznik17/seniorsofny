@@ -70,3 +70,8 @@ Give the owner up to 10 URLs a day to index by hand in Search Console, most impo
 - Seniors of NY weekly upkeep: Mondays, refreshes figures and dates, publishes.
 - Seniors of NY new pages: Tue/Thu/Sat, one batch of 6 to 10 fact-checked pages, priority on places near Essex and Bergen County NJ (Rockland, Westchester, Orange, Bronx, Manhattan, Staten Island), then everything else. Publishes and sends the owner up to 10 URLs to index.
 - Google Search Console: domain property seniorsofny.com verified by DNS TXT in Squarespace; the meta tag is also in scripts/build.sh. Submit https://seniorsofny.com/sitemap.xml once the domain is attached in Netlify (project seniorsofny).
+
+## Talk to Remember card (owner, Dec 31 2026)
+- Talk to Remember (talktoremember.com, same owner) shows as ONE small card on about half the pages (ttrH(p1/p2) % 2 === 0 in src/index.html, ttrPlace after render). Guides: placed before the FAQ; county, town and other pages: before Nearby or Sources. Hubs and pages without those anchors show none.
+- Never on About, Spanish, search, tools, checker, glossary, or the sensitive slugs in TTR_SKIP (elder abuse, scams, death, funeral, hospice, palliative, probate, estate tax and the after-a-death series). Add new death or abuse guides to TTR_SKIP.
+- Copy only from talktoremember.com as checked Dec 31 2026 (private voice journal, about a minute a day, 14 days free, no card needed). Links rel="sponsored noopener", utm_source=seniorsofny&utm_medium=display&utm_campaign=sony_ads. Never in guide text. Home Happenings rules above are unchanged.
