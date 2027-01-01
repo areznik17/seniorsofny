@@ -10,7 +10,7 @@
   "desc": "Care management practice serving northern New Jersey and Rockland County, NY. Care assessments and care plans, ongoing care management, hospital discharge planning, dementia care management, help choosing assisted living or other housing, in-home care coordination, medical advocacy, benefits paperwork and crisis help. They meet clients at home, in the hospital, in rehab or in a care community.",
   "source": "https://www.caremanagementconnect.net/services",
   "featured": true,
-  "checked": "2026-11-25"
+  "checked": "2026-12-31"
  },
  {
   "name": "Umbrella Care Management",
@@ -31,7 +31,7 @@
   "url": "https://umbrellacaremanagement.com",
   "desc": "Geriatric care management and patient advocacy for seniors and people with disabilities. Services include comprehensive assessments, care planning, care coordination, patient advocacy and crisis intervention, plus coordination of medical services, home safety evaluations and in-home welfare checks. The team includes a registered nurse (RN).",
   "source": "https://umbrellacaremanagement.com/our-team/",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "VNS Health Geriatric Care Management",
@@ -51,7 +51,7 @@
   "url": "https://www.vnshealth.org/homecare/geriatric-care-management/",
   "desc": "Geriatric care management for older adults and the families who care for them. Care managers assess needs, write care plans, arrange and supervise care, go to medical appointments and oversee medications, help with bills, insurance claims and paperwork, and advise families on care decisions, including researching long-term care facilities. Care managers are nurses or social workers certified through the Commission for Case Manager Certification.",
   "source": "https://www.vnshealth.org/homecare/geriatric-care-management/",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "WJCS Senior Care Management",
@@ -63,7 +63,7 @@
   "url": "https://www.wjcs.com/services/seniors/senior-care-management/",
   "desc": "Senior care management from Westchester Jewish Community Services, a nonprofit in White Plains, to help older adults age safely at home. Services include in-home assessments, personalized care planning, case management, guidance on senior living options, and information and referrals. Senior Services is directed by a licensed clinical social worker (LCSW). Ask for extension 2340.",
   "source": "https://www.wjcs.com/aging-in-place-with-dignity/",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Urban Eldercare",
@@ -77,7 +77,7 @@
   "url": "https://urbaneldercare.nyc",
   "desc": "Aging Life Care management for families caring for older adults in Manhattan, brownstone Brooklyn and Riverdale. Services include care management and dementia care guidance. The practice is a member of the Aging Life Care Association.",
   "source": "https://urbaneldercare.nyc/about-us/",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Peacewell Care Consulting",
@@ -90,7 +90,7 @@
   "url": "https://peacewellcare.com",
   "desc": "Aging Life Care management for older adults and their families on Long Island, in Nassau and Suffolk counties. The practice is led by a registered nurse and certified care manager (RN, CCM) and is a member of the Aging Life Care Association.",
   "source": "https://peacewellcare.com/about-us/",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Care Specialists",
@@ -103,7 +103,7 @@
   "url": "https://carespecialists.net",
   "desc": "Geriatric care management for older adults and families on Long Island and in the New York City area. Services include comprehensive assessment, consultation, counseling, care planning and advocacy for people coping with chronic illness, frailty, disability, dementia or functional decline. The care manager is a New York State licensed social worker and occupational therapist, and the practice follows the Aging Life Care Association's standards of practice.",
   "source": "https://carespecialists.net",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Long Island Geriatric Services",
@@ -116,7 +116,7 @@
   "url": "https://www.ligeriatric.com",
   "desc": "Geriatric care management on Long Island, based in Syosset. Services include in-home visits and geriatric evaluations, dementia assessments, help finding assisted living and other housing, hospital and rehab discharge planning, coordination and supervision of in-home caregivers, counseling and help with Medicaid applications. Staff include a licensed geriatric social worker and a certified geriatric care manager.",
   "source": "https://www.ligeriatric.com/caremanagement",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "HealthSense",
@@ -132,7 +132,7 @@
   "url": "https://health-sense.org",
   "desc": "Nurse-led Aging Life Care management in New York City, based on Madison Avenue in Manhattan. Services include health care advocacy, memory care, end of life care, benefit navigation and help with transitions of care. Care managers are registered nurses (RN), and the practice is a member of the Aging Life Care Association.",
   "source": "https://health-sense.org/about-us",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Directions in Aging",
@@ -142,9 +142,9 @@
   ],
   "phone": "914-636-7347",
   "url": "https://directionsinaging.com",
-  "desc": "Geriatric care management for older adults and families in Westchester County. Services include eldercare consultations at home, at the office or by phone, geriatric assessments with care plans and referrals, home care coordination, oversight of residents in assisted living and nursing homes, end of life guidance and help with moves to a senior residence or nursing home. The founder is a licensed master social worker (LMSW, C-ASWCM) with Advanced member status in the Aging Life Care Association.",
-  "source": "https://directionsinaging.com/miriam-zucker",
-  "checked": "2026-11-26"
+  "desc": "Geriatric care management for older adults and families in Westchester County. Services include eldercare consultations at home, at the office or by phone, geriatric assessments with care plans and referrals, home care coordination, oversight of older adults in independent living, assisted living and nursing homes, end of life guidance, and help arranging a move when a parent relocates to another state. The founder is a licensed master social worker (LMSW, C-ASWCM) with Advanced member status in the Aging Life Care Association.",
+  "source": "https://directionsinaging.com/",
+  "checked": "2026-12-31"
  },
  {
   "name": "Aging With Dignity NY",
@@ -159,7 +159,7 @@
   "url": "https://www.agingwithdignitynewyork.com",
   "desc": "Care management for older adults in Manhattan, Brooklyn, Queens and the Bronx. Services include care management, memory care, home care coordination, crisis services and help with transitions. The care manager is Care Manager Certified (CMC) and a member of the Aging Life Care Association.",
   "source": "https://www.agingwithdignitynewyork.com/about/history/",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "ElderCare Advocacy",
@@ -171,7 +171,7 @@
   "url": "https://www.eldercareadvocacy.com",
   "desc": "A geriatric care management practice on Staten Island. Services include geriatric care management, family consultations and evaluations, placement and discharge planning, Medicaid and pooled trust help, fair hearings and CDPAP guidance. It is led by a licensed clinical social worker who is Care Manager Certified (LCSW, CMC).",
   "source": "https://www.eldercareadvocacy.com/about-us/our-team/",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "NorthStar Care & Guidance",
@@ -187,7 +187,7 @@
   "url": "https://northstarcare.net",
   "desc": "Geriatric care management for older adults, people with disabilities and their families in the New York City metro area and northern New Jersey. Services include care assessment and planning, arranging personal care, end of life care planning, advocacy for public and private benefits, help with care decisions, bill paying and placement help. The practice is directed by a licensed clinical social worker (LCSW).",
   "source": "https://northstarcare.net/who-is-northstar",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "The Elder Expert",
@@ -199,7 +199,7 @@
   "url": "https://theelderexpert.com",
   "desc": "Elder care consulting and care management for older adults and families in Bergen County, NJ and Rockland County, NY. Services include in-home and psychosocial assessments, placement recommendations for assisted living, rehab and nursing facilities, and advice on Medicare and Medicaid. The consultant is a licensed clinical social worker (LCSW, C-ASWCM) affiliated with the Aging Life Care Association.",
   "source": "https://theelderexpert.com/",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Care Collective Nursing & Care Management",
@@ -214,7 +214,7 @@
   "url": "https://carecollectivehealth.org",
   "desc": "Nursing and care management under one roof for older adults and families in Manhattan, Brooklyn, Queens and Westchester. Services include planning to age well, aging in place, medical advocacy, care coordination and support for family caregivers. The team includes a licensed master social worker (LMSW, CCM) and a registered nurse (RN, CCM).",
   "source": "https://carecollectivehealth.org/about-us/",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Reddi-Care Connections",
@@ -226,7 +226,7 @@
   "url": "https://reddicareconnections.com",
   "desc": "Aging Life Care management for older adults in Westchester County, NY and Fairfield County, CT. Services include caregiving consultations for families who live far away, comprehensive evaluations, dementia care, management and monitoring, help with living placement and family counseling and mediation. The care manager holds LMSW and CMC credentials.",
   "source": "https://reddicareconnections.com/about-us/",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Pinnacle Senior Care Solutions",
@@ -245,7 +245,7 @@
   "url": "https://pinnacleseniorcaresolutions.com",
   "desc": "Geriatric care management and nursing consultation for older adults and families in Nassau, Suffolk, Westchester and the five boroughs. Services include geriatric care management, home nursing assessments, PRI and screen assessments for nursing home placement, wound care consultation and help choosing between staying at home, assisted living or a nursing facility. The founder is a registered nurse (RN).",
   "source": "https://pinnacleseniorcaresolutions.com/about/",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Home Again Transitions",
@@ -255,9 +255,9 @@
   ],
   "phone": "914-734-9187",
   "url": "https://www.homeagainny.com",
-  "desc": "Move managers serving Westchester who help with move planning and floor plans, sorting and downsizing, choosing and supervising movers, packing and unpacking, and setting up the new home. They also arrange sale, donation or disposal of unwanted items and clear and clean the former home. The site says it is recognized by NASMM, the National Association of Senior Move Managers.",
+  "desc": "Move managers serving Westchester who help with move planning and floor plans, sorting and downsizing, choosing and supervising movers, packing and unpacking, and setting up the new home. They also arrange sale, donation or disposal of unwanted items and clear and clean the former home. The site shows a NASMM (National Association of Senior Move Managers) member logo.",
   "source": "https://www.homeagainny.com/services/",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Organize Me, Inc.",
@@ -273,7 +273,7 @@
   "url": "https://organizeme-inc.com",
   "desc": "Organizing and move management company serving New York City and the greater NYC area. Senior move management covers downsizing, space and furniture planning, packing and unpacking, donations, shredding papers and getting the old home ready for sale. They also offer estate clearance.",
   "source": "https://organizeme-inc.com/senior-move-management/",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Paper Moon Moves",
@@ -288,8 +288,8 @@
   "phone": "917-374-1525",
   "url": "https://www.papermoonmoves.com",
   "desc": "New York City company offering senior moves, downsizing, estate clearouts and aging in place help. For a move they make a floor plan of the new home, help sort and decide what to keep, donate or sell, hire and oversee movers, and unpack and set up the new place. The site lists NASMM among its affiliations.",
-  "source": "https://www.papermoonmoves.com/main-st",
-  "checked": "2026-11-26"
+  "source": "https://www.papermoonmoves.com/",
+  "checked": "2026-12-31"
  },
  {
   "name": "123Organize",
@@ -302,7 +302,7 @@
   "url": "https://www.123organize.com",
   "desc": "Organizing and move management company with senior move management for people leaving a longtime home. Help includes a move plan and floor plan, sorting and deciding what to keep, ship, donate or sell, estate sale and clear out coordination, packing and unpacking, and supervising move day. The site shows NASMM and NAPO member logos.",
   "source": "https://www.123organize.com/senior-move-management/",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Caring Transitions of Syracuse",
@@ -314,7 +314,7 @@
   "url": "https://caringtransitionsofsyr.com",
   "desc": "Local office serving Onondaga County, including Syracuse, Cicero, Clay, Baldwinsville, Manlius, Camillus and DeWitt. Services include senior relocation and packing, resettling in the new home, downsizing and space planning, decluttering, estate sales and online auctions, and estate cleanouts. The site says every franchise has a Certified Relocation and Transition Specialist (CRTS) on staff and shows the NASMM emblem.",
   "source": "https://caringtransitionsofsyr.com/",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Elder Transition Consulting",
@@ -327,7 +327,7 @@
   "url": "https://eldertransitionconsulting.com",
   "desc": "Senior move management for older adults and their families in the Buffalo and Rochester areas. Services include consulting and downsizing, estate clean outs and aging in place help. The site says the team follows the NASMM Code of Ethics and lists NASMM membership.",
   "source": "https://eldertransitionconsulting.com/",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Glimmerglass Move Managers",
@@ -339,7 +339,7 @@
   "url": "https://glimmerglassmove.com",
   "desc": "Senior move managers serving Otsego County and nearby communities. They coordinate local or out of state moves, help with decluttering and downsizing, make space and furniture plans for the new home, shred old records, and sell belongings to buyers and dealers or through estate sales and online auctions. The site says it is a member of the National Association of Senior & Specialty Move Managers.",
   "source": "https://glimmerglassmove.com/",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Hither Hive",
@@ -356,7 +356,7 @@
   "url": "https://hitherhive.com",
   "desc": "Manhattan based company offering senior and specialty move management and senior downsizing in New York City, East Hampton and beyond, for people moving from a longtime home to a senior community or smaller place. The site shows NASMM and NAPO badges.",
   "source": "https://hitherhive.com/",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Home Hands of Rochester",
@@ -368,9 +368,9 @@
   ],
   "phone": "585-484-0454",
   "url": "https://homehandsrochester.com",
-  "desc": "Senior downsizing and move management by the company's own team across greater Rochester and the Finger Lakes, from Brighton, Greece and Webster to Victor, Canandaigua and Naples. They plan furniture for the new home, hold sorting sessions, pack, manage move day, then unpack, set up the kitchen and make the beds. The site says it is a member of the National Association of Senior & Specialty Move Managers.",
+  "desc": "Senior downsizing and move management across greater Rochester and the Finger Lakes, from Brighton, Greece and Webster to Victor, Canandaigua and Naples. Senior moves cover space planning, sorting, packing, move day and settling in, and the company also handles estate sales and clear outs. The site says it is a member of the National Association of Senior & Specialty Move Managers.",
   "source": "https://homehandsrochester.com/",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Never Move Alone",
@@ -382,7 +382,7 @@
   "url": "https://www.nevermovealone.com",
   "desc": "Move management company in Delaware County that specializes in senior moves. Services include rightsizing and decluttering, move management, and dispersal of household items. The site says it is an insured and bonded member of NASMM.",
   "source": "https://www.nevermovealone.com/services",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "SAMMS",
@@ -395,7 +395,7 @@
   "url": "https://movewithsamms.com",
   "desc": "Senior move managers serving Nassau and Suffolk counties on Long Island. For assisted living moves they plan the new apartment, help choose what to bring, coordinate with the community and licensed movers, pack, unpack and set up the room. Downsizing help covers sorting, space planning, estate sales, donations and buyouts, and readying the family home for sale. The site says it is a NASMM member.",
   "source": "https://movewithsamms.com/",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "RDM Move Managers",
@@ -408,9 +408,9 @@
   ],
   "phone": "914-817-2594",
   "url": "https://rdmmove.com",
-  "desc": "Family owned company offering senior downsizing and move management alongside home remediation, serving families in Dutchess, Putnam, Rockland and Westchester counties. They make a plan for the move, help sort what to keep, donate or sell, pack and label boxes, hire and supervise movers, and coordinate with the new building. Their downsizing service also sells unwanted items, collects donation tax forms and clears the house for sale. The site says it is a member of NASMM.",
-  "source": "https://rdmmove.com/down-sizing-services",
-  "checked": "2026-11-26"
+  "desc": "Family owned company offering senior downsizing and move management alongside home restoration and pest services, serving families in Dutchess, Putnam, Rockland and Westchester counties and Fairfield County, CT. It describes its move management as a full service approach from start to finish. The site says it is a member of NASMM.",
+  "source": "https://rdmmove.com/",
+  "checked": "2026-12-31"
  },
  {
   "name": "Aging Well ElderCare Specialists",
@@ -423,20 +423,23 @@
   "url": "https://agingwellwny.com",
   "desc": "Aging Life Care management in the Buffalo Niagara region, including Buffalo, Amherst, Clarence, East Aurora, Orchard Park, Niagara Falls and Lockport. Care managers help families make a plan, manage and prevent crises, address memory loss, recommend care options and support aging in place. The owner is a nationally Certified Geriatric Care Manager (CMC), and the practice is a member of the Aging Life Care Association.",
   "source": "https://agingwellwny.com/about/",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Aging Well Rochester",
   "cat": "care-managers",
   "counties": [
    "Monroe",
-   "Ontario"
+   "Ontario",
+   "Wayne",
+   "Yates",
+   "Seneca"
   ],
   "phone": "585-271-0400",
   "url": "https://agingwellrochester.com",
-  "desc": "Geriatric care management in the Rochester area since 1988, serving Monroe and Ontario counties. Services cover aging in place, dementia care, crisis help after a hospital or rehab stay, and help choosing memory care, assisted living or a nursing home. The team includes licensed master social workers (LMSW), registered nurses (RN) and Certified Care Managers (CMC), and the practice is a member of the Aging Life Care Association.",
+  "desc": "Geriatric care management in the Rochester area since 1988, serving Monroe, Ontario, Wayne, Yates and Seneca counties. Services cover aging in place, dementia care, crisis help, and help choosing a nursing home or other care setting. The team includes licensed master social workers (LMSW), registered nurses (RN) and Certified Care Managers (CMC), and the practice is a member of the Aging Life Care Association.",
   "source": "https://agingwellrochester.com/",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Together in Caring Rochester",
@@ -452,7 +455,7 @@
   "url": "https://togetherincaring.com/rochester-senior-care-management/",
   "desc": "Care management for older adults from a Rochester office serving Monroe, Ontario, Wayne, Livingston and Yates counties. Services include medical, cognitive and safety assessments (including PRI and screens), care coordination, help with senior living moves, aging in place support and advocacy. Staff include registered nurses (RN), a licensed master social worker (LMSW) and Certified Care Managers (CMC), and the president is an Advanced Professional Member of the Aging Life Care Association.",
   "source": "https://togetherincaring.com/rochester-senior-care-management/",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Together in Caring Syracuse",
@@ -469,7 +472,7 @@
   "url": "https://togetherincaring.com/syracuse-ny-care-management/",
   "desc": "Care management for older adults from a Syracuse office serving Onondaga, Madison, Oswego, Oneida, Cortland and Cayuga counties. Services include medical, cognitive and safety assessments (including PRI and screens), care coordination, help with senior living moves, aging in place support and advocacy. Staff include registered nurses (RN), a licensed master social worker (LMSW) and Certified Care Managers (CMC), and the president is an Advanced Professional Member of the Aging Life Care Association.",
   "source": "https://togetherincaring.com/syracuse-ny-care-management/",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Together in Caring Albany",
@@ -481,10 +484,10 @@
   "url": "https://togetherincaring.com/capital-district-care-management/",
   "desc": "Care management for older adults from an Albany office serving the Capital District. Services include medical, cognitive and safety assessments (including PRI and screens), care coordination, help with senior living moves, aging in place support and advocacy. Staff include a PRI nurse (RN) and Certified Care Managers (CMC), and the president is an Advanced Professional Member of the Aging Life Care Association.",
   "source": "https://togetherincaring.com/capital-district-care-management/",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
-  "name": "Seniors Choice Care",
+  "name": "Senior's Choice Care Management",
   "cat": "care-managers",
   "counties": [
    "Monroe"
@@ -493,7 +496,7 @@
   "url": "https://seniorschoicecare.com",
   "desc": "Geriatric care management, also known as Aging Life Care, for older adults in Rochester, Webster and the rest of Monroe County. Services include dementia care guidance, medication management, PRI assessments, household finance and record keeping, insurance and long-term care claim help, and relocation help. The care consultants are registered nurses (RN).",
   "source": "https://seniorschoicecare.com/",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Senior Care Consultation Services",
@@ -503,9 +506,9 @@
   ],
   "phone": "631-246-5656",
   "url": "https://seniorcarecs.com",
-  "desc": "Geriatric care consultation for older adults and families in Suffolk County, with a Setauket mailing address. Services include comprehensive assessments and long-term care planning, Medicaid planning and applications, help with Medicare, Medigap and long-term care insurance, PRI and screen forms, admission arrangements for nursing homes and assisted living, and care monitoring for families who live far away. The team includes a licensed clinical social worker and Certified Care Manager (LCSW, CMC), a registered nurse (RN) and a geriatric nurse practitioner.",
-  "source": "https://seniorcarecs.com/about-senior-care-cs/",
-  "checked": "2026-11-26"
+  "desc": "Geriatric care consultation for older adults and families in Suffolk County, with a Setauket mailing address. Services include comprehensive assessments and long-term care planning, Medicaid planning and applications, help with Medicare, Medigap and long-term care insurance, PRI and screen forms, admission arrangements for nursing homes and assisted living, and care monitoring for families who live far away. The team includes a licensed clinical social worker and Certified Care Manager (LCSW, CMC) and a registered nurse (RN).",
+  "source": "https://seniorcarecs.com/services/",
+  "checked": "2026-12-31"
  },
  {
   "name": "Family Service League Senior & Caregiver Services",
@@ -517,7 +520,7 @@
   "url": "https://www.fsl-li.org",
   "desc": "Caregiver Support and Education offers group and individual counseling for family caregivers, plus lunch and learn talks on topics like dementia care and elder law, in Commack, Riverhead and on Zoom. The site says caregiver services are free of charge. FSL also runs the Suffolk Long-Term Care Ombudsman Program for residents of licensed care facilities.",
   "source": "https://www.fsl-li.org/find-help/senior-caregiver-services/",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Selfhelp Community Services",
@@ -531,7 +534,7 @@
   "url": "https://selfhelp.net",
   "desc": "Social workers provide case management for older adults, with help getting benefits and entitlements, money help and home-delivered meals, through NYC Aging case management for homebound seniors in Community District 7 in northern Queens, four Queens NORC programs and the Safety Net program in select zip codes of Brooklyn, Queens and Manhattan. Selfhelp also runs New York Connects in Queens, a free first stop for long-term care help, including caregiver support and care coordination. Senior Source is a fee-for-service geriatric care management program for families.",
   "source": "https://selfhelp.net/community-based-programs/",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Westchester Jewish Community Services (WJCS) Senior Services",
@@ -543,7 +546,7 @@
   "url": "https://www.wjcs.com",
   "desc": "WJCS helps older adults in Westchester County age safely in their homes, with geriatric care management and guidance and referrals for seniors, family members and caregivers. Programs include Project Time-Out respite for caregivers, bereavement support for people 60 and older, Alzheimer's services and a NNORC program in Northeast Yonkers.",
   "source": "https://www.wjcs.com/services/seniors/",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Search and Care",
@@ -555,7 +558,7 @@
   "url": "https://www.searchandcare.org",
   "desc": "Social workers and care managers help older adults on the Upper East Side, East Harlem and the Upper West Side coordinate care with doctors, agencies and family. They help secure benefits such as Medicaid, SNAP and SCRIE, offer counseling, arrange home care and transportation, and advocate on housing. The site says services are fee-free.",
   "source": "https://www.searchandcare.org/care-management",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Carter Burden Network",
@@ -565,9 +568,9 @@
   ],
   "phone": "212-203-3541",
   "url": "https://www.carterburdennetwork.org",
-  "desc": "The Social Service Unit helps older adults 60 and up on the Upper East Side with benefits and entitlements, advocacy, supportive counseling, money management and end-of-life planning, for people who get out and about and for those who are homebound. Case assistance is also offered at its East Harlem and Roosevelt Island older adult centers.",
+  "desc": "The Social Service Unit helps adults 60 and up on the Upper East Side, between 57th and 96th Streets from Fifth Avenue to the East River, with benefits and entitlements, advocacy, supportive counseling, money management and end-of-life planning. It serves people who get out and about and those who are homebound.",
   "source": "https://www.carterburdennetwork.org/",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Catholic Charities Brooklyn & Queens, Case Management for Homebound Seniors",
@@ -579,7 +582,7 @@
   "url": "https://www.ccbq.org",
   "desc": "This program helps homebound older adults stay in their own homes, with assessments, care planning, benefits counseling, counseling, referrals and caregiver support. Staff also connect people to home-delivered meals and home care. The case management office is on Jamaica Avenue in Jamaica, Queens.",
   "source": "https://www.ccbq.org/service/case-management-for-homebound-seniors/",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Family & Children's Association, Alzheimer's Caregiver and Dementia Support Program",
@@ -592,7 +595,7 @@
   "url": "https://www.fcali.org",
   "desc": "Staff visit the home for a confidential assessment of what a family caring for someone with Alzheimer's or another dementia needs. The program offers ongoing one-on-one counseling, support groups, education and referrals to resources for caregivers in underserved communities of Nassau and Suffolk.",
   "source": "https://www.fcali.org/programs-and-services/senior-and-adult-services/alzheimers-caregiver-support-program/",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Putnam County Office for Senior Resources",
@@ -604,7 +607,7 @@
   "url": "https://www.putnamcountyny.gov/osr",
   "desc": "The county's Caregiver Program offers counseling, information and referral, support groups and educational workshops for family caregivers, and outreach workers help isolated and frail seniors apply for Medicaid, SNAP and the Medicare Savings Program. A case manager assesses need and eligibility for in-home programs such as EISEP. Putnam NY Connects serves older adults and people with disabilities of all ages.",
   "source": "https://www.putnamcountyny.gov/osr",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Lifespan of Greater Rochester",
@@ -616,19 +619,19 @@
   "url": "https://www.lifespan-roch.org",
   "desc": "Regional nonprofit offering more than 30 services for older adults and caregivers in Monroe and surrounding Finger Lakes counties. Services include care navigation and planning, caregiver support, Medicare help, and help with bills, budgeting and benefits.",
   "source": "https://www.lifespan-roch.org/",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
-  "name": "Jewish Family Service of Rochester, Aging Services",
+  "name": "Jewish Family Services of Rochester, Aging Services",
   "cat": "social-services",
   "counties": [
    "Monroe"
   ],
   "phone": "585-461-0110",
   "url": "https://www.jfsrochester.org",
-  "desc": "Care managers build personal plans covering physical, emotional and social needs so older adults can age in the place they choose. The Counseling Center offers counseling for older adults and their caregivers, and support groups help caregivers with stress. JFS also provides EISEP care management with subsidized home care, a state and county funded service.",
+  "desc": "JFS Aging Care Management offers care coordination from care managers so older adults can age in place. Counseling is available for older adults and their caregivers, and caregiver support helps reduce stress. JFS also provides EISEP aging care management, part of the state program of in-home help for people 60 and older, and runs the NORC at Ellison Park.",
   "source": "https://www.jfsrochester.org/aging-services/",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Jewish Family Services of Northeastern New York, Aging Well",
@@ -640,7 +643,7 @@
   "url": "https://www.jfsneny.org",
   "desc": "A geriatric social work care manager helps older adults in Albany find resources that make daily life easier and builds a long-term care plan. JFS also runs the Albany NNORC, which helps people 60 and older age in place, and InPlace, a program that helps Albany residents 60 and up move around safely at home through education, resources and home changes if needed.",
   "source": "https://www.jfsneny.org/aging-well",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Catholic Charities of Long Island, EISEP Case Management",
@@ -650,9 +653,9 @@
   ],
   "phone": "516-771-3410",
   "url": "https://catholiccharities.cc",
-  "desc": "Through the Expanded In-home Services for the Elderly Program, a case manager works with each Nassau County senior 60 and older to assess needs and build a service plan that can include home care, transportation and entitlements. There may be a cost share, which the case manager sets at the assessment.",
+  "desc": "Through EISEP, the state program of in-home help for older adults, a case manager works with each Nassau County senior 60 and older to assess needs and build a service plan that can include home care, transportation and entitlements. There may be a cost share, which the case manager sets at the assessment.",
   "source": "https://catholiccharities.cc/how-we-can-help/senior-services",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "JCC of Staten Island, Older Adult Case Assistance",
@@ -664,7 +667,7 @@
   "url": "https://sijcc.org",
   "desc": "Free, by-appointment case assistance helps older adults on Staten Island with benefits enrollment, health insurance, legal and medical referrals and food pantry access. Help is offered at its older adult centers in Stapleton, on Manor Road and on the South Shore.",
   "source": "https://sijcc.org/older-adult-centers",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "JCC of Greater Coney Island, Older Adult Case Management",
@@ -676,7 +679,7 @@
   "url": "https://www.jccgci.org",
   "desc": "Case managers help older adults in southern Brooklyn with short-term case assistance and referrals to benefits such as Medicaid, SNAP, EPIC and Section 8. Holocaust survivors can get more intensive case management from licensed social workers, including counseling. Staff speak English, Spanish, Russian, Hungarian, Hebrew and Yiddish.",
   "source": "https://www.jccgci.org/programs/older-adult-services/senior-case-management/",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "JASA Social Work and Case Management",
@@ -691,7 +694,7 @@
   "url": "https://jasa.org",
   "desc": "JASA social workers help older adults through health setbacks, money changes and planning ahead, with service planning and short-term or ongoing support. Short-term case management by a team of social workers, case managers, a registered nurse and a pastoral counselor serves Manhattan, Brooklyn, Queens and the Bronx. NYC Aging long-term case management for homebound adults over 60 covers Brooklyn Community Districts 13 and 15.",
   "source": "https://jasa.org/services/social-work",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "R.A.I.N. Total Care Case Management",
@@ -703,7 +706,7 @@
   "url": "https://www.raininc.org",
   "desc": "Case managers assess the needs of homebound adults 60 and older in Bronx Community Districts 7, 8 and 12, then arrange and track services and advocate for them. They connect clients with home care, home-delivered meals, housekeeping, transportation and benefits help so they can keep living safely at home.",
   "source": "https://www.raininc.org/?p=2452",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Presbyterian Senior Services (PSS) Case Management",
@@ -713,9 +716,9 @@
   ],
   "phone": "917-768-4557",
   "url": "https://pssusa.org",
-  "desc": "NYC Aging funded case management for homebound adults 60 and older in Bronx Community Districts 9, 10 and 11, with home-delivered meals, home care, benefits help, referrals and emotional support. PSS social workers help older adults with unmet needs, and a toll-free caregiver hotline takes calls or texts at 866-665-1713.",
+  "desc": "NYC Aging funded long-term case management for homebound adults 60 and older in Bronx Community Districts 9, 10 and 11, with home-delivered meals, home care, benefits and entitlements help, referrals and support for emotional well-being. A toll-free caregiver hotline takes calls or texts at 866-665-1713.",
   "source": "https://pssusa.org/?p=8730",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Rockland County Office for the Aging, Caregiver Resource Center",
@@ -727,7 +730,7 @@
   "url": "https://rocklandcountyny.gov/departments/office-for-the-aging",
   "desc": "The county's Caregiver Resource Center helps families with the physical, emotional and money demands of caregiving. It offers individual and family counseling, support groups, care planning and links to respite such as adult day care and in-home personal care. The site says services are free, and contributions are voluntary.",
   "source": "https://rocklandcountyny.gov/departments/office-for-the-aging/caregiver-services",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Queens Community House, Older Adult Case Management",
@@ -737,9 +740,9 @@
   ],
   "phone": "718-268-1412",
   "url": "https://www.qchnyc.org",
-  "desc": "Case managers who specialize in aging offer in-home assessments, help with benefits and entitlements, and care coordination for homebound older adults in Queens. They can also arrange home-delivered meals, including kosher and Asian options, and homemaker help with personal care and housekeeping.",
+  "desc": "Case managers based in Forest Hills offer in-home assessments, help with benefits and entitlements, and care coordination for homebound older adults. They can also arrange home-delivered meals, including kosher and Asian options, and homemaker help with personal care and housekeeping.",
   "source": "https://www.qchnyc.org/node/67",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Sunnyside Community Services, Older Adult Case Management",
@@ -749,9 +752,9 @@
   ],
   "phone": "877-577-9337",
   "url": "https://scsny.org",
-  "desc": "For adults 60 and older whose physical limits or dementia make daily life hard, a case manager assesses needs and connects them with meal delivery, transportation, bill-paying help, home care, housing help and legal services. Case managers visit at home, check in by phone and work with doctors and family. It serves Astoria, Long Island City, Sunnyside, Woodside, Jackson Heights, East Elmhurst, Ridgewood and Middle Village, funded by NYC Aging.",
+  "desc": "For adults 60 and older whose physical limits or dementia make daily life hard, a case manager assesses needs and connects them with meal delivery, Access-A-Ride, bill-paying help, home care, housing help and legal services. Case managers visit at home, check in by phone and work with doctors and family. It serves Astoria, Long Island City, Sunnyside, Woodside, Jackson Heights, East Elmhurst, Glendale, Ridgewood and Middle Village, funded by NYC Aging.",
   "source": "https://scsny.org/programs/senior-programs/case-management",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Erie County Department for the Aging, Case Management",
@@ -763,19 +766,19 @@
   "url": "https://www3.erie.gov/aging",
   "desc": "County case managers help adults 60 and older with health and daily living needs. They learn what the person needs, make a care plan together, link people to services such as home care, home-delivered meals and benefits, and check in at least every two months. Call the NY Connects line to reach a case manager.",
   "source": "https://www3.erie.gov/aging/case-management",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
-  "name": "Ulster County Office for the Aging, Case Management and Caregiver Support",
+  "name": "Ulster County Office for the Aging, EISEP Case Management",
   "cat": "social-services",
   "counties": [
    "Ulster"
   ],
   "phone": "845-340-3456",
   "url": "https://www.ulstercountyny.gov/Departments/Aging",
-  "desc": "Through the Expanded In-Home Services for the Elderly Program, the county offers case management with non-medical in-home help and respite for older adults who need long-term care but are not eligible for Medicaid. It is for people with physical and financial need.",
+  "desc": "Through EISEP, the state program of in-home help for older adults, the county offers case management with non-medical in-home help and respite for older adults who need long-term care but are not eligible for Medicaid. It is for people with physical and financial need.",
   "source": "https://www.ulstercountyny.gov/Departments/Aging/Services/Long-term-Care/Case-Management",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Schenectady County Senior and Long Term Care Services, Caregiver Support",
@@ -787,7 +790,7 @@
   "url": "https://schenectadycountyny.gov/sltc/caregiver",
   "desc": "Family caregivers of adults 60 and older, or of someone with Alzheimer's, can get one-on-one counseling for caregiving decisions, free support groups around the county, and free workshops. Eligible caregivers may also get training and respite through the National Family Caregiver Support Program.",
   "source": "https://schenectadycountyny.gov/sltc/caregiver",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "BronxWorks Services for Older Adults",
@@ -799,7 +802,7 @@
   "url": "https://bronxworks.org",
   "desc": "Staff help older adults in the Bronx check eligibility for and apply to benefits such as SNAP, Medicaid, HEAP, SCRIE and DRIE. A housing case manager helps with housing applications and landlord issues, and the Seniors Homelessness Prevention Project helps Bronx residents 60 and older who have active Housing Court cases. Its older adult centers also offer mental health screening.",
   "source": "https://bronxworks.org/our-services/services-for-older-adults/",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Onondaga County Office for Aging, Caregiver Services Program",
@@ -811,7 +814,7 @@
   "url": "https://onondaga.gov/aging/",
   "desc": "Unpaid family caregivers can call for information and help building a care plan, join monthly discussion groups and take virtual classes through the Institute for Caregivers. The program also offers free short-term respite through social adult day, in-home aide or consumer-directed services.",
   "source": "https://onondaga.gov/aging/caregiver",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Broome County Office for Aging, Caregiver Services",
@@ -823,7 +826,7 @@
   "url": "https://broomecountyny.gov/senior",
   "desc": "Family caregivers can get consultations about local services by phone, at the office or at home, and join Caregiver Chats peer support groups. The Caregiver Respite Program includes a full caregiver assessment and ongoing case management. Contributions are voluntary and no one is denied services for not giving.",
   "source": "https://broomecountyny.gov/senior/caregiver",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Catholic Charities Family and Community Services, EISEP",
@@ -833,9 +836,9 @@
   ],
   "phone": "585-262-7060",
   "url": "https://ww2.fcscharities.org",
-  "desc": "This agency has run the Expanded In-home Services for the Elderly Program in Monroe County since 1987, helping older adults stay at home. It provides case management plus subsidized personal care and housekeeping and links to adult day care, emergency response units and home-delivered meals. The site says there is no charge for case management, and in-home help is subsidized based on monthly income. Spanish line 585-262-7059.",
+  "desc": "This agency has run Monroe County's EISEP in-home services program since 1987, helping adults 60 and older stay at home. It provides case management plus subsidized personal care and housekeeping and links to adult day care, emergency response units and home-delivered meals. The site says there is no charge for case management, and in-home help is subsidized based on monthly income. Spanish line 585-262-7059.",
   "source": "https://ww2.fcscharities.org/services/eisep",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Dutchess County Office for the Aging, Caregiver Support",
@@ -845,9 +848,9 @@
   ],
   "phone": "845-486-2555",
   "url": "https://www.dutchessny.gov/aging",
-  "desc": "The county runs the National Family Caregiver Support Program, which can provide caregiver counseling, information and assistance, caregiver training and respite for eligible caregivers of adults 60 and older or of someone with Alzheimer's. Toll-free 866-486-2555.",
+  "desc": "The county runs the National Family Caregiver Support Program, which can provide caregiver counseling, information and assistance, caregiver training and respite for eligible family caregivers. The office can also connect caregivers to NY Connects and free online caregiver education. Toll-free 866-486-2555.",
   "source": "https://www.dutchessny.gov/Departments/Aging/Information-for-Caregivers-Office-for-the-Aging.htm",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Nassau County Office for the Aging, EISEP Care Coordination",
@@ -856,10 +859,10 @@
    "Nassau"
   ],
   "phone": "516-227-8900",
-  "url": "https://www.nassaucountyny.gov",
-  "desc": "For Nassau residents 60 and older who need help with daily tasks to stay safely at home, a qualified case manager or care coordinator does a full assessment, builds a care plan with the person and family, and keeps checking that it works. People already on Medicaid are not eligible for this program.",
+  "url": "https://www.nassaucountyny.gov/2754/In-home-Services",
+  "desc": "For Nassau residents 60 and older who need help with daily tasks to stay safely at home. A care coordinator does a full assessment, builds a care plan from several services and keeps checking that it works. People already on Medicaid are not eligible, though the program can help for a short time while a Medicaid application is processed.",
   "source": "https://www.nassaucountyny.gov/2754/In-home-Services",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Lenox Hill Neighborhood House, Geriatric Care Management",
@@ -871,7 +874,7 @@
   "url": "https://www.lenoxhill.org",
   "desc": "Care managers serve frail and homebound adults 60 and older on Manhattan's East Side from 59th to 143rd Street and on Roosevelt Island. They help with government and private benefits, medical and psychiatric referrals, money management and escorts, plus caregiver and Alzheimer's support and help with long-distance caregiving.",
   "source": "https://www.lenoxhill.org/geriatriccare",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "New York Foundation for Senior Citizens, Case Management Program",
@@ -883,7 +886,7 @@
   "url": "https://www.nyfsc.org",
   "desc": "Case managers visit frail older adults at home, check what they qualify for, then arrange and track in-home care, meals and other help so they can stay safe at home. It covers Manhattan Community Districts 1, 2, 5 and 6, from Tribeca and the Village to Midtown and Stuyvesant Town. The site says there is no fee for case management.",
   "source": "https://www.nyfsc.org/?p=6",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "RiseBoro Community Partnership, Case Management",
@@ -895,7 +898,7 @@
   "url": "https://riseboro.org",
   "desc": "For homebound adults 60 and older in Brooklyn Community Districts 1, 3 and 4 (Greenpoint, Williamsburg, Bedford-Stuyvesant and Bushwick). Case managers do in-home assessments, arrange home care and home-delivered meals, help with benefits and Medicaid home care referrals, and keep up care planning. Staff speak Spanish, Polish, Russian, Yiddish and Mandarin.",
   "source": "https://riseboro.org/program/case-management/",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Westchester County NY Connects (Department of Senior Programs and Services)",
@@ -905,9 +908,9 @@
   ],
   "phone": "914-813-6300",
   "url": "https://seniorcitizens.westchestercountyny.gov",
-  "desc": "NY Connects gives free, confidential information and help with long-term services and supports in Westchester County. Older adults, people with disabilities and family caregivers can call to understand their options, such as in-home care, adult day care, transportation and Medicare and Medicaid.",
+  "desc": "NY Connects gives free, confidential information and help with long-term services and supports in Westchester County. Older adults, people with disabilities and family caregivers can call to understand their options, such as in-home and out-of-home care, transportation, Medicare and Medicaid, and short-term care after an illness.",
   "source": "https://seniorcitizens.westchestercountyny.gov/caregiving/ny-connects-long-term-care",
-  "checked": "2026-11-26"
+  "checked": "2026-12-31"
  },
  {
   "name": "Montefiore Nyack Hospital Home Care",
@@ -919,7 +922,7 @@
   "url": "https://www.montefiorenyack.org/homecare",
   "desc": "Certified home health agency (CHHA) run by Montefiore Nyack Hospital for adults 18 and older in Rockland County. Nurses, physical, occupational and speech therapy, wound and ostomy care, medical social services and home health aides come to the home, with on-call nurses around the clock. It works with each patient's doctor on a care plan.",
   "source": "https://profiles.health.ny.gov/home_care/tab_overview/14023",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "Accucare Nursing and Home Care",
@@ -936,9 +939,9 @@
   ],
   "phone": "845-624-0260",
   "url": "https://www.accucarenursing.com/",
-  "desc": "Licensed home care services agency (LHCSA) based in Nanuet. It offers adult and geriatric care at home, including wound care and infusion, and also provides hospice care.",
+  "desc": "Licensed home care services agency (LHCSA) based in Nanuet. It offers adult and geriatric nursing care at home, including wound care and infusion, and lists hospice support among its services.",
   "source": "https://profiles.health.ny.gov/home_care/tab_overview/13633",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "Edison Home Health Care (Help at Home), Spring Valley",
@@ -950,7 +953,7 @@
   "url": "https://www.helpathome.com/?p=2768",
   "desc": "Licensed home care services agency (LHCSA) with an office on North Main Street in Spring Valley, part of Help at Home. It provides homemakers, home health aides and personal care aides, 24 hours a day, 7 days a week, and works with many Medicaid plans.",
   "source": "https://profiles.health.ny.gov/home_care/tab_overview/1254373",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "VNS Health Personal Care",
@@ -963,7 +966,7 @@
   "url": "https://vnshealth.org/homecare/personal-care",
   "desc": "Licensed home care services agency (LHCSA) from the nonprofit VNS Health. Home health aides help with bathing, dressing, meals and medication reminders, with private duty nursing, dementia care at home, escorts to medical appointments and respite care for family caregivers. It offers private pay services as well as Medicare and Medicaid covered services.",
   "source": "https://profiles.health.ny.gov/home_care/tab_overview/13939",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "ArchCare at Home",
@@ -984,7 +987,7 @@
   "url": "https://archcare.org/home-care",
   "desc": "Certified home health agency (CHHA) of ArchCare, the continuing care community of the Archdiocese of New York, formerly Dominican Sisters Family Health Service. Nurses, physical, occupational and speech therapists, social workers, home health aides and personal care aides help people age at home. Its programs include skin, wound and ostomy care, falls prevention, palliative care and care transitions.",
   "source": "https://profiles.health.ny.gov/home_care/tab_overview/14090",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "Calvary Hospital Home Care",
@@ -1003,7 +1006,7 @@
   "url": "https://www.calvaryhospital.org/calvary-care/home-care/",
   "desc": "Certified home health agency (CHHA) run by Calvary Hospital, open to patients with all diagnoses, not only cancer. Nurses visit at home with a registered nurse on call by phone around the clock, alongside home health aides, physical therapy, pain management and social workers who help with Medicaid applications and long-term planning.",
   "source": "https://profiles.health.ny.gov/home_care/tab_overview/14027",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "Elara Caring (Hempstead office)",
@@ -1023,7 +1026,7 @@
   "url": "https://elara.com/locations/state/new-york/",
   "desc": "Licensed home care services agency (LHCSA) whose Hempstead office covers Rockland and much of the Hudson Valley. Its personal care team helps with daily tasks such as grooming, dressing and meal preparation. Elara Caring is also a Nursing Home Transition and Diversion Waiver provider in New York.",
   "source": "https://profiles.health.ny.gov/home_care/tab_overview/13543",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "Visiting Angels White Plains",
@@ -1035,7 +1038,7 @@
   "url": "https://www.visitingangels.com/whiteplains/homecare-providers",
   "desc": "Licensed home care services agency (LHCSA) based in White Plains and serving Westchester County. Caregivers help older adults at home with personal care, dementia and Alzheimer's care, respite, live-in and 24-hour care, and the move home from a hospital stay.",
   "source": "https://profiles.health.ny.gov/home_care/tab_overview/1253995",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "Home Instead (White Plains)",
@@ -1045,10 +1048,10 @@
    "Putnam"
   ],
   "phone": "914-997-0400",
-  "url": "https://www.homeinstead.com/home-care/usa/ny/white-plains/557/home-instead-about-us/licensed-home-care-service-agency-lhcsa/",
-  "desc": "Licensed home care services agency (LHCSA) with an office on Tarrytown Road in White Plains, serving Westchester and Putnam Counties. Caregivers help older adults at home with bathing, dressing, toileting, meals, medication reminders and light housekeeping, by the hour or around the clock.",
+  "url": "https://www.homeinstead.com/home-care/usa/ny/white-plains/557/",
+  "desc": "Licensed home care services agency (LHCSA) with an office on Tarrytown Road in White Plains, serving Westchester and Putnam Counties. Caregivers help older adults at home with bathing, dressing, meals, medication reminders and light housekeeping, plus memory care, with daytime, overnight or 24-hour coverage.",
   "source": "https://profiles.health.ny.gov/home_care/tab_overview/1253988",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "BrightStar Care Central / North Westchester",
@@ -1060,7 +1063,7 @@
   "url": "https://brightstarcare.com/central-n-westchester-co",
   "desc": "Licensed home care services agency (LHCSA) with an office on Mamaroneck Avenue in White Plains, serving central Westchester towns such as White Plains, Scarsdale, Tarrytown, Rye and Port Chester. It offers in-home care with live-in, overnight and 24-hour coverage, and the office takes calls 24/7.",
   "source": "https://profiles.health.ny.gov/home_care/tab_overview/254410",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "FirstLight Home Care of Westchester",
@@ -1072,7 +1075,7 @@
   "url": "https://www.firstlighthomecare.com/home-healthcare-westchester/",
   "desc": "Licensed home care services agency (LHCSA) based in Mount Kisco and serving all of Westchester County. Caregivers help older adults with bathing, walking, eating and transfers, and offer dementia care and live-in care.",
   "source": "https://profiles.health.ny.gov/home_care/tab_overview/1167024",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "FirstLight Home Care of Hudson Valley",
@@ -1084,7 +1087,7 @@
   "url": "https://www.firstlighthomecare.com/home-healthcare-hudson-valley",
   "desc": "Licensed home care services agency (LHCSA) with an office on Route 208 in Montgomery, serving Orange County towns such as Middletown, Monroe, Wallkill, Cornwall, New Windsor and Walden. Caregivers help with bathing, transfers and toileting, and offer dementia care and respite for family caregivers.",
   "source": "https://profiles.health.ny.gov/home_care/tab_overview/1254581",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "ComForCare Home Care (Monroe)",
@@ -1096,7 +1099,7 @@
   "url": "https://comforcare.com/new-york/orange-ny",
   "desc": "Licensed home care services agency (LHCSA) with an office on Lake Street in Monroe, serving Monroe and nearby Orange County communities. It offers personal care, 24-hour care, respite, Alzheimer's and dementia care, and help after a hospital stay.",
   "source": "https://profiles.health.ny.gov/home_care/tab_overview/1253983",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "SYNERGY HomeCare of Westchester",
@@ -1108,7 +1111,7 @@
   "url": "https://synergyhomecare.com/ny-scarsdale-10583/",
   "desc": "Licensed home care services agency (LHCSA) with an office on Central Park Avenue in Scarsdale, serving Westchester towns such as Yonkers, White Plains, Mamaroneck, Rye and Port Chester. Caregivers help with bathing and dressing, and the agency offers memory care for people with dementia and care after a hospital stay.",
   "source": "https://profiles.health.ny.gov/home_care/tab_overview/1167158",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "Always Compassionate Home Care (Westchester)",
@@ -1120,7 +1123,7 @@
   "url": "https://alwayscompassionate.com/westchester-county/",
   "desc": "Licensed home care services agency (LHCSA) with a Westchester office on Water Street in White Plains, serving Yonkers, New Rochelle, White Plains and the rest of the county. It provides nursing at home, home health aides for bathing, dressing and meals, Alzheimer's and dementia care, live-in caregivers and respite for family caregivers.",
   "source": "https://profiles.health.ny.gov/home_care/tab_overview/12572262",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "Angels On Call Homecare",
@@ -1132,7 +1135,7 @@
   "url": "https://angelsoncallinc.com/westchester-county/",
   "desc": "Licensed home care services agency (LHCSA) based on Union Avenue in Peekskill, serving towns across Westchester County. Aides and nurses help older adults with toileting, mobility, medication reminders, wound care and meals, with dementia care, live-in care and respite also offered.",
   "source": "https://profiles.health.ny.gov/home_care/tab_overview/18762",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "Caring Professionals (Westchester)",
@@ -1144,7 +1147,7 @@
   "url": "https://www.caringprofessionals.com/home-care-westchester/",
   "desc": "Licensed home care services agency (LHCSA) with a Westchester office on Riverdale Avenue in Yonkers. Home health aides help older adults with bathing, dressing, meals, medication reminders and mobility, and the agency also offers live-in and 24-hour care, dementia care and help after a hospital stay.",
   "source": "https://profiles.health.ny.gov/home_care/tab_overview/1256554",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "Axzons Homecare",
@@ -1159,7 +1162,7 @@
   "url": "https://www.axzonshomecare.com/locations/new-york/westchester-home-care",
   "desc": "Licensed home care services agency (LHCSA) based in Valley Stream that also serves Westchester County. Services include home health aides, private duty nursing, nutritional counseling and medical social work, and families are asked to call to confirm availability at their address.",
   "source": "https://profiles.health.ny.gov/home_care/tab_overview/1255838",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "Prime Care, Inc.",
@@ -1175,7 +1178,7 @@
   "url": "https://primecareny.com/home-health-care-service-white-plains-ny/",
   "desc": "Licensed home care services agency (LHCSA) based on West 45th Street in Manhattan that serves Westchester County and four New York City boroughs. It sends home health aides, personal care aides and private duty nurses, and offers live-in care, Alzheimer's and dementia care and help after a hospital stay.",
   "source": "https://profiles.health.ny.gov/home_care/tab_overview/12952",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "Centro de Amigos Adult Day Center",
@@ -1185,9 +1188,9 @@
   ],
   "phone": "845-553-9777",
   "url": "https://centrodeamigos.com/",
-  "desc": "Spanish-language social adult day center at 91 Broadway in Haverstraw, serving the community since 2016. Weekday morning sessions run 9am to 1pm with coffee and breakfast and bilingual staff, and the first visit is free.",
+  "desc": "Spanish-language social adult day center at 91 Broadway in Haverstraw. Weekday morning sessions run 9am to 1pm with meals and coffee, music and social activities, and the first visit is free. Rockland County's Office for the Aging lists it as a social model adult day program.",
   "source": "https://rocklandcountyny.gov/home/showpublisheddocument/4082/638403116891930000",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "Friedwald Center Adult Day Health Care",
@@ -1199,7 +1202,7 @@
   "url": "https://friedwaldcenter.com/programs-services/",
   "desc": "Adult day health care program at Friedwald Center for Rehabilitation & Nursing in New City, offering daily social activity and medical care for people who still live at home. Staff give medications and help with personal care, and the program includes rehabilitation therapy, social work, breakfast and lunch, and activities like art, yoga, Tai Chi and bingo.",
   "source": "https://profiles.health.ny.gov/nursing_home/service/Adult+Day+Health+Care",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "Northern Metropolitan Adult Day Care",
@@ -1211,7 +1214,7 @@
   "url": "https://centershealthcare.com/locations/northern-metropolitan-adult-day-care/",
   "desc": "Adult day health care program run by Northern Metropolitan at 4 South Airmont Road in Airmont. Rockland County's Office for the Aging lists it as a medical model program. Call the main number and ask for extension 414.",
   "source": "https://profiles.health.ny.gov/nursing_home/service/Adult+Day+Health+Care",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "Club Wartburg Adult Day Program",
@@ -1223,7 +1226,7 @@
   "url": "https://wartburg.org/?p=414",
   "desc": "Adult day program at The Wartburg in Mount Vernon with both a social model and a nurse-supervised medical model. Weekdays 8:30am to 4:30pm with round-trip transportation, meals cooked on site, on-site therapy, dementia-specific care and a bilingual English and Spanish team. The program says it serves Westchester and the Bronx.",
   "source": "https://profiles.health.ny.gov/nursing_home/service/Adult+Day+Health+Care",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "Riverdale Senior Services Adult Day Program for Memory Loss",
@@ -1235,7 +1238,7 @@
   "url": "https://www.rssny.org/programs/adult-day-program-for-memory-loss.html",
   "desc": "Social adult day program in Riverdale for people 60 and older living with memory loss, including Alzheimer's disease. Weekdays 10am to 3pm with exercise, arts and crafts, music and movement therapy and discussion groups, plus free caregiver support and help with Medicare and Medicaid, in English and Spanish. Sliding fee scale.",
   "source": "https://www.nyc.gov/assets/dfta/downloads/pdf/services/2026/SADS-Discretionary-funded-Listings-3-25-26.pdf",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "Lenox Hill Neighborhood House CARE Program",
@@ -1243,11 +1246,11 @@
   "counties": [
    "Manhattan"
   ],
-  "phone": "212-744-5022",
+  "phone": "212-218-0460",
   "url": "https://www.lenoxhill.org/careprogram",
   "desc": "Arts-based day program at 331 East 70th Street for adults 60 and older living with dementia. Weekdays 9:30am to 2:30pm with music, art therapy, chair yoga and exercise, and storytelling, plus breakfast and lunch, and respite for family caregivers. A dementia diagnosis is required.",
   "source": "https://www.nyc.gov/assets/dfta/downloads/pdf/services/2026/SADS-Discretionary-funded-Listings-3-25-26.pdf",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "JCC of Staten Island, Rosemary's Place",
@@ -1255,11 +1258,11 @@
   "counties": [
    "Staten Island"
   ],
-  "phone": "718-475-5270",
+  "phone": "718-475-5287",
   "url": "https://www.sijcc.org/memory-loss-programs.html",
-  "desc": "Social adult day program at Rosemary's Place, the JCC of Staten Island's memory center, for people with Alzheimer's disease or a related dementia, from recently diagnosed to mid-stage. Days include a kosher lunch and snacks, memory activities, exercise, art and music classes, gardening and a discussion group.",
+  "desc": "Social adult day program at Rosemary's Place, the JCC of Staten Island's memory center, for people with Alzheimer's disease or a related dementia. Days include a kosher lunch and snacks, memory activities, exercise, art and music classes, gardening and a discussion group. Call the Caregiver Support Center to apply or set up a tour.",
   "source": "https://www.nyc.gov/assets/dfta/downloads/pdf/services/2026/SADS-Discretionary-funded-Listings-3-25-26.pdf",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "Putnam County Office for Senior Resources, Social Model Adult Day Services",
@@ -1269,9 +1272,9 @@
   ],
   "phone": "845-808-1700",
   "url": "https://www.putnamcountyny.gov/osr",
-  "desc": "County-run social model adult day program, called The Club, for adults with cognitive or mobility issues, with services delivered through individual plans of care. Putnam's 2025 senior guide lists sites at the William Koehler Senior Center in Mahopac and the Putnam Valley Friendship Center.",
+  "desc": "County-run social model adult day program, called The Club, for adults with cognitive or mobility issues, which also gives family caregivers a break. Putnam's 2025 senior guide lists sites at the William Koehler Senior Center in Mahopac and the Putnam Valley Friendship Center, weekdays 9am to 2pm.",
   "source": "https://www.putnamcountyny.gov/images/Departments/Senior_Resources/OSR%20Webupdates2025/Putnam%20Cty%20OSR%202025%20Senior%20Guide-%20Final.pdf",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "Rockland Jewish Family Service, Older Adult and Alzheimer's Support",
@@ -1283,7 +1286,7 @@
   "url": "https://rjfs.org/older-adult-and-alzheimer-support-services/",
   "desc": "Nonprofit family service agency helping Rockland County older adults and their caregivers. Services include help with Medicaid applications, information and referral, individual and family counseling (including at home for people who are homebound), bereavement groups and caregiver support.",
   "source": "https://rocklandcountyny.gov/home/showpublisheddocument/4082/638403116891930000",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "Volunteer Counseling Service, Services for Older Adults and Their Families",
@@ -1295,7 +1298,7 @@
   "url": "https://vcs-inc.org/services-for-older-adults-their-families/",
   "desc": "New City nonprofit offering weekly one-on-one counseling for adults 60 and older in the office, by video or at public venues, in several languages. It also runs home-based outreach to older adults in Rockland County and weekly support groups for people dealing with the challenges of aging parents or relatives.",
   "source": "https://rocklandcountyny.gov/home/showpublisheddocument/4082/638403116891930000",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "The New Jewish Home Adult Day Care, Manhattan",
@@ -1307,7 +1310,7 @@
   "url": "https://jewishhome.org/?p=24650",
   "desc": "Adult day health care at 140 West 106th Street with skilled nursing including wound care, medication management, physical, occupational and speech therapy, two meals a day and social work, including help with Medicaid applications. Specialty programs cover dementia, diabetes and behavioral health, and transportation is arranged when the client's insurance covers it.",
   "source": "https://profiles.health.ny.gov/nursing_home/service/Adult+Day+Health+Care",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "The New Jewish Home Adult Day Care, Bronx",
@@ -1319,7 +1322,7 @@
   "url": "https://jewishhome.org/services/adult-day-care/",
   "desc": "Adult day health care at the Hutchinson Metro Center on Waters Place, weekdays 9:30am to 2:30pm. Services include skilled nursing and wound care, medication management, physical, occupational and speech therapy, nutrition counseling, social work and help with daily personal care, plus behavioral health and diabetes programs.",
   "source": "https://healthweb-back.health.ny.gov/health_care/medicaid/redesign/hcbs/enhanced_funding/2024/arpa_adhc_funded_sites.htm",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "Centers Adult Day Care at Richmond Center",
@@ -1331,7 +1334,7 @@
   "url": "https://portal.centershealthcare.com/centers_adult_day_care_at_richmond_center/contactus",
   "desc": "Adult day health care program on the campus of Richmond Center for Rehabilitation and Healthcare at 91 Tompkins Avenue. A courtesy shuttle picks people up at home in the morning and brings them back to their door at the end of the day.",
   "source": "https://healthweb-back.health.ny.gov/health_care/medicaid/redesign/hcbs/enhanced_funding/2024/arpa_adhc_funded_sites.htm",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "Lighthouse Guild GuildCare Manhattan",
@@ -1339,11 +1342,11 @@
   "counties": [
    "Manhattan"
   ],
-  "phone": "800-284-4422",
+  "phone": "212-769-7847",
   "url": "https://lighthouseguild.org/healthcare-services/adult-day-health-care/",
   "desc": "Adult day health care at 250 West 64th Street for adults with a chronic condition who need help with everyday activities, with a specialty in vision loss (you do not have to be blind to qualify). Nursing and medication help, a morning snack and lunch, physical, occupational and speech therapy, vision rehabilitation, social work and nutrition counseling. Medicaid or a managed care plan may cover rides.",
   "source": "https://healthweb-back.health.ny.gov/health_care/medicaid/redesign/hcbs/enhanced_funding/2024/arpa_adhc_funded_sites.htm",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "Alzheimer's Association Hudson Valley Chapter, Caregiver Support Groups",
@@ -1355,7 +1358,7 @@
   "url": "https://www.alz.org/hudsonvalley/support/hudson-valley-caregiver-support-groups",
   "desc": "Free caregiver support groups across the Hudson Valley, in person and online, including groups for spouses and one for adult children caring for a parent. Call the 24/7 Helpline to register.",
   "source": "https://rocklandcountyny.gov/home/showpublisheddocument/4082/638403116891930000",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "Sullivan County Office for the Aging, Case Management and Caregiver Services",
@@ -1367,7 +1370,7 @@
   "url": "https://www.sullivanny.gov/node/11",
   "desc": "County Office for the Aging offering case management, information and referral, a caregiver resource center, in-home services through EISEP, Sullivan NY Connects for long-term care questions and HIICAP health insurance counseling. Open weekdays 8am to 5pm.",
   "source": "https://www.sullivanny.gov/node/11",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "ComForCare Home Care Staten Island",
@@ -1379,7 +1382,7 @@
   "url": "https://www.comforcare.com/new-york/staten-island/",
   "desc": "Licensed home care services agency (LHCSA) based on Hylan Boulevard in Staten Island. Aides help with bathing, grooming, meals, light housekeeping and medication reminders, and the office also offers dementia care, private duty nursing and help after a hospital stay.",
   "source": "https://profiles.health.ny.gov/home_care/print_tab_overview/1256155",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "Home Instead Staten Island",
@@ -1391,7 +1394,7 @@
   "url": "https://www.homeinstead.com/location/219",
   "desc": "Licensed home care services agency (LHCSA) with an office in New Dorp. Caregivers help at home with memory care, respite for family caregivers, care after a hospital stay, meals, light housekeeping, errands and appointments.",
   "source": "https://profiles.health.ny.gov/home_care/print_tab_overview/12577468",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "Griswold Care Pairing for Manhattan",
@@ -1403,7 +1406,7 @@
   "url": "https://www.griswoldcare.com/manhattan/",
   "desc": "Licensed home care services agency (LHCSA) with an office on West 95th Street. Caregivers give hands-on help with bathing, grooming and dressing, plus light housekeeping, laundry, grocery shopping and meal prep.",
   "source": "https://profiles.health.ny.gov/home_care/print_tab_overview/1254380",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "SYNERGY HomeCare of Manhattan",
@@ -1419,7 +1422,7 @@
   "url": "https://synergyhomecare.com/ny-new-york-10105/",
   "desc": "Licensed home care services agency (LHCSA) with an office on West 35th Street. It offers memory care, disability care, home care for veterans, fall and injury prevention, help after a hospital stay or surgery, and live-in 24-hour care.",
   "source": "https://profiles.health.ny.gov/home_care/print_tab_overview/1253189",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "Comfort Keepers of New York City",
@@ -1435,7 +1438,7 @@
   "url": "https://www.comfortkeepers.com/offices/new-york/new-york-city/care-services/in-home-care/",
   "desc": "Licensed home care services agency (LHCSA) with an office on Avenue of the Americas. Caregivers help with meals, hygiene, getting around safely, medication reminders and going along to appointments, and the office offers Alzheimer's and dementia care, respite, live-in care and help after a hospital stay.",
   "source": "https://profiles.health.ny.gov/home_care/print_tab_overview/1256156",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "Cooperative Home Care Associates",
@@ -1450,7 +1453,7 @@
   "url": "https://chcany.org/",
   "desc": "Licensed home care services agency (LHCSA) based on East Fordham Road in the Bronx. Home health aides help with personal care, getting around, meals and light housekeeping, and the agency takes private pay, Medicaid, managed long term care plans, veterans benefits and long term care insurance.",
   "source": "https://profiles.health.ny.gov/home_care/print_tab_overview/12979",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "MJHS Home Care",
@@ -1465,7 +1468,7 @@
   "url": "https://mjhs.org/our-services/mjhs-home-care",
   "desc": "Certified home health agency (CHHA) with an office on Water Street in Manhattan. Nurses, therapists and social workers help people move from hospital to home, manage medications and conditions like heart failure, COPD and diabetes, and plan for long term care, including help with Medicaid.",
   "source": "https://profiles.health.ny.gov/home_care/print_tab_overview/14088",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "Montefiore Home Care",
@@ -1478,7 +1481,7 @@
   "url": "https://montefioreeinstein.org/patient-care/services/home-care/contact",
   "desc": "Certified home health agency (CHHA) run by Montefiore Medical Center from One Fordham Plaza in the Bronx. It brings nursing, rehabilitation, social work and short term care into the home, and referrals start with the nursing liaisons in central intake.",
   "source": "https://profiles.health.ny.gov/home_care/print_tab_overview/14014",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "The New Jewish Home, Solutions at Home",
@@ -1494,7 +1497,7 @@
   "url": "https://jewishhome.org/services/home-care/",
   "desc": "Licensed home care services agency (LHCSA) with an office on Waters Place in the Bronx. Home health aides help with eating, dressing, bathing, meals and trips to appointments, and nurses and therapists help people recover at home after surgery or illness.",
   "source": "https://profiles.health.ny.gov/home_care/print_tab_overview/13001",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "Elara Caring, Bronx",
@@ -1511,7 +1514,7 @@
   "url": "https://elara.com/locations/bronx-ny",
   "desc": "Licensed home care services agency (LHCSA) with an office on the Grand Concourse. Aides help at home with daily activities, personal care and home safety, and the office also serves people in the Nursing Home Transition and Diversion waiver.",
   "source": "https://profiles.health.ny.gov/home_care/print_tab_overview/1253479",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "BAYADA Home Health Care",
@@ -1526,7 +1529,7 @@
   "url": "https://bayada.com/offices/ny/new-york/115-west-30th-street/assistive-care",
   "desc": "Licensed home care services agency (LHCSA) with an office on West 30th Street. Aides help with bathing, dressing, grooming, getting around, meals, errands and medication reminders, with Alzheimer's and dementia care, respite for family caregivers, and hourly, overnight or 24-hour care.",
   "source": "https://profiles.health.ny.gov/home_care/print_tab_overview/13168",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  },
  {
   "name": "All Metro Health Care, New York City",
@@ -1541,6 +1544,6 @@
   "url": "https://www.all-metro.com/?p=26248",
   "desc": "Licensed home care services agency (LHCSA) with a branch on Broad Street in Lower Manhattan. It offers hourly, live-in and private duty care and nursing, with a focus on nutrition, fall prevention and dementia support, and works with almost every type of insurance plan, including the Nursing Home Transition and Diversion program.",
   "source": "https://profiles.health.ny.gov/home_care/print_tab_overview/18666",
-  "checked": "2026-12-10"
+  "checked": "2026-12-31"
  }
 ]
