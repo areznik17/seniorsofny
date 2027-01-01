@@ -402,6 +402,7 @@ details div{padding:0 0 20px}
 .ph .art .ic{position:absolute;right:9%;top:50%;width:34%;max-width:180px;aspect-ratio:1;transform:translateY(-50%);color:color-mix(in srgb,var(--tone,#9C8F7A) 75%,var(--ink));opacity:.85}
 .ph .art .nj{position:absolute;left:6%;bottom:-8%;height:80%;opacity:.13;color:var(--tone,#9C8F7A)}
 .ph img{position:relative;z-index:1}
+.ph picture{display:contents}
 .ph.r11 .art .ic,.sponsor .ph .art .ic{width:56%;right:22%}
 .ph.r11 .art .nj{display:none}
 .ph.fallback::after{z-index:2}
@@ -1018,13 +1019,15 @@ function hhTag(){const parts=location.pathname.split("/").filter(Boolean),hp=(lo
   u.searchParams.set("utm_source","seniorsofny");u.searchParams.set("utm_medium","referral");u.searchParams.set("utm_campaign",page);u.searchParams.set("utm_content",spot);if(slug)u.searchParams.set("utm_term",slug);a.href=u.toString()}catch(e){}})}
 function hhGate(){if(HH_LIVE){document.querySelectorAll("a.hh").forEach(a=>{a.rel=HH_REL;if(!a.querySelector(".adlbl"))a.insertAdjacentHTML("afterbegin",adl()+" ")});document.querySelectorAll('a[href*="homehappenings.com"]').forEach(a=>{a.rel=HH_REL});hhTag();return}document.querySelectorAll('a[href*="homehappenings.com"]').forEach(a=>a.remove())}
 const go=p=>{if(STATIC)location.href="/"+p.replace(/^#\/?/,"")+(p.endsWith("/")?"":"/");else location.hash=p};
+let PHOTOS={};
 const PHOTO_ALT={"autumn-trail":"A hiker on a wooded trail in fall color","beach-dunes":"Sunrise over a quiet beach with a dune fence","birds":"A hand holding binoculars at the water's edge","boardwalk":"A wooden boardwalk over the dunes to the ocean","cards-chess":"Two older friends playing cards at a dining table","couple-walking":"An older couple walking arm in arm down a tree-lined road","doctor":"An older man talking with his doctor at her desk","dog-walk":"A person walking a dog on a sunny path","farm-market":"Fresh fruit and vegetables stacked at a market stand","friends-coffee":"Older friends laughing together over coffee","garden":"An older woman in a straw hat tending her garden","grandparent-child":"A grandmother hugging her granddaughter","hands-holding":"Two people holding hands","hero":"An older couple walking along the beach with a city skyline behind them","home-exterior":"A white two-story house with a front porch","kitchen":"Three generations of a family talking around a kitchen table","knitting":"Hands knitting with colorful yarn","lake":"A calm lake surrounded by trees and wildflowers","library":"Long rows of library shelves under hanging lights","main-street":"A small-town main street lined with shops","moving-boxes":"A woman packing moving boxes in a living room","museum":"A visitor looking at paintings in a museum gallery","painting":"A painting lesson with an easel and watercolors","paperwork":"An older couple reviewing paperwork together on the couch","pharmacy":"A pharmacist explaining a prescription to an older woman","phone-call":"An older woman smiling at her phone","piano":"A pianist playing a grand piano","pine-barrens":"A kayaker paddling a quiet river in the Pine Barrens","porch":"A white wicker rocking chair on a front porch","shore-lighthouse":"The Cape May Lighthouse behind the dunes","skyline-river":"The Manhattan skyline seen across the Hudson River from New York","train":"A light rail train in a city at dusk","video-call":"An older couple waving on a video call","volunteers":"A volunteer doing an art activity with older adults"};
 const ph=(key,cls="r32",alt="",eager)=>`<div class="ph fallback ${cls}" data-key="${key}" data-tone="${tone(key)}" data-label="">${art(key)}<img src="${ROOT}img/${key}.jpg" srcset="${ROOT}img/sm/${key}.jpg 640w, ${ROOT}img/${key}.jpg 1300w" sizes="(max-width:700px) 100vw, 50vw" alt="${esc(PHOTO_ALT[key]||alt)}" loading="${eager?"eager":"lazy"}"${eager?' fetchpriority="high"':""} onerror="this.parentNode.classList.add('fallback');this.remove()" onload="this.parentNode.classList.remove('fallback')"></div>`;
 const fmtDate=s=>new Date(s+"T12:00:00").toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"});
 const fmtShort=s=>new Date(s+"T12:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric"});
 const kindLabel={guide:"Guide",feature:"Feature",list:"List"};
-const story=(a,photoCls="r32",es)=>`<a class="story" href="${es?"#/es/":"#/article/"}${a.slug}"${es?' lang="es"':""}>${ph(a.photo,photoCls,a.title)}<span class="kicker">${es?"Guía en español":(HUB[a.hub]?HUB[a.hub].name:"")}</span><h3>${esc(a.title)}</h3><p>${esc(a.dek)}</p><span class="meta"><span>${mins(a)} ${es?"min de lectura":"min read"}</span><span>${es?"Guía":(kindLabel[a.kind]||"Guide")}</span></span></a>`;
-const mini=a=>`<a class="story" href="#/article/${a.slug}">${ph(a.photo,"r11",a.title)}<div><span class="kicker">${HUB[a.hub]?.name||""}</span><h3>${esc(a.title)}</h3><span class="meta" style="margin-top:6px"><span>${mins(a)} min read</span></span></div></a>`;
+const phA=(a,cls="r32",eager)=>{const p=PHOTOS[a.slug];if(!p)return ph(a.photo,cls,a.title,eager);const b=ROOT+"photo/"+a.slug;const src=cls==="r11"?`src="${b}-sq.jpg"`:`src="${b}.jpg" srcset="${b}-sm.jpg 640w, ${b}.jpg 1200w" sizes="(max-width:700px) 100vw, ${cls==="r31"?"1100px":"400px"}"`;const so=cls==="r11"?"":`<source media="(max-width:${cls==="r31"?640:700}px)" srcset="${b}-card.jpg">`+(cls==="r31"?`<source media="(min-width:641px)" srcset="${b}-wide.jpg">`:"");return `<div class="ph ${cls}" data-g="${a.slug}" data-tone="${tone(a.photo)}" data-label="">${art(a.photo)}<picture>${so}<img ${src} alt="${esc(p.alt)}" loading="${eager?"eager":"lazy"}"${eager?' fetchpriority="high"':""} onerror="if(this.dataset.f){this.remove()}else{this.dataset.f=1;this.parentNode.querySelectorAll('source').forEach(s=>s.remove());this.removeAttribute('srcset');this.src='${ROOT}img/${a.photo}.jpg'}"></picture></div>`};
+const story=(a,photoCls="r32",es)=>`<a class="story" href="${es?"#/es/":"#/article/"}${a.slug}"${es?' lang="es"':""}>${phA(a,photoCls)}<span class="kicker">${es?"Guía en español":(HUB[a.hub]?HUB[a.hub].name:"")}</span><h3>${esc(a.title)}</h3><p>${esc(a.dek)}</p><span class="meta"><span>${mins(a)} ${es?"min de lectura":"min read"}</span><span>${es?"Guía":(kindLabel[a.kind]||"Guide")}</span></span></a>`;
+const mini=a=>`<a class="story" href="#/article/${a.slug}">${phA(a,"r11")}<div><span class="kicker">${HUB[a.hub]?.name||""}</span><h3>${esc(a.title)}</h3><span class="meta" style="margin-top:6px"><span>${mins(a)} min read</span></span></div></a>`;
 const icon=n=>({
  tax:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>',
  rx:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="8" width="18" height="8" rx="4" transform="rotate(-45 12 12)"/><path d="M8.5 8.5l7 7"/></svg>',
@@ -1081,8 +1084,8 @@ ${spot?`<section class="wrap"><a class="deadline" href="${spot.link}">
 <section class="s"><div class="wrap">
  <div class="s-head"><h2>Worth reading</h2><a href="#/articles">All guides</a></div>
  <div class="feat">
-  ${feat?`<a class="card big" href="#/article/${feat.slug}">${ph(feat.photo,"r32",feat.title)}<span class="tag">${HUB[feat.hub].name}</span><h3>${esc(feat.title)}</h3><p>${esc(feat.dek)}</p></a>`:""}
-  <div class="side">${side.map(a=>`<a class="card row" href="#/article/${a.slug}">${ph(a.photo,"r11",a.title)}<span><span class="tag">${HUB[a.hub].name}</span><h3>${esc(a.title)}</h3></span></a>`).join("")}</div>
+  ${feat?`<a class="card big" href="#/article/${feat.slug}">${phA(feat,"r32")}<span class="tag">${HUB[feat.hub].name}</span><h3>${esc(feat.title)}</h3><p>${esc(feat.dek)}</p></a>`:""}
+  <div class="side">${side.map(a=>`<a class="card row" href="#/article/${a.slug}">${phA(a,"r11")}<span><span class="tag">${HUB[a.hub].name}</span><h3>${esc(a.title)}</h3></span></a>`).join("")}</div>
  </div>
 </div></section>
 
@@ -1106,7 +1109,7 @@ ${(X.season||[]).length?`<section class="s"><div class="wrap">
 
 ${(()=>{const L=["caregiver-support-ny","health-care-proxy-molst-ny","power-of-attorney-ny","home-care-agencies-ny"].map(pick).filter(Boolean);return L.length?`<section class="s"><div class="wrap">
  <div class="s-head"><h2>If you are helping a parent</h2><a href="#/hub/caregiving">Caregiving</a></div>
- <div class="grid4">${L.map(a=>`<a class="card" href="#/article/${a.slug}">${ph(a.photo,"r32",a.title)}<span class="tag">${HUB[a.hub].name}</span><h3>${esc(a.title)}</h3></a>`).join("")}</div>
+ <div class="grid4">${L.map(a=>`<a class="card" href="#/article/${a.slug}">${phA(a,"r32")}<span class="tag">${HUB[a.hub].name}</span><h3>${esc(a.title)}</h3></a>`).join("")}</div>
 </div></section>`:""})()}
 
 <section class="s"><div class="wrap"><div class="county-band">
@@ -1195,7 +1198,7 @@ function articlePage(slug,es){const a=es?ESS[slug]:AS[slug];if(!a)return notFoun
  return (es?`<nav class="crumbs wrap" aria-label="Breadcrumb"><a href="#/">Inicio</a> / <a href="#/es">En español</a> / ${esc(a.title)}</nav>`:crumbs([[h.name,"#/hub/"+h.id],[a.title]]))+`<article${es?' lang="es"':""}>
  <div class="wrap phead"><span class="kicker">${es?"Guía en español":h.name+" · "+(kindLabel[a.kind]||"Guide")}</span><h1>${esc(a.title)}</h1><p class="dek">${esc(a.dek)}</p>
  <div class="byline"><span>${T.by} <b>${T.staff}</b></span><span>${T.upd} <b>${es?new Date(a.updated+"T12:00:00").toLocaleDateString("es-US",{month:"long",day:"numeric",year:"numeric"}):fmtDate(a.updated)}</b></span><span>${mins(a)} ${T.min}</span></div>${pair?`<a class="langsw" href="${es?"#/article/"+pair.slug:"#/es/"+pair.slug}" hreflang="${es?"en":"es"}" lang="${es?"en":"es"}">${es?"Read this guide in English":"Leer esta guía en español"} &rarr;</a>`:""}</div>
- <figure class="wrap">${ph(a.photo,"r31",a.title)}</figure>
+ <figure class="wrap">${phA(a,"r31",1)}</figure>
  <div class="wrap art">
   <nav class="toc" aria-label="On this page"><b>${T.otp}</b><ol>${toc.map(([id,t])=>`<li><a href="#${id}" data-toc="${id}">${esc(t)}</a></li>`).join("")}${a.faq?.length?`<li><a href="#faq" data-toc="faq">${T.cq}</a></li>`:""}</ol></nav>
   <div class="body">${tmp.innerHTML}
@@ -1525,7 +1528,8 @@ window.__route=route;
 
 /* ================= load ================= */
 const files=["benefits","health","caregiving","living","home","todo","local"];
-Promise.all([...files.map(f=>fetch(ROOT+"content/"+f+".json").then(r=>r.ok?r.json():[]).catch(()=>[])),fetch(ROOT+"content/nymap.json").then(r=>r.ok?r.json():null).catch(()=>null),fetch(ROOT+"content/counties.json").then(r=>r.ok?r.json():[]).catch(()=>[]),fetch(ROOT+"content/extras.json").then(r=>r.json()),...["pros","towns","es"].map(f=>fetch(ROOT+"content/"+f+".json").then(r=>r.ok?r.json():[]).catch(()=>[]))]).then(res=>{
+Promise.all([...files.map(f=>fetch(ROOT+"content/"+f+".json").then(r=>r.ok?r.json():[]).catch(()=>[])),fetch(ROOT+"content/nymap.json").then(r=>r.ok?r.json():null).catch(()=>null),fetch(ROOT+"content/counties.json").then(r=>r.ok?r.json():[]).catch(()=>[]),fetch(ROOT+"content/extras.json").then(r=>r.json()),...["pros","towns","es"].map(f=>fetch(ROOT+"content/"+f+".json").then(r=>r.ok?r.json():[]).catch(()=>[])),fetch(ROOT+"content/photos.json").then(r=>r.ok?r.json():{}).catch(()=>({}))]).then(res=>{
+ PHOTOS=res.pop();
  ES=res.pop();TOWNS=res.pop();PROS=res.pop();ESS=Object.fromEntries(ES.map(a=>[a.slug,a]));X=res.pop();COUNTIES=res.pop();NJ=res.pop();A=res.flat().filter(a=>a.slug!=="home-happenings");HHP=res.flat().find(a=>a.slug==="home-happenings")||null;AS=Object.fromEntries(A.map(a=>[a.slug,a]));if(HH_LIVE&&HHP){HHP.ad=true;AS[HHP.slug]=HHP}CS=Object.fromEntries(COUNTIES.map(c=>[c.slug,c]));window.__PROS=PROS;A.forEach(x=>{if(x.body)x.body=x.body.replace(/<a href="#\/county\/([\w-]+)"[^>]*>([\s\S]*?)<\/a>/g,(m,sl,t)=>CS[sl]?m:t)});for(let i=HUBS.length-1;i>=0;i--)if(!A.some(x=>x.hub===HUBS[i].id))HUBS.splice(i,1);if(typeof window.__buildNav==="function")window.__buildNav();route();
 }).catch(err=>{document.getElementById("app").innerHTML=`<div class="wrap phead"><h1>The guides didn't load</h1><p class="dek">Please refresh the page.</p></div>`});
 })();

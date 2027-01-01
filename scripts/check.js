@@ -1,6 +1,7 @@
 // Pre-push check: every sitemap page at 360px and 390px must not scroll sideways, and no internal link may 404.
 // Usage: node scripts/check.js site   (serves site/ itself on port 8802)
 const {chromium}=require('/opt/npm-tools/node_modules/playwright');
+const {stubPhotos}=require('./photos.js');
 const fs=require('fs'),path=require('path'),http=require('http');
 const DIST=path.resolve(process.argv[2]||'site');const PORT=8802;
 const types={'.html':'text/html','.css':'text/css','.js':'text/javascript','.json':'application/json','.jpg':'image/jpeg','.png':'image/png','.svg':'image/svg+xml','.txt':'text/plain','.xml':'application/xml'};
@@ -11,7 +12,7 @@ const srv=http.createServer((q,r)=>{let u=decodeURIComponent(q.url.split('?')[0]
  const broken=new Set();
  for(const u of urls){const html=fs.readFileSync(path.join(DIST,u,'index.html'),'utf8').replace(/<script[\s\S]*?<\/script>/g,'');for(const m of html.matchAll(/href="(\/[^"#]*|#\/[^"]*)"/g)){let h=m[1];if(h.startsWith('#/'))h='/'+h.slice(2).replace(/\/?$/,'/');if(h.startsWith('//')||h.startsWith('/search'))continue;if(!exists(h))broken.add(u+' -> '+h)}}
  const b=await chromium.launch();const bad=[];
- for(const w of [360,390]){const p=await b.newPage({viewport:{width:w,height:800}});
+ for(const w of [360,390]){const p=await b.newPage({viewport:{width:w,height:800}});await stubPhotos(p);
   for(const u of urls){await p.goto(`http://localhost:${PORT}${u}`,{waitUntil:'load'});await p.waitForTimeout(80);
    const o=await p.evaluate(()=>{const W=document.documentElement.clientWidth;const sw=document.documentElement.scrollWidth;if(sw<=W+1)return null;const off=[...document.querySelectorAll('body *')].filter(e=>{const r=e.getBoundingClientRect();return r.right>W+1&&r.width>0}).slice(0,3).map(e=>e.tagName+'.'+e.className);return sw+' '+off.join(',')});
    if(o)bad.push(`${w}px ${u} ${o}`)}

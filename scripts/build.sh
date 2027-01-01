@@ -1,6 +1,7 @@
 #!/bin/bash
 # Build the deployable Seniors of NY static site from src/ into site/
 set -e
+node $(dirname $0)/photos.js
 D=$(cd $(dirname $0)/.. && pwd)/site; SRC=$(cd $(dirname $0)/.. && pwd)/src
 find $D -mindepth 1 -delete 2>/dev/null || mkdir -p $D
 cp -r $SRC/content $SRC/img $D/; rm -f $D/content/*.md
