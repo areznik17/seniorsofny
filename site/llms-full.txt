@@ -71,7 +71,7 @@ Sources:
 ## Free and discounted things for older New Yorkers
 
 URL: https://seniorsofny.com/article/free-and-discounted-ny/
-Updated: 2026-11-25
+Updated: 2026-12-31
 
 Turning 62, 65 and 70 in New York opens up real savings. Here are the free state park days, half-price transit, cheap hunting and fishing licenses, federal park passes, train discounts and free museum options, with the official rules for each.
 
@@ -329,6 +329,39 @@ A: The state's current MSP page lists only QMB and QI. New York's QMB income lim
 
 Q: When does the Medicare Savings Program start?
 A: In New York City, HRA says QMB starts the first day of the month after you are found eligible, and QI takes effect the month you apply.
+
+Sources: 
+
+## Moving out of New York in retirement: taxes and the paper trail
+
+URL: https://seniorsofny.com/article/moving-out-of-ny-retirement-taxes-ny/
+Updated: 2026-12-31
+
+Selling up and heading south does not end New York tax residency on its own. The state looks at where your life really is, and it counts days. Here is what New York checks and what to change.
+
+### Key facts
+
+
+
+### Questions
+
+Q: My parents are moving from Long Island to Florida but keeping the house. Will New York still tax them?
+A: Possibly. Keeping the house gives them a permanent place of abode in New York, so if they spend 184 or more days in the state in a year they are statutory residents and taxed on all income. Separately, New York can argue their domicile never moved if their life still centers on Long Island. A day log and moving their important belongings help.
+
+Q: My dad in Rochester is moving near me in North Carolina. Will New York tax his pension?
+A: Not after he becomes a nonresident. DTF says income from certain pensions received while a nonresident is not taxed by New York State. In the move year he files Form IT-203 as a part-year resident, and the resident part of the year is taxed under resident rules.
+
+Q: Is the New York residency rule 183 or 184 days?
+A: 184. DTF says you are a statutory resident if you keep a permanent place of abode in New York for substantially all of the year and spend 184 or more days here. Any part of a day counts.
+
+Q: Is filing a declaration of domicile in Florida enough to leave New York?
+A: No. DTF says it is not enough simply to file a certificate of domicile or register to vote in the new location. You must show clear and convincing evidence that you left New York and made a new permanent home.
+
+Q: Does New York estate tax apply if my mother moved away but still owns a condo in Manhattan?
+A: It can. A nonresident's estate must file Form ET-706 if it includes New York real or tangible property and the federal gross estate plus certain gifts exceeds the exclusion, $7,590,000 for 2027 deaths.
+
+Q: What do I do with New York license plates when I move?
+A: NY DMV says surrender the plates and registration to DMV before canceling New York insurance. Canceling insurance first causes a lapse that can lead to suspension of the registration and possibly the license.
 
 Sources: 
 
@@ -1982,6 +2015,39 @@ A: There is no general caregiver credit. The state child and dependent care cred
 
 Sources: 
 
+## Employees caring for a parent: leave rules for New York employers
+
+URL: https://seniorsofny.com/article/caregiving-employees-ny/
+Updated: 2026-12-31
+
+What New York State and New York City require when an employee needs time to care for a parent: 2027 Paid Family Leave, sick leave, NYC's 2026 changes and caregiver protections.
+
+### Key facts
+
+
+
+### Questions
+
+Q: I need time off to care for my mom in Buffalo after her surgery. Can I use Paid Family Leave?
+A: Yes, if you meet the work requirement and her condition involves inpatient care or continuing treatment by a provider. Full-time employees qualify after 26 consecutive weeks, and part-time employees after 175 days worked. In 2027 you can get 67% of your average weekly wage, up to $1,287.91 a week, for up to 12 weeks. Give your employer 30 days' notice if the leave is planned.
+
+Q: My dad lives on Staten Island and I work in Manhattan. Can I use sick time to take him to a doctor?
+A: Yes. New York City protected time off can be used to care for a family member who is sick or has a medical appointment, and the city counts a parent as family. Employers in the city must also give 32 hours of unpaid protected time off each year on top of accrued time. Call 311 and ask for "Protected Time Off" with questions.
+
+Q: Does New York Paid Family Leave cover caring for a mother-in-law?
+A: Yes. Paid Family Leave covers a parent-in-law, along with a spouse, domestic partner, child, stepchild, parent, stepparent, grandparent, grandchild and sibling. Federal FMLA does not cover parents-in-law.
+
+Q: How long does an employer have to complete the PFL-1 form?
+A: Three business days. The employer completes its part of Form PFL-1 and returns it to the employee. If it doesn't, the employee can send the form with the rest of the package to the insurance carrier.
+
+Q: Can I require an employee to use vacation before Paid Family Leave?
+A: No. Employers cannot require employees to use paid time off while on Paid Family Leave. You can let them use it to top up their pay, but they cannot receive more than their full wages.
+
+Q: Do small businesses in New York have to give sick leave to care for a parent?
+A: Yes. Employers with 4 or fewer employees and net income of $1 million or less must give up to 40 hours of unpaid sick leave a year. With net income over $1 million, or 5 to 99 employees, the 40 hours are paid. At 100 or more employees, it is up to 56 paid hours.
+
+Sources: 
+
 ## Caring for an aging parent in New York: the first 90 days
 
 URL: https://seniorsofny.com/article/caring-for-aging-parent-ny/
@@ -2576,6 +2642,39 @@ A: Generally, payments for care work are income to you, and your parent may have
 
 Sources: 
 
+## Grief support in New York: where to turn after a death
+
+URL: https://seniorsofny.com/article/grief-support-ny/
+Updated: 2026-12-31
+
+Grief support in New York comes from hospices, city and county mental health programs, Medicare-covered counseling and the 988 line. Here is where to start, for a widowed parent or for yourself.
+
+### Key facts
+
+
+
+### Questions
+
+Q: My dad died in hospice in Queens. Can my mom still get support from them?
+A: Yes. New York hospices provide bereavement services to the family for up to one year after the patient's death. Call the hospice, ask for the bereavement coordinator, and say who in the family wants support.
+
+Q: Where can my widowed mom in Staten Island get grief counseling?
+A: NYC Aging's Geriatric Mental Health program serves New Yorkers 60 and older, with no center membership needed, in person, by video or by phone. Call Aging Connect at 212-244-6469. If she ever seems in crisis, call or text 988.
+
+Q: Does Medicare cover grief counseling?
+A: Medicare Part B covers therapy with eligible providers, including clinical social workers and mental health counselors, at 20 percent of the approved amount after the deductible ($292 in 2027). The yearly depression screening costs nothing if the provider accepts assignment.
+
+Q: How long is grief normal before it is a problem?
+A: Grief has no fixed schedule. The American Psychiatric Association diagnoses prolonged grief disorder in adults only when the loss was at least a year ago and intense symptoms continue nearly every day. Warning signs such as talk of suicide need help right away; call 988.
+
+Q: Can I call 988 about my parent instead of myself?
+A: Yes. The state Office of Mental Health says you can call, text or chat 988 if you are worried about someone you care about. It is free, confidential and open 24 hours a day.
+
+Q: Where can a caregiver get grief support after a parent with dementia dies?
+A: The hospice's bereavement support includes family caregivers if your parent was in hospice. The Alzheimer's Association's 24/7 Helpline at 1-800-272-3900 offers support groups, and in NYC CaringKind's helpline is 646-744-2900.
+
+Sources: 
+
 ## Article 81 guardianship in New York: when it's needed, how it works
 
 URL: https://seniorsofny.com/article/guardianship-article-81-ny/
@@ -2639,6 +2738,39 @@ A: Yes. DOH says photocopies, faxes, scans and other accurate copies of a signed
 
 Q: Can I cancel or change my health care proxy?
 A: Yes. Tell your agent or your health care provider, out loud or in writing. Then sign a new form and give out new copies. If you named your spouse and later divorce or legally separate, they can no longer be your agent unless you said otherwise on the form.
+
+Sources: 
+
+## Signs a parent needs more help, spotted on a visit home
+
+URL: https://seniorsofny.com/article/holiday-visit-warning-signs-ny/
+Updated: 2026-12-31
+
+A long visit home is often when families first see the unpaid bills, the empty fridge or the new bruise. Here is what to look for, what it can mean, and who to call in New York.
+
+### Key facts
+
+
+
+### Questions
+
+Q: I just visited my mom in Buffalo and the house was a mess and she'd lost weight. Who do I call?
+A: Start with NY Connects at 1-800-342-9871. It will route you to the Erie County office that handles meals, home help and caregiver support. Also book her a doctor's visit, since weight loss can have a medical cause. If you believe she is being neglected or cannot care for herself and is at risk, call the NYS Adult Protective Services Helpline at 1-844-697-3505.
+
+Q: My dad in Queens keeps repeating himself. Is it dementia?
+A: Only a doctor can say. Repetition can come from many causes, including medicine side effects, poor hearing or depression. Medicare's yearly Wellness visit includes a cognitive assessment, and Medicare also covers a separate cognitive assessment and care plan visit. In NYC, Aging Connect at 212-244-6469 can point you to memory support services in Queens.
+
+Q: When should I call Adult Protective Services instead of NY Connects?
+A: Call APS when you suspect abuse, neglect, self-neglect or financial exploitation of an adult who cannot protect themselves. For help with meals, home care, rides or benefits, start with NY Connects. If there is danger right now, call 911.
+
+Q: Can I report concerns about my parent to APS in New York City?
+A: Yes. NYC's Human Resources Administration says anyone can refer an adult to APS, online or through the DSS OneNumber at 718-557-1399, Monday to Friday, 9 a.m. to 5 p.m. APS makes a home visit within three business days, or within 24 hours if life threatening.
+
+Q: Does Medicare pay for a memory check?
+A: The yearly Wellness visit, which costs nothing with a provider who accepts assignment, includes a cognitive assessment. A separate cognitive assessment and care plan visit is covered by Part B, and your parent pays 20% of the Medicare-approved amount after the Part B deductible.
+
+Q: What should I do before I leave after a holiday visit?
+A: Write down what you saw with dates, call NY Connects (1-800-342-9871) or Aging Connect in NYC (212-244-6469), book a doctor's visit you can join, fix one safety issue, and make sure a neighbor or friend has your number.
 
 Sources: 
 
@@ -2804,6 +2936,39 @@ A: NYC Aging's home-delivered meals program serves people 60 and older who canno
 
 Q: Does NYC Aging charge for services?
 A: Case managers do not charge for their time, and older adult center membership is free. Depending on income, a fee or a suggested contribution may be requested for some types of services. Ask the case manager what applies before services start.
+
+Sources: 
+
+## When a parent dies at home in New York: the first 24 hours
+
+URL: https://seniorsofny.com/article/parent-died-at-home-ny/
+Updated: 2026-12-31
+
+If your mom or dad was on hospice, call the hospice first. If not, call 911. After that, New York law decides who may speak for the body, and a licensed funeral director does the rest.
+
+### Key facts
+
+
+
+### Questions
+
+Q: My mom died at home in Brooklyn. Do we call 911 or the funeral home?
+A: Call 911 if she wasn't on hospice. New York City's guidance for a death at home is to call 911, and paramedics, the NYPD or the Office of Chief Medical Examiner will respond. If she was on hospice, call the hospice number first. The city says OCME will in some cases authorize a direct transfer to a funeral home.
+
+Q: My dad died at home in Yonkers while on hospice. Will there be an autopsy?
+A: Usually not. Medical examiners mainly look at deaths that are sudden, violent, suspicious or unattended by a doctor. A hospice death from a known illness is expected. If one were ever proposed, a relative can object on religious grounds under Public Health Law 4210-c.
+
+Q: Who decides between burial and cremation if there is no will?
+A: Public Health Law 4201 sets the order. An agent your parent named in writing comes first, then a spouse, a domestic partner and adult children. A will isn't required. When three or more children share the right, a majority of those reasonably available decides.
+
+Q: What is Form DOH-5211?
+A: It is the state's Appointment of Agent to Control Disposition of Remains. Your parent names the person who will make funeral and burial decisions. It must be signed and dated by your parent and the agent and properly witnessed; the form has places for two witnesses 18 or older. That agent comes before the spouse and children.
+
+Q: Why does a cremation in NYC go through the medical examiner?
+A: OCME's list of deaths that must be reported to it includes any case where there is an intent to cremate or to dispose of the body other than by burial in a cemetery. So a cremation in the city goes through OCME first, even after a natural death. Call OCME's 24/7 line at 212-447-2030 with questions.
+
+Q: Can a funeral home keep my parent's body until we pay?
+A: No. The state Department of Health says you can change funeral homes at any time, and the firm must allow the transfer to another funeral home even if you haven't paid. It may not hold the body in exchange for payment. You do owe for work already done.
 
 Sources: 
 
@@ -3071,6 +3236,138 @@ A: It depends on the county. Westchester lists its program as free. Suffolk's sh
 
 Sources: 
 
+## Car insurance discounts for older drivers in New York
+
+URL: https://seniorsofny.com/article/auto-insurance-discount-ny/
+Updated: 2026-12-31
+
+A defensive driving course cuts the base rate of a New York auto policy by 10% for three years. Here is how it works, the other required discounts, and your rights if a policy is dropped.
+
+### Key facts
+
+
+
+### Questions
+
+Q: Will a defensive driving course lower my dad's car insurance in Rochester?
+A: Yes, if he is the principal operator on the policy. A DMV-approved Point and Insurance Reduction Program course cuts the base rate by 10% a year for three years. He should send the certificate to the insurer within 90 days so the discount runs from the course date, and retake the course every 36 months.
+
+Q: Can my mom in Westchester get a senior discount on car insurance?
+A: It depends on the insurer. New York does not require a senior discount. In the DFS discount table posted in November 2025, 4 of 27 insurers marked one. Ask her insurer, and compare quotes from a few companies.
+
+Q: Is there an age limit for the New York insurance discount course?
+A: No. Any insured principal operator who completes a DMV-approved course gets the 10% reduction, at any age.
+
+Q: Can an insurer cancel an older driver because of age?
+A: DFS says that after a policy's first 60 days, an insurer can cancel mid-term only for a license suspension or revocation, fraud or material misrepresentation, or nonpayment. Nonrenewal at the end of the term needs 45 to 60 days' written notice. If you think the rules were broken, call DFS at 800-342-3736.
+
+Q: Does the defensive driving course take points off a license?
+A: Not off the record. It reduces up to 4 points only when the DMV figures a possible suspension, once per 18 months, for violations in the 18 months before the course.
+
+Q: My parent stopped driving. Can I just cancel the car insurance?
+A: Not first. The DMV says to surrender the plates before the insurance lapses. Coverage must stay in effect while the car is registered, or the DMV can suspend the registration and the license.
+
+Sources: 
+
+## How to become a home health aide in New York
+
+URL: https://seniorsofny.com/article/become-home-health-aide-ny/
+Updated: 2026-12-31
+
+New York sets the training for home health aides and personal care aides, keeps a registry of everyone who finishes, and has its own minimum wage for home care work. Here is the path, step by step.
+
+### Key facts
+
+
+
+### Questions
+
+Q: How many hours is home health aide training in New York?
+A: At least 75 hours: 59 hours in the classroom and 16 hours of supervised practical training. Programs have 60 days to finish. Personal care aide basic training is at least 40 hours.
+
+Q: Can I get free home health aide training in the Bronx?
+A: Yes, if you train through a program approved by the NYS Department of Health, which may not charge tuition. It can charge a materials fee of up to $100. Many are run by home care agencies that hire graduates. DOH posts a list of approved PCA and HHA programs.
+
+Q: What is the minimum wage for home health aides on Long Island in 2027?
+A: $20.00 an hour from January 1, 2027, the same as New York City and Westchester. The rest of the state is $19.00. Overtime is 1.5 times the regular rate after 40 hours a week, or 44 for residential employees.
+
+Q: I want to take care of my mom in Albany. Do I have to become a certified aide to be paid?
+A: No. If your mom has Medicaid and is assessed as needing home care, CDPAP lets her hire you as her personal assistant, and she or her representative trains and supervises you. Spouses and the designated representative cannot be hired. PPL handles payroll at 1-833-247-5346.
+
+Q: How do I check if an aide is certified in New York?
+A: Search the NYS Home Care Registry by last name or registry number. DOH warns that some information comes from third parties and certifications can lapse, so also ask the agency to confirm the aide's training.
+
+Q: Do I have to pay for my background check as a home care aide?
+A: No. Public Health Law section 2899-A says an agency may not seek payment from a prospective employee for the criminal history record check.
+
+Sources: 
+
+## Disability parking permits in New York: how to get one for a parent
+
+URL: https://seniorsofny.com/article/disability-parking-permit-ny/
+Updated: 2026-12-31
+
+Outside New York City, the free permit comes from your town, city or village clerk on DMV form MV-664.1. In the five boroughs it works differently, with two permits from NYC DOT.
+
+### Key facts
+
+
+
+### Questions
+
+Q: How do I get a handicap parking permit for my mom in Yonkers?
+A: Have her doctor or another licensed provider certify DMV form MV-664.1, then take it to the Yonkers city clerk, since the permit comes from the city, town or village where she lives. It is free. The DMV does not issue permits.
+
+Q: My dad lives in Brooklyn. Which permit does he need?
+A: For parking on city streets he needs the NYC DOT placard, which has its own application and medical review. The state hangtag, which NYC DOT also issues to city residents, works only in off-street lots and garages in the city, but works across the rest of New York. He can have both. Call NYC DOT at 718-433-3100.
+
+Q: Can I use my mother's permit when she isn't in the car?
+A: No. The permit lets you park in a reserved space only when the permit holder is in the vehicle. Misuse can lead to a fine and to the permit being taken away.
+
+Q: How much does a disability parking permit cost in New York?
+A: Nothing. City, town and village clerks issue the state permit free. Disability license plates from the DMV cost $28.75.
+
+Q: Does the permit let my parent park at meters for free?
+A: Outside NYC, only if the town has a local law saying so, or issues a metered parking waiver on form MV-664.1MP. In NYC, the city DOT placard allows parking at metered spaces without paying.
+
+Q: How long does the NYC disability parking placard take?
+A: NYC DOT says the review can take up to 90 business days. Include an email address on the application to track it online.
+
+Sources: 
+
+## Fishing licenses for seniors in New York: $5 at 70, lifetime for $65
+
+URL: https://seniorsofny.com/article/fishing-license-seniors-ny/
+Updated: 2026-12-31
+
+New York residents 70 and older pay $5 for a yearly fishing license, or $65 once for a lifetime license. Here are the 2027 prices, free days and the saltwater rules.
+
+### Key facts
+
+
+
+### Questions
+
+Q: How much is a fishing license for my dad in Albany if he just turned 70?
+A: $5 for an annual freshwater license, as long as he is a New York resident. It lasts 365 days from purchase. He can also buy a lifetime freshwater license for $65. You will need his New York driver license or non-driver ID number.
+
+Q: Does my mom need a license to fish off a pier in Brooklyn?
+A: She does not need a freshwater license for salt water, but if she is 16 or older she must enroll in the free Recreational Marine Fishing Registry. It lasts 365 days. Enroll online, at a license agent, or by calling 1-866-933-2257.
+
+Q: Do New York seniors fish free at any age?
+A: No. There is no age at which New York residents fish free every day. At 70 the annual license drops to $5. Everyone fishes free on the state's free fishing days, and legally blind residents can get a free license.
+
+Q: Can I buy a lifetime fishing license as a gift for my parent?
+A: Yes. DEC sells lifetime licenses online, by phone and through license agents. Your parent must have lived in New York for at least a year, with proof. At 70 and older it costs $65. Lifetime fees are not refundable.
+
+Q: Does the lifetime license cover the saltwater registry?
+A: No. The Recreational Marine Fishing Registry is separate, lasts 365 days, and has no lifetime version. It is free if you get it by email.
+
+Q: When are the 2027 free fishing days in New York?
+A: February 13 to 14, June 26 to 27, September 25 and November 11, 2027. No freshwater license is needed those days, but all other fishing rules apply.
+
+Sources: 
+
 ## Free college classes for New Yorkers 60 and older
 
 URL: https://seniorsofny.com/article/free-college-classes-seniors-ny/
@@ -3104,6 +3401,39 @@ A: Yes. Queens Public Library offers grant-funded Creative Aging courses such as
 
 Sources: 
 
+## Hiring older workers in New York: the rules for employers
+
+URL: https://seniorsofny.com/article/hiring-older-workers-ny/
+Updated: 2026-12-31
+
+What New York State and New York City law means for job ads, interviews and layoffs, where to recruit older workers for free, and the rules for Medicare and rehired retirees.
+
+### Key facts
+
+
+
+### Questions
+
+Q: My mom in Queens was told she's overqualified for a job at 66. Is that legal?
+A: It may not be. The NYC Commission on Human Rights says employers should not exclude candidates as overqualified based on years of experience, and the city law protects workers of any age at employers with four or more people. She can call 311 or 212-416-0197 and ask for the Law Enforcement Bureau, or report to the NYS Division of Human Rights at 844-697-3471.
+
+Q: My dad retired from a state job and a school district in Albany wants to hire him. Will he lose his pension?
+A: Not under the current rules. The Comptroller's office says the public employment earnings limit for school districts and BOCES is suspended through June 30, 2027. Outside that, a retiree under 65 can earn up to $35,000 a calendar year in public employment, the current limit the Comptroller lists, and there is no limit during and after the year he turns 65. His pension office can confirm his case.
+
+Q: Does age discrimination law cover a business with only three employees in New York?
+A: Yes, the state law does. The NYS Human Rights Law covers every employer in the state regardless of size. The New York City Human Rights Law starts at four people, and the federal ADEA starts at 20 employees.
+
+Q: Can an employer in New York City advertise for workers 55 and older?
+A: For a regular job, that is risky. The NYC Commission on Human Rights says the city law generally does not permit favoring an older employee over a younger one, because it protects every age. Recruit where older job seekers are, such as NYC Aging's employer services at hire@aging.nyc.gov, and judge everyone on the same skills.
+
+Q: Is there a tax credit for hiring workers over 60 in New York?
+A: Not for age alone. The federal Work Opportunity Tax Credit covers groups such as veterans and the long-term unemployed, but the IRS says it applies to people who began work by December 31, 2025. The state Department of Labor says the program is in hiatus and still accepts Form 8850 and ETA Form 9061 within 28 days of the start date in case it returns.
+
+Q: Does my company health plan or Medicare pay first for a 67-year-old employee?
+A: If your company has more than 20 employees, CMS says the group health plan from current employment pays first for someone on Medicare because of age. The employee can delay Part B without penalty while covered and has 8 months to enroll after the job or coverage ends.
+
+Sources: 
+
 ## Working after 60 in New York: job help, pay limits and your rights
 
 URL: https://seniorsofny.com/article/jobs-after-60-ny/
@@ -3134,6 +3464,72 @@ A: It can. The Department of Labor says pension payments may affect your benefit
 
 Q: What is the Silver Stars program?
 A: Silver Stars, run by NYC Aging, offers part-time, temporary work at City agencies to fully retired New York City employees who receive a City pension. Participants keep collecting their pension. Search "silver" on the NYC Careers job site, or email silverstars@aging.nyc.gov.
+
+Sources: 
+
+## Jury duty after 70 in New York: what the courts allow
+
+URL: https://seniorsofny.com/article/jury-duty-older-adults-ny/
+Updated: 2026-12-31
+
+New York State courts have no upper age limit and no automatic exemptions for jury duty. Older adults and the people who care for them can still ask to be excused, postpone or get help serving.
+
+### Key facts
+
+
+
+### Questions
+
+Q: My 82-year-old mom in Queens got a jury summons. Does she have to go?
+A: Not automatically excused, because New York has no upper age limit. If a health condition makes serving hard, she can ask the Queens County Commissioner of Jurors to excuse her, with a doctor's note. If she just needs more time, she can postpone once online or at 800-449-2819 at least a week before her date.
+
+Q: I take care of my dad in Buffalo. Can I get out of jury duty?
+A: You can ask. Judiciary Law 517 lets the commissioner consider undue hardship to a person under your care. Write to the Erie County Commissioner of Jurors listed on your summons with a doctor's note on your dad's condition and proof that you are his caregiver. A postponement is another option.
+
+Q: Is there an age exemption for jury duty in New York?
+A: No. The courts say there is no upper age limit and no automatic exemptions. Bill A1134 would let anyone 70 or older be excused on request, but it is not law. Its last action was a referral to the Assembly Judiciary Committee on January 7, 2026.
+
+Q: How much does jury duty pay in New York?
+A: $72 a day, effective June 8, 2025. Employers with more than ten employees must pay at least the first $72 of daily wages for the first three days of service.
+
+Q: How many times can you postpone jury duty in New York?
+A: You can postpone once online or by phone at 800-449-2819, at least a week before your date, to a date 2 to 6 months after the summons. Any further request goes to your county Commissioner of Jurors.
+
+Q: Can I get help at the courthouse if I have trouble hearing?
+A: Yes. The courts provide reasonable accommodations, including assistive listening devices, sign language interpreters, real-time captioning and readers. Ask the jury commissioner, court clerk or judge in advance.
+
+Sources: 
+
+## Loneliness in older adults: New York programs that help
+
+URL: https://seniorsofny.com/article/loneliness-older-adults-ny/
+Updated: 2026-12-31
+
+New York's Office for the Aging has given out more than 35,000 robotic pets to isolated older adults, and counties run check-in phone calls. Here is what exists, who qualifies and who to call.
+
+### Key facts
+
+
+
+### Questions
+
+Q: My mom in Rockland County is lonely since Dad died. Who do I call?
+A: Start with the Rockland County Office for the Aging at 845-364-2110. It runs a friendly phone call program, in which a volunteer calls on a regular schedule, and can screen her for the state's robotic pet program. For grief, ask her doctor and see our grief support guide.
+
+Q: How do I get a robotic pet for my dad in Syracuse?
+A: Call the Onondaga County Office for the Aging, or NY Connects at 1-800-342-9871, and ask to be screened for NYSOFA's animatronic pet program. Local offices screen older adults to see who is socially isolated.
+
+Q: Are NYC older adult centers free?
+A: Membership is free for anyone 60 and older. NYC Aging funds more than 300 centers and affiliated sites. Call Aging Connect at 212-244-6469 to find one nearby.
+
+Q: Is there a free online senior center in New York?
+A: Yes. The Virtual Senior Center is free for New York State residents 60 and older through NYSOFA and Selfhelp Community Services. It has more than 400 live programs a month. Call 718-559-4370 to sign up.
+
+Q: Can I call 988 about my parent's loneliness?
+A: Yes. The state Office of Mental Health says 988 is for emotional distress as well as crises, lists loneliness among the reasons to reach out, and takes calls from people worried about someone else. Call or text 988, any time.
+
+Q: Who can get the ElliQ device in New York?
+A: About 900 units are being made available through NYSOFA, only in participating counties and subject to funding. Local Offices for the Aging identify the older adults who would benefit most, so ask your county office.
 
 Sources: 
 
@@ -3236,6 +3632,39 @@ A: The usual steps are to exchange the license for a non-driver ID with form MV-
 
 Sources: 
 
+## How to record a parent's life story in New York
+
+URL: https://seniorsofny.com/article/recording-parents-stories-ny/
+Updated: 2026-12-31
+
+The stories your parents tell at the kitchen table fade unless someone records them. Here is how to do it well, the questions to ask, and the New York programs that keep a copy.
+
+### Key facts
+
+
+
+### Questions
+
+Q: How do I interview my grandfather in Brooklyn about World War II?
+A: Call the New York State Veterans Oral History Program at 518-581-5100 to ask for a questionnaire, a phone interview or a self-interview packet. You can also record him yourself and send the interview to the Library of Congress Veterans History Project, which needs an interview of at least 30 minutes plus its Field Kit forms.
+
+Q: My mom in Westchester wants to record her immigration story. Who would want a copy?
+A: Ask her town or city historian, since state law requires every city, town and village in New York to appoint one. The historian can point you to the local historical society or library that collects community stories.
+
+Q: How long should a life story interview be?
+A: About an hour per session works for most people. If you plan to send a veteran's interview to the Library of Congress Veterans History Project, it must run at least 30 minutes.
+
+Q: Can family members of a veteran who died be interviewed?
+A: Yes. Since 2016 the Veterans History Project accepts interviews with Gold Star family members, meaning a parent, spouse, sibling or child of a service member who died as a result of service during a period of war.
+
+Q: Will the New York State Library research our family history for us?
+A: No. The State Library says its staff help you use the collection on site but cannot do genealogy searches for you. Call the reference desk at 518-474-5355 before you go.
+
+Q: What questions should I ask my dad about his life?
+A: Ask for scenes. What was the first home you remember, what did a normal Saturday look like, what was your first job and pay, how did you meet Mom, what work are you proudest of, and what do you want your great-grandchildren to know.
+
+Sources: 
+
 ## Senior centers in New York: meals, classes and how to find one
 
 URL: https://seniorsofny.com/article/senior-centers-ny/
@@ -3266,6 +3695,138 @@ A: Often, yes. Erie County requires advance reservations, Westchester County req
 
 Q: What if my parent can't get to a senior center?
 A: Ask about rides, since some sites provide transportation. If your parent can't prepare meals, they may qualify for home-delivered meals after an interview with the county Office for the Aging or NYC Aging. Call NY Connects at 1-800-342-9871 to start.
+
+Sources: 
+
+## Senior discounts in New York you may be missing
+
+URL: https://seniorsofny.com/article/senior-discounts-ny/
+Updated: 2026-12-31
+
+Beyond half-price subways and free weekday parks, New York agencies give older adults cheaper IDs, gyms, ferry rides, park passes and golf. Here is the official list and the proof each needs.
+
+### Key facts
+
+
+
+### Questions
+
+Q: How much is a non-driver ID for my dad in the Bronx who is 75?
+A: $6.50 for a standard card that lasts 10 years, or nothing if he gets SSI. A REAL ID non-driver card is $6.00 for 8 years at 62 and older. Reduced or free cards must be applied for by mail or at a DMV office, not online.
+
+Q: Can my mom in Staten Island join a city gym cheaply?
+A: Yes. NYC Parks recreation center membership is $25 a year for people 62 and older, including centers with indoor pools. Bring a valid picture ID to register. Adults 25 to 61 pay $150 at centers with pools.
+
+Q: Does NYC Ferry have a senior fare?
+A: Yes, for riders 65 and older who enroll in the NYC Ferry Discount Program. Apply online, in person or by mail with one proof of age, such as a Medicare card. Processing takes up to 30 days, and enrollment does not expire.
+
+Q: Is there a senior park pass in Westchester?
+A: Yes. County residents 60 and older can buy a Senior Park Pass for $17 for one year or $100 for six years, in person at a park pass office. It brings $1 weekday parking at parks that charge a fee and discounts at pools, beaches and county golf courses.
+
+Q: Is IDNYC free in 2027?
+A: Yes. The city says IDNYC is free for New Yorkers who apply through December 31, 2027. A replacement for a lost or stolen card costs $10.
+
+Q: What senior discount starts at 70 in New York?
+A: Fishing, hunting and trapping licenses drop to $5 each for residents 70 and older, and a lifetime fishing license costs $65 instead of $460.
+
+Sources: 
+
+## Starting a business after 60 in New York: help, fees and rules
+
+URL: https://seniorsofny.com/article/starting-business-after-60-ny/
+Updated: 2026-12-31
+
+Free advisors, the real state and county filing fees, and how self-employment income affects Social Security, Medicare and taxes for New Yorkers 60 and older.
+
+### Key facts
+
+
+
+### Questions
+
+Q: My dad in Rochester wants to start a consulting business at 64. Will it cut his Social Security?
+A: Only if his net self-employment earnings pass the limit. In 2027 the limit is $25,560 for someone under full retirement age all year, and Social Security withholds $1 for every $2 over it. Social Security counts net profit, after business expenses, in the year he receives the money. From the month he reaches full retirement age there is no limit.
+
+Q: How much does it cost to form an LLC in New York?
+A: The Department of State charges $200 to file Articles of Organization. Within 120 days you must publish a notice in two newspapers for six consecutive weeks and then file a Certificate of Publication, which costs $50 plus whatever the newspapers charge. A Biennial Statement costs $9 every two years.
+
+Q: Where can my mom in Queens get free help starting a small business?
+A: NYC Small Business Services offers free business consultations through its Business Solutions Centers. Call 888-727-4692 (888-SBS-4NYC) on weekdays from 9 a.m. to 5 p.m. She can also request a free SCORE mentor by ZIP code or fill out an intake form with the New York Small Business Development Center, which describes its advising as no-cost.
+
+Q: Do I still pay self-employment tax if I'm already on Social Security and Medicare?
+A: Yes. The IRS says the self-employment tax rules apply even if you already receive Social Security or Medicare. The rate is 15.3% on net earnings of $400 or more, with the Social Security part capped at $192,300 of earnings in 2027.
+
+Q: How much is a DBA in New York City?
+A: A sole proprietor or general partnership files a Business Certificate with the County Clerk. NYC311 lists $100 in the Bronx, Manhattan and Queens, and $120 in Brooklyn and Staten Island. Extra certified copies cost $10 each. An LLC files a Certificate of Assumed Name with the Department of State for $25.
+
+Q: I'm leaving my job at 66 to start a business. When do I need Medicare Part B?
+A: If your employer coverage came from your current job, you have 8 months after the job or coverage ends, whichever comes first, to sign up for Part B without a late penalty. CMS says COBRA and retiree coverage do not count as current employment coverage, so do not wait for COBRA to end.
+
+Sources: 
+
+## New York State Parks for seniors: Golden Park, passes and golf
+
+URL: https://seniorsofny.com/article/state-parks-seniors-ny/
+Updated: 2026-12-31
+
+At 62, a New York driver license or non-driver ID gets your car into most state parks free on weekdays. Here is what Golden Park covers, what it leaves out, and when a pass is worth buying.
+
+### Key facts
+
+
+
+### Questions
+
+Q: Does my mom in Nyack need a pass to get into Rockland Lake State Park free?
+A: No. If she is 62 or older and a New York resident, the Golden Park Program gives her car free entry on non-holiday weekdays. She just shows her New York driver license or non-driver ID at the gate. There is no application.
+
+Q: Can my dad in Queens use Golden Park if he doesn't drive anymore?
+A: Yes. A New York non-driver ID works the same as a license. He can ride with you or a friend on a weekday and the car gets in free. At 62 and older the DMV charges $6.50 for a standard 10-year non-driver ID, and nothing if he gets SSI.
+
+Q: Does Golden Park work on weekends?
+A: No. It covers Monday through Friday, except holidays. For weekends, State Parks sells the Empire Pass, which costs $80 for the 2027 season.
+
+Q: Is the Lifetime Empire Passport worth it at 65?
+A: Only if your parent goes to state parks often on weekends or holidays. It costs $750. Weekday entry is already free for New York residents 62 and older through Golden Park, so most retirees who go on weekdays do not need it.
+
+Q: Does Golden Park cover camping?
+A: State Parks' Golden Park page mentions free vehicle entry and reduced fees at historic sites and state golf courses. It does not mention camping. The Access Pass, for New Yorkers with qualifying disabilities, does give discounted camping and cabin rentals at most State Park and DEC campgrounds.
+
+Q: What do seniors pay to golf at Rockland Lake?
+A: New York residents 62 and older pay $25 for 18 holes on the championship course on weekdays, instead of $35. The executive course is $16 for seniors on weekdays. Bring a valid New York driver license. There is no senior weekend rate.
+
+Sources: 
+
+## Free tech help for older New Yorkers: classes, one-on-one help, scams
+
+URL: https://seniorsofny.com/article/tech-help-seniors-ny/
+Updated: 2026-12-31
+
+NYC libraries offer free one-on-one tech help, and New York State pays for free online classes for anyone 60 and older. Here is where to go, what happened to the ACP, and how to spot a scam.
+
+### Key facts
+
+
+
+### Questions
+
+Q: Where can my mom get free help with her iPhone in Brooklyn?
+A: Neighborhood Tech Help offers free one-on-one help at Brooklyn Public Library branches in Brighton Beach, Coney Island, Crown Heights, East New York and Flatbush. Check hours at nyc.gov/techhelp or call 311. Her local older adult center may also offer computer classes. Aging Connect is 212-244-6469.
+
+Q: Are there free computer classes for my dad in Buffalo?
+A: Yes. GetSetUp offers free live online classes for older New Yorkers at getsetup.io/nystate, and the Virtual Senior Center is free for New York residents 60 and older (call 718-559-4370). His county Office for the Aging can point to local classes. NY Connects is 1-800-342-9871.
+
+Q: Can my parent still sign up for the Affordable Connectivity Program?
+A: No. The FCC says the ACP ended June 1, 2024, and stopped taking applications February 8, 2024. The FCC points people to Lifeline and to internet providers' own low-cost plans.
+
+Q: Does Microsoft or Apple ever call about a virus?
+A: The FTC says legitimate tech companies will not contact you by phone, email or text about a problem with your computer. Hang up and report the call at ReportFraud.ftc.gov.
+
+Q: Is the Virtual Senior Center really free?
+A: Yes, for any New York State resident 60 or older, through a partnership between NYSOFA and Selfhelp Community Services announced in December 2025. It has more than 400 live programs a month.
+
+Q: What if my parent paid a tech support scammer with a card?
+A: The FTC says to contact the card company or bank, ask them to reverse the charge, change any password that was shared, and report it at ReportFraud.ftc.gov.
 
 Sources: 
 
@@ -3500,6 +4061,39 @@ A: Taxable gifts made within three years of death are generally added back to a 
 
 Sources: 
 
+## Filing a parent's final tax return in New York
+
+URL: https://seniorsofny.com/article/final-tax-return-deceased-ny/
+Updated: 2026-12-31
+
+The year someone dies, they still owe one last federal Form 1040 and New York Form IT-201. Here is who files and signs, how refunds get paid to the family, and when the estate files its own return.
+
+### Key facts
+
+
+
+### Questions
+
+Q: My dad died in Syracuse in 2026. When is his last tax return due?
+A: April 15, 2027, for both the federal Form 1040 and New York's Form IT-201. The final return is due at the same time it would have been if he were alive. Report his income from January 1 through the date of death.
+
+Q: How do I cash my late mother's New York tax refund check in Queens without an executor?
+A: Use Form DTF-281, Survivor's Affidavit. An adult child can claim up to $15,000 once 30 days have passed since the death. Send the notarized affidavit, a copy of the death certificate, the refund check and proof you're her child to the Tax Department's Refund Issuing Unit in Albany.
+
+Q: Do I need IRS Form 1310 to get my parent's refund?
+A: Not if you're a surviving spouse filing a joint return, or a court-appointed personal representative filing the original Form 1040 with the court certificate attached. Anyone else claiming the refund, such as an adult child with no court appointment, needs Form 1310.
+
+Q: Does my mom have to file a New York return if she only had Social Security?
+A: Possibly not. New York requires a resident return if she had to file federally or if her federal adjusted gross income plus New York additions topped $4,000. But if any New York tax was withheld, file to get it back.
+
+Q: Does an estate have to file an income tax return?
+A: Yes, if it has gross income of $600 or more in a tax year, it files federal Form 1041. A New York resident estate also files Form IT-205 if it must file federally or has New York taxable income.
+
+Q: Is the final income tax return the same as the estate tax return?
+A: No. The final Form 1040 and IT-201 report your parent's income for the year of death. New York estate tax is a separate Form ET-706, due nine months after death, and is required only when the gross estate plus certain gifts is over the exclusion amount ($7,350,000 for 2026 deaths).
+
+Sources: 
+
 ## Funeral and burial costs in New York: your rights and the help
 
 URL: https://seniorsofny.com/article/funeral-burial-costs-ny/
@@ -3629,6 +4223,39 @@ A: It can. Tax.ny.gov says a nonresident's estate may have to file a New York es
 
 Q: How soon does my mother need a Pennsylvania driver's license?
 A: PennDOT says within 60 days of becoming a resident. She fills out Form DL-180R, brings proof of identity and residency and her Social Security card, passes a vision test and surrenders her New York license.
+
+Sources: 
+
+## Your parent's house after they die in New York: keep, transfer or sell
+
+URL: https://seniorsofny.com/article/parents-house-after-death-ny/
+Updated: 2026-12-31
+
+Who owns the house now, what happens to the mortgage and the property tax breaks, and the forms New York and New York City want when the deed changes hands or the house is sold.
+
+### Key facts
+
+
+
+### Questions
+
+Q: Can my brother and I keep paying Mom's mortgage on her house in Queens?
+A: Yes. Under the federal Garn-St Germain Act, a lender can't call a home loan due because the house passed to a relative at the borrower's death. CFPB rules require the servicer to tell you what documents prove your ownership and then treat you like a borrower. Keep paying on time.
+
+Q: My dad in Westchester had Enhanced STAR. Does my mom keep it?
+A: She keeps it if she was at least 62 by December 31 of the year he died. If she was younger, she can get Basic STAR until she turns 65 and then reapply for Enhanced STAR if she's otherwise eligible.
+
+Q: Do we lose the senior exemption when we inherit a house in Brooklyn?
+A: Yes. The Department of Finance says benefits granted to your parent will be removed, because they weren't granted based on your ownership. You can apply separately for any exemption you qualify for yourself.
+
+Q: Who can sell a house in New York if the owner died without a will?
+A: The house passes to the heirs at the moment of death. CourtHelp says that if real estate was the only asset, an administration case may not be needed, depending on who survives. The courts suggest talking with a real estate attorney and the tax office before you sell.
+
+Q: Is there transfer tax when an executor deeds a house to the heirs in NYC?
+A: No city tax, but the return is still required. The Department of Finance says transfers by an executor under a will are exempt and must be reported, with the RPT return filed within 30 days. A deed from an executor selling the house is taxable.
+
+Q: What is a transfer on death deed in New York?
+A: A deed under Real Property Law 424 that passes a house to a named beneficiary at death without probate. It needs two witnesses, a notary and recording with the county clerk before the owner dies. The beneficiary takes the house subject to any mortgage or lien.
 
 Sources: 
 
@@ -4061,6 +4688,39 @@ A: Yes, for medical appointments. Call Medical Answering Services at 844-666-627
 
 Sources: 
 
+## Small estates in New York: the $50,000 voluntary administration
+
+URL: https://seniorsofny.com/article/small-estate-ny/
+Updated: 2026-12-31
+
+If your parent left $50,000 or less in personal property and no house in their name alone, New York's voluntary administration can settle it for a $1 filing fee. Here is how it works.
+
+### Key facts
+
+
+
+### Questions
+
+Q: My mom in the Bronx left about $20,000 in a bank account and no will. What do we do?
+A: That's a small estate. The closest relative files an Affidavit in Relation to Settlement of Estate Under Article 13 with Bronx County Surrogate's Court, with a certified death certificate and a $1 fee. If your father survived her, he has first right. If not, an adult child can act.
+
+Q: My dad in Rochester owned his house alone but had only $10,000 in the bank. Can we use the small estate route?
+A: No. The courts say a house or land in the parent's name alone means it isn't a small estate. You'd need probate if he left a will, or administration if not. The exception is a house with a recorded transfer on death deed, which passes directly to the named beneficiary.
+
+Q: What is the small estate limit in New York?
+A: $50,000 in gross personal property, under SCPA 1301. Property set aside for a surviving spouse or children under 21 under EPTL 5-3.1 isn't counted. Accounts with a named beneficiary or joint owner aren't part of the estate either.
+
+Q: How much does a small estate cost in New York?
+A: The filing fee is $1, and no bond is required. Certified copies and any lawyer you choose to hire cost extra. The court's Small Estate DIY program builds the affidavit for you.
+
+Q: Can the bank give me my mother's money without court papers?
+A: It may, under SCPA 1310. A bank can pay up to $30,000 to a surviving spouse right away, or up to $15,000 to an adult child or other close relative after 30 days. The law lets banks refuse, and many ask for the court certificate.
+
+Q: Do I have to report back to the court?
+A: Yes. When you finish, file a statement of everything collected and paid with the court clerk, with receipts or cancelled checks. The court's form is the Report and Account in Settlement of Estate. There's no fee to file it.
+
+Sources: 
+
 ## Got a utility shutoff notice in New York? What older adults can do
 
 URL: https://seniorsofny.com/article/utility-shutoff-protection-ny/
@@ -4223,6 +4883,39 @@ A: Personal property with a gross value of $50,000 or less, not counting propert
 
 Q: How much do death certificates cost outside New York City?
 A: From the NYS Department of Health, $30 a copy by mail or $45 a copy online or by phone, plus a vendor fee per order. You can also order from the local registrar where the death happened.
+
+Sources: 
+
+## Who to notify when a parent dies in New York: a checklist
+
+URL: https://seniorsofny.com/article/who-to-notify-after-death-ny/
+Updated: 2026-12-31
+
+A checklist of the offices to tell after a parent dies in New York, in the order that saves the most trouble, with the real phone numbers, forms and addresses.
+
+### Key facts
+
+
+
+### Questions
+
+Q: My mom died in Albany. Do I have to call Social Security myself?
+A: Usually not. Social Security says funeral homes generally report deaths, so give the funeral director her Social Security number. If no funeral home reports it, call 1-800-772-1213. Social Security takes death reports only by phone or in person.
+
+Q: My mom was a retired NYC public school teacher in Brooklyn. Who do we tell about her pension?
+A: Not NYSTRS, which covers teachers outside New York City. City teachers retire through the Teachers' Retirement System of the City of New York (TRS), so contact TRS through trsnyc.org. If she was a retired city worker in another job, NYCERS takes a Report of Death online or at 347-643-3000.
+
+Q: How do I report a death to the New York State pension system?
+A: Use the NYSLRS online death report form or call 866-805-0990, then press 3 and 1. NYSLRS needs an original, certified death certificate before it pays a death benefit. It then mails forms to the beneficiaries.
+
+Q: Do we have to return the last Social Security check?
+A: Usually. Social Security says benefits received for the month of death and any later months must be returned. For direct deposit, contact the bank. Don't cash a paper check. Ask Social Security which payment is affected.
+
+Q: Can I forward my late father's mail to my house?
+A: Only if you are the appointed executor or administrator. The Postal Service needs documented proof of that, filed in person at a Post Office. A death certificate alone isn't enough. If you shared his address, you can handle his mail there.
+
+Q: How do I find out if my parent had life insurance in New York?
+A: File a free request with DFS's Lost Policy Finder. You need the date of birth, date of death and last known address. If an insurer finds a policy naming you, it contacts you within 60 business days of getting the request from DFS.
 
 Sources: 
 
